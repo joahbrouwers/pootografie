@@ -2164,3 +2164,17 @@ input.is-filled { background-color: rgba(80, 122, 74, 0.07); transition: backgro
             mask-image: linear-gradient(to right, #000 0%, #000 55%, transparent 88%);
   }
 }
+
+/* ===== v32 (8 dec 2026): pc: schaduw op de fotoshootpagina's precies zoals op de home:
+   over de volle schermbreedte, zelfde verloop, zelfde boven- en onderkant ===== */
+@media (min-width: 761px) {
+  .shoot-hero-text::before {
+    left: calc(50% - 50vw); right: calc(50% - 50vw);
+    top: -3.5rem; bottom: -2.5rem;
+  }
+  .slideshow-text::before, .shoot-hero-text::before {
+    -webkit-mask-image: linear-gradient(to right, #000 0%, #000 55%, transparent 88%);
+            mask-image: linear-gradient(to right, #000 0%, #000 55%, transparent 88%);
+  }
+  .shoot-hero::after, .shoot-hero::before { content: none; display: none; background: none; }
+}
