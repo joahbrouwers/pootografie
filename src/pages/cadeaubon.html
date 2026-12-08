@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+
+<html lang="nl">
+<head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0" name="viewport">
+<title>{{ c.seo.titel }}</title>
+<meta content="{{ c.seo.beschrijving|e }}" name="description">
+<link href="https://pootografie.nl/cadeaubon.html" rel="canonical">
+<meta content="{{ c.seo.titel|e }}" property="og:title">
+<meta content="{{ c.seo.beschrijving|e }}" property="og:description">
+<meta content="website" property="og:type">
+<meta content="nl_NL" property="og:locale">
+<meta content="https://pootografie.nl/img/hond-heide-zonsondergang.jpg" property="og:image">
+<link href="img/logo-pootografie-embleem.png" rel="icon" type="image/png">
+<link as="font" crossorigin href="fonts/gfs-didot.woff2" rel="preload" type="font/woff2">
+<link href="css/style.css?v={{ v }}" rel="stylesheet">
+</head>
+<body class="has-mobile-cta">
+<a class="skip-link" href="#inhoud">Naar de inhoud</a>
+<header class="site-header">
+<div class="container header-inner">
+<a class="brand" href="index.html"><img alt="Pootografie logo" height="66" src="img/logo-pootografie-embleem.png" width="63"><span>Pootografie</span></a>
+<nav aria-label="Hoofdmenu" class="main-nav" id="hoofdmenu">
+<ul>
+<li><a href="index.html">Home</a></li>
+<li class="has-sub">
+<button aria-controls="submenu-fotografie" aria-expanded="false" class="sub-toggle" type="button">Fotoshoot</button>
+<ul class="sub" id="submenu-fotografie">
+<li><a href="emotionele-hondenfotografie.html">Emotionele hondenfotografie</a></li>
+<li><a href="artistieke-hondenfotografie.html">Artistieke hondenfotografie</a></li>
+<li><a href="minishoot.html">Minishoot</a></li>
+</ul>
+</li>
+<li><a href="het-project.html">Het project</a></li>
+<li><a href="verhalen.html">Verhalen</a></li>
+<li><a href="shop.html">Shop</a></li>
+<li><a href="over-mij.html">Over mij</a></li>
+<li><a href="contact.html">Contact</a></li>
+<li class="nav-cta"><a class="btn" href="contact.html">Vraag een fotoshoot aan</a></li>
+</ul>
+</nav>
+<a class="btn btn-small header-cta" href="contact.html">Vraag een fotoshoot aan</a>
+<button aria-controls="hoofdmenu" aria-expanded="false" class="nav-toggle" type="button">Menu</button>
+</div>
+</header>
+<main id="inhoud">
+<section class="page-hero">
+<div class="container narrow center">
+{{ c.blok1.kopje1|para('<p class="eyebrow">') }}
+<h1>{{ c.blok1.titel1|inline }}</h1>
+{{ c.blok1.intro1|para('<p class="lead">') }}
+</div>
+</section>
+<section aria-labelledby="kies-bon-titel" class="section section-white">
+<div class="container">
+<div class="section-head center">
+{{ c.blok2.kopje1|para('<p class="eyebrow">') }}
+<h2 id="kies-bon-titel">{{ c.blok2.titel1|inline }}</h2>
+</div>
+<div class="product-grid voucher-grid">
+<article class="product" id="minishoot-bon">
+<img alt="{{ c.blok2.foto1_alt|e }}" class="product-photo" loading="lazy" {{ img(c.blok2.foto1) }}>
+{{ c.blok2.kopje2|para('<p class="eyebrow">') }}
+<h3>{{ c.blok2.kop1|inline }}</h3>
+{{ c.blok2.prijs1|para('<p class="voucher-price">') }}
+<ul class="voucher-list">
+<li>{{ c.blok2.punt1|inline }}</li>
+<li>{{ c.blok2.punt2|inline }}</li>
+<li>{{ c.blok2.punt3|inline }}</li>
+</ul>
+<!-- TODO-JOAH: link volgt later -->
+<div class="actions">
+<span aria-disabled="true" class="btn btn-soon">{{ c.blok2.knop1|inline }}</span>
+<a class="text-link" href="minishoot.html">{{ c.blok2.knop2|inline }}</a>
+</div>
+</article>
+<article class="product" id="fotoshoot-bon">
+<img alt="{{ c.blok2.foto2_alt|e }}" class="product-photo" loading="lazy" {{ img(c.blok2.foto2) }}>
+{{ c.blok2.kopje3|para('<p class="eyebrow">') }}
+<h3>{{ c.blok2.kop2|inline }}</h3>
+{{ c.blok2.prijs2|para('<p class="voucher-price">') }}
+<ul class="voucher-list">
+<li>{{ c.blok2.punt4|inline }}</li>
+<li>{{ c.blok2.punt5|inline }}</li>
+</ul>
+{{ c.blok2.tekst1|para('<p class="small">') }}
+<!-- TODO-JOAH: meer informatie en link volgen later -->
+<div class="actions">
+<span aria-disabled="true" class="btn btn-soon">{{ c.blok2.knop3|inline }}</span>
+<a class="text-link" href="index.html#fotografie">{{ c.blok2.knop4|inline }}</a>
+</div>
+</article>
+</div>
+{{ c.blok2.tekst2|para('<p class="center small" style="margin-top:2rem">') }}
+</div>
+</section>
+</main>
+<footer class="site-footer">
+<div class="container footer-simple">
+<a class="footer-brand" href="index.html"><img alt="Pootografie logo" height="42" loading="lazy" src="img/logo-pootografie-embleem.png" width="40"><span>Pootografie</span></a>
+<ul class="footer-contact">
+<li><a href="mailto:{{ site.email }}">{{ site.email }}</a></li>
+<li><a href="https://www.instagram.com/dogs.across.borders/" rel="noopener"><svg aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" viewBox="0 0 24 24"><rect height="17" rx="5" width="17" x="3.5" y="3.5"></rect><circle cx="12" cy="12" r="4"></circle><circle cx="17.2" cy="6.8" fill="currentColor" r=".6"></circle></svg><span>@dogs.across.borders</span></a></li>
+</ul>
+<p class="footer-legal">&copy; Pootografie &middot; <a href="emotionele-hondenfotografie.html#faq">Veelgestelde vragen</a> &middot; <a href="algemene-voorwaarden.html">Algemene voorwaarden</a> &middot; <a href="privacy.html">Privacy</a></p>
+</div>
+</footer>
+<div class="mobile-cta"><a class="btn" href="contact.html">Vraag een fotoshoot aan</a></div>
+<a aria-label="Stuur Joah een bericht via WhatsApp" class="wa-float" href="https://wa.me/31643293809?text=Hoi%20Joah%21%20Ik%20heb%20een%20vraag%20over%20een%20fotoshoot." rel="noopener" target="_blank"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z" fill="currentColor"></path></svg><span class="wa-label">Vraag het via WhatsApp</span></a>
+<script defer src="js/main.js?v={{ v }}"></script>
+</body>
+</html>

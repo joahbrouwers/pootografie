@@ -1968,3 +1968,16 @@ input.is-filled { background-color: rgba(80, 122, 74, 0.07); transition: backgro
 .voucher-list { list-style: none; padding: 0; margin: 0 0 1rem; }
 .voucher-list li { position: relative; padding-left: 1.6rem; margin-bottom: .45rem; }
 .voucher-list li::before { content: ""; position: absolute; left: 0; top: .5em; width: .7rem; height: .7rem; border-radius: 50%; background: var(--sage); }
+
+/* ===== v21: Verhalen (overzicht en verhaalpagina) ===== */
+.story-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 1.4rem; }
+.story-card { display: flex; flex-direction: column; background: var(--warm-white); border-radius: var(--radius); box-shadow: var(--shadow); overflow: hidden; color: var(--text); text-decoration: none; }
+.story-card img { width: 100%; height: auto; aspect-ratio: 4 / 3; object-fit: cover; }
+.story-card-body { padding: 1.3rem 1.4rem 1.5rem; display: flex; flex-direction: column; gap: .5rem; flex: 1; }
+.story-card-body h2 { font-size: clamp(1.3rem, 2.2vw, 1.55rem); margin: 0; }
+.story-card-body p { margin: 0; }
+.story-card-body .text-link { margin-top: auto; }
+.story-hero-img { display: block; width: auto; max-width: 100%; max-height: 78vh; height: auto; margin-left: auto; margin-right: auto; border-radius: var(--radius); box-shadow: var(--shadow); margin-bottom: clamp(1.6rem, 4vw, 2.4rem); }
+.story-photos { display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: .8rem; margin-top: 2rem; }
+.story-photos img { width: 100%; height: auto; aspect-ratio: 1; object-fit: cover; border-radius: var(--radius); }
+.story-back { margin-top: 2rem; }

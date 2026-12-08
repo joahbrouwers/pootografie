@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+
+<html lang="nl">
+<head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0" name="viewport">
+<title>{{ c.seo.titel }}</title>
+<meta content="{{ c.seo.beschrijving|e }}" name="description">
+<link href="https://pootografie.nl/het-project.html" rel="canonical">
+<meta content="{{ c.seo.titel|e }}" property="og:title">
+<meta content="{{ c.seo.beschrijving|e }}" property="og:description">
+<meta content="website" property="og:type">
+<meta content="nl_NL" property="og:locale">
+<meta content="https://pootografie.nl/img/hond-heide-zonsondergang.jpg" property="og:image">
+<link href="img/logo-pootografie-embleem.png" rel="icon" type="image/png">
+<link as="font" crossorigin href="fonts/gfs-didot.woff2" rel="preload" type="font/woff2">
+<link href="css/style.css?v={{ v }}" rel="stylesheet">
+</head>
+<body class="has-mobile-cta">
+<a class="skip-link" href="#inhoud">Naar de inhoud</a>
+<header class="site-header">
+<div class="container header-inner">
+<a class="brand" href="index.html"><img alt="Pootografie logo" height="66" src="img/logo-pootografie-embleem.png" width="63"><span>Pootografie</span></a>
+<nav aria-label="Hoofdmenu" class="main-nav" id="hoofdmenu">
+<ul>
+<li><a href="index.html">Home</a></li>
+<li class="has-sub">
+<button aria-controls="submenu-fotografie" aria-expanded="false" class="sub-toggle" type="button">Fotoshoot</button>
+<ul class="sub" id="submenu-fotografie">
+<li><a href="emotionele-hondenfotografie.html">Emotionele hondenfotografie</a></li>
+<li><a href="artistieke-hondenfotografie.html">Artistieke hondenfotografie</a></li>
+<li><a href="minishoot.html">Minishoot</a></li>
+</ul>
+</li>
+<li><a aria-current="page" href="het-project.html">Het project</a></li>
+<li><a href="verhalen.html">Verhalen</a></li>
+<li><a href="shop.html">Shop</a></li>
+<li><a href="over-mij.html">Over mij</a></li>
+<li><a href="contact.html">Contact</a></li>
+<li class="nav-cta"><a class="btn" href="contact.html">Vraag een fotoshoot aan</a></li>
+</ul>
+</nav>
+<a class="btn btn-small header-cta" href="contact.html">Vraag een fotoshoot aan</a>
+<button aria-controls="hoofdmenu" aria-expanded="false" class="nav-toggle" type="button">Menu</button>
+</div>
+</header>
+<main id="inhoud">
+<section class="page-hero project-hero">
+<div class="container split">
+<div>
+{{ c.blok1.kopje1|para('<p class="eyebrow">') }}
+<h1>{{ c.blok1.titel1|inline }}</h1>
+{{ c.blok1.intro1|para('<p class="lead">') }}
+<div class="actions">
+<a class="btn" href="#begin">{{ c.blok1.knop1|inline }}</a>
+<a class="text-link" href="#jouw-foto">{{ c.blok1.knop2|inline }}</a>
+</div>
+</div>
+<div class="project-collage">
+<img alt="{{ c.blok1.foto1_alt|e }}" fetchpriority="high" {{ img(c.blok1.foto1) }}>
+<img alt="{{ c.blok1.foto2_alt|e }}" {{ img(c.blok1.foto2) }}>
+<img alt="{{ c.blok1.foto3_alt|e }}" {{ img(c.blok1.foto3) }}>
+</div>
+</div>
+</section>
+<section class="section section-white story" id="begin">
+<div class="container narrow story-text">
+<p class="chapter-num">01</p>
+<h2>{{ c.blok2.titel1|inline }}</h2>
+{{ c.blok2.tekst1|para('<p>') }}
+{{ c.blok2.tekst2|para('<p>') }}
+<blockquote class="pull-quote">{{ c.blok2.citaat1|para('<p>') }}</blockquote>
+</div>
+</section>
+<section class="section story">
+<div class="container split story-split">
+<div class="split-photo"><img alt="{{ c.blok3.foto1_alt|e }}" loading="lazy" {{ img(c.blok3.foto1) }}></div>
+<div class="story-text">
+<p class="chapter-num">02</p>
+<h2>{{ c.blok3.titel1|inline }}</h2>
+{{ c.blok3.intro1|para('<p class="story-lead">') }}
+{{ c.blok3.tekst1|para('<p>') }}
+{{ c.blok3.tekst2|para('<p>') }}
+<blockquote class="pull-quote pull-quote--big">{{ c.blok3.citaat1|para('<p>') }}</blockquote>
+{{ c.blok3.tekst3|para('<p>') }}
+</div>
+</div>
+<div class="container narrow">
+<div class="read-stop">
+{{ c.blok3.tekst4|para('<p>') }}
+<div class="actions">
+<a class="btn" href="#jouw-foto">{{ c.blok3.knop1|inline }}</a>
+<a class="text-link" href="#werkwijze">{{ c.blok3.knop2|inline }}</a>
+</div>
+</div>
+</div>
+</section>
+<section class="section section-white story" id="werkwijze">
+<div class="container">
+<div class="section-head center">
+<p class="chapter-num">03</p>
+<h2>{{ c.blok4.titel1|inline }}</h2>
+{{ c.blok4.tekst1|para('<p>') }}
+</div>
+<ol class="steps strip journey work-steps">
+<li style="--s:0"><span class="step-icon"><svg aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" viewBox="0 0 24 24"><path d="M20 11.5a8 8 0 0 1-11.7 7.1L4 20l1.4-4.1A8 8 0 1 1 20 11.5z"></path></svg><span class="step-num">1</span></span><h3>{{ c.blok4.kop1|inline }}</h3>{{ c.blok4.tekst2|para('<p>') }}</li>
+<li style="--s:1"><span class="step-icon"><svg aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"></circle><path d="M9.6 9.3a2.5 2.5 0 1 1 3.4 2.3c-.6.3-1 .8-1 1.5v.6"></path><circle cx="12" cy="17" fill="currentColor" r=".6"></circle></svg><span class="step-num">2</span></span><h3>{{ c.blok4.kop2|inline }}</h3>{{ c.blok4.tekst3|para('<p>') }}</li>
+<li style="--s:2"><span class="step-icon"><svg aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" viewBox="0 0 24 24"><path d="M4 8h3l2-3h6l2 3h3v11H4z"></path><circle cx="12" cy="13" r="3.5"></circle></svg><span class="step-num">3</span></span><h3>{{ c.blok4.kop3|inline }}</h3>{{ c.blok4.tekst4|para('<p>') }}</li>
+<li style="--s:3"><span class="step-icon"><svg aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" viewBox="0 0 24 24"><path d="M12 20s-7.5-4.6-7.5-10.1A4.2 4.2 0 0 1 12 7.6a4.2 4.2 0 0 1 7.5 2.3C19.5 15.4 12 20 12 20z"></path></svg><span class="step-num">4</span></span><h3>{{ c.blok4.kop4|inline }}</h3>{{ c.blok4.tekst5|para('<p>') }}</li>
+<li style="--s:4"><span class="step-icon"><svg aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" viewBox="0 0 24 24"><circle cx="18" cy="5.5" r="2.5"></circle><circle cx="6" cy="12" r="2.5"></circle><circle cx="18" cy="18.5" r="2.5"></circle><path d="M8.2 10.8l7.6-4.1M8.2 13.2l7.6 4.1"></path></svg><span class="step-num">5</span></span><h3>{{ c.blok4.kop5|inline }}</h3>{{ c.blok4.tekst6|para('<p>') }}</li>
+<li style="--s:5"><span class="step-icon"><svg aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" viewBox="0 0 24 24"><rect height="18" rx="1.5" width="16" x="4" y="3"></rect><rect height="9" width="10" x="7" y="6"></rect><path d="M7 15l3-3 2 2 2-2 3 3"></path></svg><span class="step-num">6</span></span><h3>{{ c.blok4.kop6|inline }}</h3>{{ c.blok4.tekst7|para('<p>') }}</li>
+</ol>
+<div class="split story-split work-split">
+<div class="split-photo"><img alt="{{ c.blok4.foto1_alt|e }}" loading="lazy" {{ img(c.blok4.foto1) }}></div>
+<div class="story-text">
+<div class="project-facts">
+{{ c.blok4.tekst8|para('<p>') }}
+{{ c.blok4.tekst9|para('<p>') }}
+</div>
+{{ c.blok4.tekst10|para('<p>') }}
+</div>
+</div>
+</div>
+</section>
+<section class="section story">
+<div class="container">
+<div class="section-head center">
+<p class="chapter-num">04</p>
+<h2>{{ c.blok5.titel1|inline }}</h2>
+{{ c.blok5.tekst1|para('<p>') }}
+</div>
+<div class="capture-grid">
+<figure class="feel-card"><img alt="{{ c.blok5.foto1_alt|e }}" loading="lazy" {{ img(c.blok5.foto1) }}><figcaption><h3>{{ c.blok5.kop1|inline }}</h3>{{ c.blok5.tekst2|para('<p>') }}</figcaption></figure>
+<figure class="feel-card"><img alt="{{ c.blok5.foto2_alt|e }}" loading="lazy" {{ img(c.blok5.foto2) }}><figcaption><h3>{{ c.blok5.kop2|inline }}</h3>{{ c.blok5.tekst3|para('<p>') }}</figcaption></figure>
+<figure class="feel-card"><img alt="{{ c.blok5.foto3_alt|e }}" loading="lazy" {{ img(c.blok5.foto3) }}><figcaption><h3>{{ c.blok5.kop3|inline }}</h3>{{ c.blok5.tekst4|para('<p>') }}</figcaption></figure>
+<figure class="feel-card"><img alt="{{ c.blok5.foto4_alt|e }}" loading="lazy" {{ img(c.blok5.foto4) }}><figcaption><h3>{{ c.blok5.kop4|inline }}</h3>{{ c.blok5.tekst5|para('<p>') }}</figcaption></figure>
+<figure class="feel-card"><img alt="{{ c.blok5.foto5_alt|e }}" loading="lazy" {{ img(c.blok5.foto5) }}><figcaption><h3>{{ c.blok5.kop5|inline }}</h3>{{ c.blok5.tekst6|para('<p>') }}</figcaption></figure>
+<figure class="feel-card"><img alt="{{ c.blok5.foto6_alt|e }}" loading="lazy" {{ img(c.blok5.foto6) }}><figcaption><h3>{{ c.blok5.kop6|inline }}</h3>{{ c.blok5.tekst7|para('<p>') }}</figcaption></figure>
+</div>
+</div>
+</section>
+<section aria-labelledby="kern-titel" class="quote-band">
+<img alt="{{ c.blok6.foto1_alt|e }}" loading="lazy" sizes="100vw" {{ img(c.blok6.foto1) }}>
+<div class="container quote-band-text">
+{{ c.blok6.kopje1|para('<p class="eyebrow">') }}
+<h2 id="kern-titel">{{ c.blok6.titel1|inline }}</h2>
+</div>
+</section>
+<section aria-labelledby="jouw-foto-titel" class="section section-white" id="jouw-foto">
+<div class="container">
+<div class="section-head center">
+{{ c.blok7.kopje1|para('<p class="eyebrow">') }}
+<h2 id="jouw-foto-titel">{{ c.blok7.titel1|inline }}</h2>
+{{ c.blok7.tekst1|para('<p>') }}
+</div>
+<div class="help-grid help-grid--3">
+<article class="help-card help-card--main">
+<span class="help-num">1</span>
+<h3>{{ c.blok7.kop1|inline }}</h3>
+{{ c.blok7.tekst2|para('<p>') }}
+<div class="share-row">
+<a class="btn" href="prints.html">{{ c.blok7.knop1|inline }}</a>
+</div>
+</article>
+<article class="help-card">
+<span class="help-num">2</span>
+<h3>{{ c.blok7.kop2|inline }}</h3>
+{{ c.blok7.tekst3|para('<p>') }}
+<div class="share-row">
+<a class="btn btn-outline" href="https://www.instagram.com/dogs.across.borders/" rel="noopener">{{ c.blok7.knop2|inline }}</a>
+</div>
+</article>
+<article class="help-card">
+<span class="help-num">3</span>
+<h3>{{ c.blok7.kop3|inline }}</h3>
+{{ c.blok7.tekst4|para('<p>') }}
+<div class="share-row">
+<a class="btn btn-outline" href="https://wa.me/?text=Ken%20je%20het%20project%20van%20Pootografie%20al%3F%20Ieder%20weekend%20fotografeert%20Joah%20honden%20op%20straat%20en%20geeft%20de%20eigenaar%20een%20foto%20van%20zijn%20hond.%20Lees%20hier%20waarom%3A%20https%3A%2F%2Fpootografie.nl%2Fhet-project.html" rel="noopener" target="_blank">{{ c.blok7.knop3|inline }}</a>
+<button class="btn btn-outline" data-share type="button">{{ c.blok7.knop4|inline }}</button>
+</div>
+<p aria-live="polite" class="share-status small mb-0" role="status"></p>
+</article>
+</div>
+</div>
+</section>
+<section aria-labelledby="volg-titel" class="section insta-section">
+<div class="container section-head center">
+{{ c.blok8.kopje1|para('<p class="eyebrow">') }}
+<h2 id="volg-titel">{{ c.blok8.titel1|inline }}</h2>
+{{ c.blok8.tekst1|para('<p>') }}
+</div>
+<!-- TODO-JOAH: koppel je Instagram via behold.so (gratis) en zet de feed-URL in data-feed hieronder. Dan verschijnen hier automatisch je echte posts; zonder koppeling zie je deze foto's uit je map. -->
+<div class="marquee" data-feed>
+<div class="marquee-track">
+<a href="https://www.instagram.com/dogs.across.borders/" rel="noopener"><img alt="{{ c.blok8.foto1_alt|e }}" loading="lazy" {{ img(c.blok8.foto1) }}></a>
+<a href="https://www.instagram.com/dogs.across.borders/" rel="noopener"><img alt="{{ c.blok8.foto2_alt|e }}" loading="lazy" {{ img(c.blok8.foto2) }}></a>
+<a href="https://www.instagram.com/dogs.across.borders/" rel="noopener"><img alt="{{ c.blok8.foto3_alt|e }}" loading="lazy" {{ img(c.blok8.foto3) }}></a>
+<a href="https://www.instagram.com/dogs.across.borders/" rel="noopener"><img alt="{{ c.blok8.foto4_alt|e }}" loading="lazy" {{ img(c.blok8.foto4) }}></a>
+<a href="https://www.instagram.com/dogs.across.borders/" rel="noopener"><img alt="{{ c.blok8.foto5_alt|e }}" loading="lazy" {{ img(c.blok8.foto5) }}></a>
+<a href="https://www.instagram.com/dogs.across.borders/" rel="noopener"><img alt="{{ c.blok8.foto6_alt|e }}" loading="lazy" {{ img(c.blok8.foto6) }}></a>
+<a href="https://www.instagram.com/dogs.across.borders/" rel="noopener"><img alt="{{ c.blok8.foto7_alt|e }}" loading="lazy" {{ img(c.blok8.foto7) }}></a>
+<a href="https://www.instagram.com/dogs.across.borders/" rel="noopener"><img alt="{{ c.blok8.foto8_alt|e }}" loading="lazy" {{ img(c.blok8.foto8) }}></a>
+<a href="https://www.instagram.com/dogs.across.borders/" rel="noopener"><img alt="{{ c.blok8.foto9_alt|e }}" loading="lazy" {{ img(c.blok8.foto9) }}></a>
+<a href="https://www.instagram.com/dogs.across.borders/" rel="noopener"><img alt="{{ c.blok8.foto10_alt|e }}" loading="lazy" {{ img(c.blok8.foto10) }}></a>
+<a href="https://www.instagram.com/dogs.across.borders/" rel="noopener"><img alt="{{ c.blok8.foto11_alt|e }}" loading="lazy" {{ img(c.blok8.foto11) }}></a>
+<a href="https://www.instagram.com/dogs.across.borders/" rel="noopener"><img alt="{{ c.blok8.foto12_alt|e }}" loading="lazy" {{ img(c.blok8.foto12) }}></a>
+<a href="https://www.instagram.com/dogs.across.borders/" rel="noopener"><img alt="{{ c.blok8.foto13_alt|e }}" loading="lazy" {{ img(c.blok8.foto13) }}></a>
+<a href="https://www.instagram.com/dogs.across.borders/" rel="noopener"><img alt="{{ c.blok8.foto14_alt|e }}" loading="lazy" {{ img(c.blok8.foto14) }}></a>
+<a aria-hidden="true" href="https://www.instagram.com/dogs.across.borders/" rel="noopener" tabindex="-1"><img alt="{{ c.blok8.foto15_alt|e }}" loading="lazy" {{ img(c.blok8.foto15) }}></a>
+<a aria-hidden="true" href="https://www.instagram.com/dogs.across.borders/" rel="noopener" tabindex="-1"><img alt="{{ c.blok8.foto16_alt|e }}" loading="lazy" {{ img(c.blok8.foto16) }}></a>
+<a aria-hidden="true" href="https://www.instagram.com/dogs.across.borders/" rel="noopener" tabindex="-1"><img alt="{{ c.blok8.foto17_alt|e }}" loading="lazy" {{ img(c.blok8.foto17) }}></a>
+<a aria-hidden="true" href="https://www.instagram.com/dogs.across.borders/" rel="noopener" tabindex="-1"><img alt="{{ c.blok8.foto18_alt|e }}" loading="lazy" {{ img(c.blok8.foto18) }}></a>
+<a aria-hidden="true" href="https://www.instagram.com/dogs.across.borders/" rel="noopener" tabindex="-1"><img alt="{{ c.blok8.foto19_alt|e }}" loading="lazy" {{ img(c.blok8.foto19) }}></a>
+<a aria-hidden="true" href="https://www.instagram.com/dogs.across.borders/" rel="noopener" tabindex="-1"><img alt="{{ c.blok8.foto20_alt|e }}" loading="lazy" {{ img(c.blok8.foto20) }}></a>
+<a aria-hidden="true" href="https://www.instagram.com/dogs.across.borders/" rel="noopener" tabindex="-1"><img alt="{{ c.blok8.foto21_alt|e }}" loading="lazy" {{ img(c.blok8.foto21) }}></a>
+<a aria-hidden="true" href="https://www.instagram.com/dogs.across.borders/" rel="noopener" tabindex="-1"><img alt="{{ c.blok8.foto22_alt|e }}" loading="lazy" {{ img(c.blok8.foto22) }}></a>
+<a aria-hidden="true" href="https://www.instagram.com/dogs.across.borders/" rel="noopener" tabindex="-1"><img alt="{{ c.blok8.foto23_alt|e }}" loading="lazy" {{ img(c.blok8.foto23) }}></a>
+<a aria-hidden="true" href="https://www.instagram.com/dogs.across.borders/" rel="noopener" tabindex="-1"><img alt="{{ c.blok8.foto24_alt|e }}" loading="lazy" {{ img(c.blok8.foto24) }}></a>
+<a aria-hidden="true" href="https://www.instagram.com/dogs.across.borders/" rel="noopener" tabindex="-1"><img alt="{{ c.blok8.foto25_alt|e }}" loading="lazy" {{ img(c.blok8.foto25) }}></a>
+<a aria-hidden="true" href="https://www.instagram.com/dogs.across.borders/" rel="noopener" tabindex="-1"><img alt="{{ c.blok8.foto26_alt|e }}" loading="lazy" {{ img(c.blok8.foto26) }}></a>
+<a aria-hidden="true" href="https://www.instagram.com/dogs.across.borders/" rel="noopener" tabindex="-1"><img alt="{{ c.blok8.foto27_alt|e }}" loading="lazy" {{ img(c.blok8.foto27) }}></a>
+<a aria-hidden="true" href="https://www.instagram.com/dogs.across.borders/" rel="noopener" tabindex="-1"><img alt="{{ c.blok8.foto28_alt|e }}" loading="lazy" {{ img(c.blok8.foto28) }}></a>
+</div>
+</div>
+<div class="container actions" style="justify-content:center;margin-top:2.2rem">
+<a class="btn btn-outline" href="https://www.instagram.com/dogs.across.borders/" rel="noopener">{{ c.blok8.knop1|inline }}</a>
+</div>
+</section>
+<section class="section section-green">
+<div class="container cta-block">
+{{ c.blok9.kopje1|para('<p class="eyebrow">') }}
+<h2>{{ c.blok9.titel1|inline }}</h2>
+{{ c.blok9.tekst1|para('<p>') }}
+<div class="actions" style="justify-content:center">
+<a class="btn btn-light" href="index.html#fotografie">{{ c.blok9.knop1|inline }}</a>
+<a class="text-link" href="cadeaubon.html">{{ c.blok9.knop2|inline }}</a>
+</div>
+</div>
+</section>
+</main>
+<footer class="site-footer">
+<div class="container footer-simple">
+<a class="footer-brand" href="index.html"><img alt="Pootografie logo" height="42" loading="lazy" src="img/logo-pootografie-embleem.png" width="40"><span>Pootografie</span></a>
+<ul class="footer-contact">
+<li><a href="mailto:{{ site.email }}">{{ site.email }}</a></li>
+<li><a href="https://www.instagram.com/dogs.across.borders/" rel="noopener"><svg aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" viewBox="0 0 24 24"><rect height="17" rx="5" width="17" x="3.5" y="3.5"></rect><circle cx="12" cy="12" r="4"></circle><circle cx="17.2" cy="6.8" fill="currentColor" r=".6"></circle></svg><span>@dogs.across.borders</span></a></li>
+</ul>
+<p class="footer-legal">&copy; Pootografie &middot; <a href="emotionele-hondenfotografie.html#faq">Veelgestelde vragen</a> &middot; <a href="algemene-voorwaarden.html">Algemene voorwaarden</a> &middot; <a href="privacy.html">Privacy</a></p>
+</div>
+</footer>
+<div class="mobile-cta"><a class="btn" href="contact.html">Vraag een fotoshoot aan</a></div>
+<a aria-label="Stuur Joah een bericht via WhatsApp" class="wa-float" href="https://wa.me/31643293809?text=Hoi%20Joah%21%20Ik%20heb%20een%20vraag%20over%20een%20fotoshoot." rel="noopener" target="_blank"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z" fill="currentColor"></path></svg><span class="wa-label">Vraag het via WhatsApp</span></a>
+<script defer src="js/main.js?v={{ v }}"></script>
+</body>
+</html>

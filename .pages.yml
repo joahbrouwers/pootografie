@@ -1,0 +1,3019 @@
+media:
+  input: static/img
+  output: /img
+content:
+- name: verhalen
+  label: Verhalen van honden
+  type: collection
+  path: content/verhalen
+  filename: '{primary}.md'
+  view:
+    fields:
+    - titel
+    - hond
+    - datum
+    primary: titel
+  fields:
+  - name: titel
+    label: Titel van het verhaal
+    type: string
+    required: true
+  - name: hond
+    label: Naam van de hond
+    type: string
+  - name: datum
+    label: Datum
+    type: date
+  - name: samenvatting
+    label: Korte samenvatting (op de overzichtspagina)
+    type: text
+  - name: foto
+    label: Hoofdfoto
+    type: image
+  - name: fotobeschrijving
+    label: 'Hoofdfoto: korte beschrijving (voor Google en blinden)'
+    type: string
+  - name: fotos
+    label: Meer foto's
+    type: image
+    options:
+      multiple: true
+  - name: body
+    label: Het verhaal
+    type: rich-text
+  - name: verbergen
+    label: Nog niet tonen op de website (concept)
+    type: boolean
+- name: reviews
+  label: Reviews
+  type: file
+  path: content/reviews.yml
+  fields:
+  - name: reviews
+    label: Reviews (de volgorde hier is de volgorde op de site)
+    type: object
+    list: true
+    fields:
+    - name: naam
+      label: Naam
+      type: string
+    - name: tekst
+      label: Review
+      type: text
+    - name: foto
+      label: Foto
+      type: image
+    - name: fotobeschrijving
+      label: 'Foto: korte beschrijving'
+      type: string
+- name: pagina-index
+  label: 'Pagina: Home'
+  type: file
+  path: content/pages/index.yml
+  fields:
+  - name: seo
+    label: 'Google: titel en beschrijving'
+    type: object
+    fields:
+    - name: titel
+      label: Titel in Google en het browsertabblad
+      type: string
+    - name: beschrijving
+      label: Beschrijving in Google
+      type: text
+  - name: blok1
+    label: 'Blok 1: Foto''s waarbij je denkt: dat is míjn hond.'
+    type: object
+    fields:
+    - name: foto1
+      label: Foto 1
+      type: image
+    - name: foto1_alt
+      label: 'Foto 1: korte beschrijving (voor Google en blinden)'
+      type: string
+    - name: foto2
+      label: Foto 2
+      type: image
+    - name: foto2_alt
+      label: 'Foto 2: korte beschrijving (voor Google en blinden)'
+      type: string
+    - name: foto3
+      label: Foto 3
+      type: image
+    - name: foto3_alt
+      label: 'Foto 3: korte beschrijving (voor Google en blinden)'
+      type: string
+    - name: foto4
+      label: Foto 4
+      type: image
+    - name: foto4_alt
+      label: 'Foto 4: korte beschrijving (voor Google en blinden)'
+      type: string
+    - name: foto5
+      label: Foto 5
+      type: image
+    - name: foto5_alt
+      label: 'Foto 5: korte beschrijving (voor Google en blinden)'
+      type: string
+    - name: foto6
+      label: Foto 6
+      type: image
+    - name: foto6_alt
+      label: 'Foto 6: korte beschrijving (voor Google en blinden)'
+      type: string
+    - name: foto7
+      label: Foto 7
+      type: image
+    - name: foto7_alt
+      label: 'Foto 7: korte beschrijving (voor Google en blinden)'
+      type: string
+    - name: foto8
+      label: Foto 8
+      type: image
+    - name: foto8_alt
+      label: 'Foto 8: korte beschrijving (voor Google en blinden)'
+      type: string
+    - name: kopje1
+      label: Klein kopje 1
+      type: string
+    - name: titel1
+      label: Titel 1
+      type: string
+    - name: intro1
+      label: Intro 1
+      type: text
+    - name: knop1
+      label: Knoptekst 1
+      type: string
+    - name: knop2
+      label: Knoptekst 2
+      type: string
+  - name: blok2
+    label: 'Blok 2: Welke fotoshoot past bij jou?'
+    type: object
+    fields:
+    - name: intro1
+      label: Intro 1
+      type: text
+    - name: kopje1
+      label: Klein kopje 1
+      type: string
+    - name: titel1
+      label: Titel 1
+      type: string
+    - name: foto1
+      label: Foto 1
+      type: image
+    - name: foto1_alt
+      label: 'Foto 1: korte beschrijving (voor Google en blinden)'
+      type: string
+    - name: kopje2
+      label: Klein kopje 2
+      type: string
+    - name: kop1
+      label: Kop 1
+      type: string
+    - name: tekst1
+      label: Tekst 1
+      type: text
+    - name: knop1
+      label: Knoptekst 1
+      type: string
+    - name: foto2
+      label: Foto 2
+      type: image
+    - name: foto2_alt
+      label: 'Foto 2: korte beschrijving (voor Google en blinden)'
+      type: string
+    - name: kopje3
+      label: Klein kopje 3
+      type: string
+    - name: kop2
+      label: Kop 2
+      type: string
+    - name: tekst2
+      label: Tekst 2
+      type: text
+    - name: knop2
+      label: Knoptekst 2
+      type: string
+    - name: tekst3
+      label: Tekst 3
+      type: string
+    - name: tekst4
+      label: Tekst 4
+      type: string
+    - name: tekst5
+      label: Tekst 5
+      type: string
+    - name: tekst6
+      label: Tekst 6
+      type: string
+  - name: blok3
+    label: 'Blok 3: Hoi, ik ben Joah'
+    type: object
+    fields:
+    - name: foto1
+      label: Foto 1
+      type: image
+    - name: foto1_alt
+      label: 'Foto 1: korte beschrijving (voor Google en blinden)'
+      type: string
+    - name: kopje1
+      label: Klein kopje 1
+      type: string
+    - name: titel1
+      label: Titel 1
+      type: string
+    - name: tekst1
+      label: Tekst 1
+      type: rich-text
+    - name: tekst2
+      label: Tekst 2
+      type: rich-text
+    - name: tekst3
+      label: Tekst 3
+      type: text
+    - name: knop1
+      label: Knoptekst 1
+      type: string
+  - name: blok4
+    label: 'Blok 4: Wat baasjes zeggen'
+    type: object
+    fields:
+    - name: kopje1
+      label: Klein kopje 1
+      type: string
+    - name: titel1
+      label: Titel 1
+      type: string
+  - name: blok5
+    label: 'Blok 5: Van aanvraag tot jouw foto''s'
+    type: object
+    fields:
+    - name: kopje1
+      label: Klein kopje 1
+      type: string
+    - name: titel1
+      label: Titel 1
+      type: string
+    - name: kop1
+      label: Kop 1
+      type: string
+    - name: tekst1
+      label: Tekst 1
+      type: text
+    - name: kop2
+      label: Kop 2
+      type: string
+    - name: tekst2
+      label: Tekst 2
+      type: text
+    - name: kop3
+      label: Kop 3
+      type: string
+    - name: tekst3
+      label: Tekst 3
+      type: text
+    - name: kop4
+      label: Kop 4
+      type: string
+    - name: tekst4
+      label: Tekst 4
+      type: text
+    - name: kop5
+      label: Kop 5
+      type: string
+    - name: tekst5
+      label: Tekst 5
+      type: text
+    - name: kop6
+      label: Kop 6
+      type: string
+    - name: tekst6
+      label: Tekst 6
+      type: text
+  - name: blok6
+    label: 'Blok 6: Laten we het karakter van jouw hond vastleggen'
+    type: object
+    fields:
+    - name: kopje1
+      label: Klein kopje 1
+      type: string
+    - name: titel1
+      label: Titel 1
+      type: string
+    - name: tekst1
+      label: Tekst 1
+      type: text
+    - name: knop1
+      label: Knoptekst 1
+      type: string
+    - name: knop2
+      label: Knoptekst 2
+      type: string
+- name: pagina-emotionele-hondenfotografie
+  label: 'Pagina: Emotionele hondenfotografie'
+  type: file
+  path: content/pages/emotionele-hondenfotografie.yml
+  fields:
+  - name: seo
+    label: 'Google: titel en beschrijving'
+    type: object
+    fields:
+    - name: titel
+      label: Titel in Google en het browsertabblad
+      type: string
+    - name: beschrijving
+      label: Beschrijving in Google
+      type: text
+  - name: blok1
+    label: 'Blok 1: Emotionele hondenfotografie'
+    type: object
+    fields:
+    - name: foto1
+      label: Foto 1
+      type: image
+    - name: foto1_alt
+      label: 'Foto 1: korte beschrijving (voor Google en blinden)'
+      type: string
+    - name: foto2
+      label: Foto 2
+      type: image
+    - name: foto2_alt
+      label: 'Foto 2: korte beschrijving (voor Google en blinden)'
+      type: string
+    - name: foto3
+      label: Foto 3
+      type: image
+    - name: foto3_alt
+      label: 'Foto 3: korte beschrijving (voor Google en blinden)'
+      type: string
+    - name: foto4
+      label: Foto 4
+      type: image
+    - name: foto4_alt
+      label: 'Foto 4: korte beschrijving (voor Google en blinden)'
+      type: string
+    - name: titel1
+      label: Titel 1
+      type: string
+    - name: intro1
+      label: Intro 1
+      type: text
+    - name: knop1
+      label: Knoptekst 1
+      type: string
+    - name: knop2
+      label: Knoptekst 2
+      type: string
+  - name: blok2
+    label: 'Blok 2: Meer dan hoe je hond eruitziet'
+    type: object
+    fields:
+    - name: kopje1
+      label: Klein kopje 1
+      type: string
+    - name: titel1
+      label: Titel 1
+      type: string
+    - name: foto1
+      label: Foto 1
+      type: image
+    - name: foto1_alt
+      label: 'Foto 1: korte beschrijving (voor Google en blinden)'
+      type: string
+    - name: kop1
+      label: Kop 1
+      type: string
+    - name: tekst1
+      label: Tekst 1
+      type: text
+    - name: foto2
+      label: Foto 2
+      type: image
+    - name: foto2_alt
+      label: 'Foto 2: korte beschrijving (voor Google en blinden)'
+      type: string
+    - name: kop2
+      label: Kop 2
+      type: string
+    - name: tekst2
+      label: Tekst 2
+      type: text
+    - name: foto3
+      label: Foto 3
+      type: image
+    - name: foto3_alt
+      label: 'Foto 3: korte beschrijving (voor Google en blinden)'
+      type: string
+    - name: kop3
+      label: Kop 3
+      type: string
+    - name: tekst3
+      label: Tekst 3
+      type: text
+  - name: blok3
+    label: 'Blok 3: Emotionele portretten'
+    type: object
+    fields:
+    - name: foto1
+      label: Foto 1
+      type: image
+    - name: foto1_alt
+      label: 'Foto 1: korte beschrijving (voor Google en blinden)'
+      type: string
+    - name: foto2
+      label: Foto 2
+      type: image
+    - name: foto2_alt
+      label: 'Foto 2: korte beschrijving (voor Google en blinden)'
+      type: string
+    - name: foto3
+      label: Foto 3
+      type: image
+    - name: foto3_alt
+      label: 'Foto 3: korte beschrijving (voor Google en blinden)'
+      type: string
+    - name: foto4
+      label: Foto 4
+      type: image
+    - name: foto4_alt
+      label: 'Foto 4: korte beschrijving (voor Google en blinden)'
+      type: string
+    - name: foto5
+      label: Foto 5
+      type: image
+    - name: foto5_alt
+      label: 'Foto 5: korte beschrijving (voor Google en blinden)'
+      type: string
+    - name: foto6
+      label: Foto 6
+      type: image
+    - name: foto6_alt
+      label: 'Foto 6: korte beschrijving (voor Google en blinden)'
+      type: string
+    - name: foto7
+      label: Foto 7
+      type: image
+    - name: foto7_alt
+      label: 'Foto 7: korte beschrijving (voor Google en blinden)'
+      type: string
+    - name: foto8
+      label: Foto 8
+      type: image
+    - name: foto8_alt
+      label: 'Foto 8: korte beschrijving (voor Google en blinden)'
+      type: string
+    - name: foto9
+      label: Foto 9
+      type: image
+    - name: foto9_alt
+      label: 'Foto 9: korte beschrijving (voor Google en blinden)'
+      type: string
+    - name: foto10
+      label: Foto 10
+      type: image
+    - name: foto10_alt
+      label: 'Foto 10: korte beschrijving (voor Google en blinden)'
+      type: string
+    - name: foto11
+      label: Foto 11
+      type: image
+    - name: foto11_alt
+      label: 'Foto 11: korte beschrijving (voor Google en blinden)'
+      type: string
+    - name: foto12
+      label: Foto 12
+      type: image
+    - name: foto12_alt
+      label: 'Foto 12: korte beschrijving (voor Google en blinden)'
+      type: string
+    - name: foto13
+      label: Foto 13
+      type: image
+    - name: foto13_alt
+      label: 'Foto 13: korte beschrijving (voor Google en blinden)'
+      type: string
+    - name: foto14
+      label: Foto 14
+      type: image
+    - name: foto14_alt
+      label: 'Foto 14: korte beschrijving (voor Google en blinden)'
+      type: string
+    - name: foto15
+      label: Foto 15
+      type: image
+    - name: foto15_alt
+      label: 'Foto 15: korte beschrijving (voor Google en blinden)'
+      type: string
+    - name: foto16
+      label: Foto 16
+      type: image
+    - name: foto16_alt
+      label: 'Foto 16: korte beschrijving (voor Google en blinden)'
+      type: string
+    - name: foto17
+      label: Foto 17
+      type: image
+    - name: foto17_alt
+      label: 'Foto 17: korte beschrijving (voor Google en blinden)'
+      type: string
+    - name: foto18
+      label: Foto 18
+      type: image
+    - name: foto18_alt
+      label: 'Foto 18: korte beschrijving (voor Google en blinden)'
+      type: string
+    - name: foto19
+      label: Foto 19
+      type: image
+    - name: foto19_alt
+      label: 'Foto 19: korte beschrijving (voor Google en blinden)'
+      type: string
+    - name: foto20
+      label: Foto 20
+      type: image
+    - name: foto20_alt
+      label: 'Foto 20: korte beschrijving (voor Google en blinden)'
+      type: string
+    - name: foto21
+      label: Foto 21
+      type: image
+    - name: foto21_alt
+      label: 'Foto 21: korte beschrijving (voor Google en blinden)'
+      type: string
+    - name: foto22
+      label: Foto 22
+      type: image
+    - name: foto22_alt
+      label: 'Foto 22: korte beschrijving (voor Google en blinden)'
+      type: string
+    - name: foto23
+      label: Foto 23
+      type: image
+    - name: foto23_alt
+      label: 'Foto 23: korte beschrijving (voor Google en blinden)'
+      type: string
+    - name: foto24
+      label: Foto 24
+      type: image
+    - name: foto24_alt
+      label: 'Foto 24: korte beschrijving (voor Google en blinden)'
+      type: string
+    - name: kopje1
+      label: Klein kopje 1
+      type: string
+    - name: titel1
+      label: Titel 1
+      type: string
+    - name: foto25
+      label: Foto 25
+      type: image
+    - name: foto25_alt
+      label: 'Foto 25: korte beschrijving (voor Google en blinden)'
+      type: string
+    - name: foto26
+      label: Foto 26
+      type: image
+    - name: foto26_alt
+      label: 'Foto 26: korte beschrijving (voor Google en blinden)'
+      type: string
+    - name: foto27
+      label: Foto 27
+      type: image
+    - name: foto27_alt
+      label: 'Foto 27: korte beschrijving (voor Google en blinden)'
+      type: string
+    - name: foto28
+      label: Foto 28
+      type: image
+    - name: foto28_alt
+      label: 'Foto 28: korte beschrijving (voor Google en blinden)'
+      type: string
+    - name: foto29
+      label: Foto 29
+      type: image
+    - name: foto29_alt
+      label: 'Foto 29: korte beschrijving (voor Google en blinden)'
+      type: string
+    - name: foto30
+      label: Foto 30
+      type: image
+    - name: foto30_alt
+      label: 'Foto 30: korte beschrijving (voor Google en blinden)'
+      type: string
+    - name: foto31
+      label: Foto 31
+      type: image
+    - name: foto31_alt
+      label: 'Foto 31: korte beschrijving (voor Google en blinden)'
+      type: string
+    - name: foto32
+      label: Foto 32
+      type: image
+    - name: foto32_alt
+      label: 'Foto 32: korte beschrijving (voor Google en blinden)'
+      type: string
+    - name: foto33
+      label: Foto 33
+      type: image
+    - name: foto33_alt
+      label: 'Foto 33: korte beschrijving (voor Google en blinden)'
+      type: string
+    - name: tekst1
+      label: Tekst 1
+      type: text
+    - name: knop1
+      label: Knoptekst 1
+      type: string
+  - name: blok4
+    label: 'Blok 4: Maak er jouw fotoshoot van'
+    type: object
+    fields:
+    - name: foto1
+      label: Foto 1
+      type: image
+    - name: foto1_alt
+      label: 'Foto 1: korte beschrijving (voor Google en blinden)'
+      type: string
+    - name: kopje1
+      label: Klein kopje 1
+      type: string
+    - name: titel1
+      label: Titel 1
+      type: string
+    - name: prijs1
+      label: Prijs 1
+      type: string
+    - name: prijs2
+      label: Prijs 2
+      type: string
+    - name: kop1
+      label: Kop 1
+      type: string
+    - name: tekst1
+      label: Tekst 1
+      type: text
+    - name: kop2
+      label: Kop 2
+      type: string
+    - name: tekst2
+      label: Tekst 2
+      type: text
+    - name: kop3
+      label: Kop 3
+      type: string
+    - name: tekst3
+      label: Tekst 3
+      type: text
+    - name: kop4
+      label: Kop 4
+      type: string
+    - name: tekst4
+      label: Tekst 4
+      type: text
+    - name: knop1
+      label: Knoptekst 1
+      type: string
+    - name: knop2
+      label: Knoptekst 2
+      type: string
+  - name: blok5
+    label: 'Blok 5: Van aanvraag tot jouw foto''s'
+    type: object
+    fields:
+    - name: kopje1
+      label: Klein kopje 1
+      type: string
+    - name: titel1
+      label: Titel 1
+      type: string
+    - name: kop1
+      label: Kop 1
+      type: string
+    - name: tekst1
+      label: Tekst 1
+      type: text
+    - name: kop2
+      label: Kop 2
+      type: string
+    - name: tekst2
+      label: Tekst 2
+      type: text
+    - name: kop3
+      label: Kop 3
+      type: string
+    - name: tekst3
+      label: Tekst 3
+      type: text
+    - name: kop4
+      label: Kop 4
+      type: string
+    - name: tekst4
+      label: Tekst 4
+      type: text
+    - name: kop5
+      label: Kop 5
+      type: string
+    - name: tekst5
+      label: Tekst 5
+      type: text
+    - name: kop6
+      label: Kop 6
+      type: string
+    - name: tekst6
+      label: Tekst 6
+      type: text
+    - name: knop1
+      label: Knoptekst 1
+      type: string
+  - name: blok6
+    label: 'Blok 6: Wat baasjes zeggen'
+    type: object
+    fields:
+    - name: kopje1
+      label: Klein kopje 1
+      type: string
+    - name: titel1
+      label: Titel 1
+      type: string
+  - name: blok7
+    label: 'Blok 7: Veelgestelde vragen'
+    type: object
+    fields:
+    - name: titel1
+      label: Titel 1
+      type: string
+    - name: vraag1
+      label: Vraag 1
+      type: string
+    - name: antwoord1
+      label: Antwoord 1
+      type: text
+    - name: vraag2
+      label: Vraag 2
+      type: string
+    - name: antwoord2
+      label: Antwoord 2
+      type: rich-text
+    - name: vraag3
+      label: Vraag 3
+      type: string
+    - name: antwoord3
+      label: Antwoord 3
+      type: rich-text
+    - name: vraag4
+      label: Vraag 4
+      type: string
+    - name: antwoord4
+      label: Antwoord 4
+      type: text
+    - name: vraag5
+      label: Vraag 5
+      type: string
+    - name: antwoord5
+      label: Antwoord 5
+      type: text
+    - name: vraag6
+      label: Vraag 6
+      type: string
+    - name: antwoord6
+      label: Antwoord 6
+      type: text
+    - name: vraag7
+      label: Vraag 7
+      type: string
+    - name: antwoord7
+      label: Antwoord 7
+      type: text
+    - name: vraag8
+      label: Vraag 8
+      type: string
+    - name: antwoord8
+      label: Antwoord 8
+      type: text
+    - name: knop1
+      label: Knoptekst 1
+      type: string
+  - name: blok8
+    label: 'Blok 8: Bekijk ook de artistieke fotoshoot'
+    type: object
+    fields:
+    - name: foto1
+      label: Foto 1
+      type: image
+    - name: foto1_alt
+      label: 'Foto 1: korte beschrijving (voor Google en blinden)'
+      type: string
+    - name: kopje1
+      label: Klein kopje 1
+      type: string
+    - name: titel1
+      label: Titel 1
+      type: string
+    - name: tekst1
+      label: Tekst 1
+      type: text
+    - name: tekst2
+      label: Tekst 2
+      type: string
+  - name: blok9
+    label: 'Blok 9: Laten we het karakter van jouw hond vastleggen'
+    type: object
+    fields:
+    - name: kopje1
+      label: Klein kopje 1
+      type: string
+    - name: titel1
+      label: Titel 1
+      type: string
+    - name: tekst1
+      label: Tekst 1
+      type: text
+    - name: knop1
+      label: Knoptekst 1
+      type: string
+    - name: knop2
+      label: Knoptekst 2
+      type: string
+- name: pagina-artistieke-hondenfotografie
+  label: 'Pagina: Artistieke hondenfotografie'
+  type: file
+  path: content/pages/artistieke-hondenfotografie.yml
+  fields:
+  - name: seo
+    label: 'Google: titel en beschrijving'
+    type: object
+    fields:
+    - name: titel
+      label: Titel in Google en het browsertabblad
+      type: string
+    - name: beschrijving
+      label: Beschrijving in Google
+      type: text
+  - name: blok1
+    label: 'Blok 1: Artistieke hondenfotografie'
+    type: object
+    fields:
+    - name: foto1
+      label: Foto 1
+      type: image
+    - name: foto1_alt
+      label: 'Foto 1: korte beschrijving (voor Google en blinden)'
+      type: string
+    - name: foto2
+      label: Foto 2
+      type: image
+    - name: foto2_alt
+      label: 'Foto 2: korte beschrijving (voor Google en blinden)'
+      type: string
+    - name: foto3
+      label: Foto 3
+      type: image
+    - name: foto3_alt
+      label: 'Foto 3: korte beschrijving (voor Google en blinden)'
+      type: string
+    - name: foto4
+      label: Foto 4
+      type: image
+    - name: foto4_alt
+      label: 'Foto 4: korte beschrijving (voor Google en blinden)'
+      type: string
+    - name: titel1
+      label: Titel 1
+      type: string
+    - name: intro1
+      label: Intro 1
+      type: text
+    - name: knop1
+      label: Knoptekst 1
+      type: string
+    - name: knop2
+      label: Knoptekst 2
+      type: string
+  - name: blok2
+    label: 'Blok 2: Kunst met karakter'
+    type: object
+    fields:
+    - name: kopje1
+      label: Klein kopje 1
+      type: string
+    - name: titel1
+      label: Titel 1
+      type: string
+    - name: foto1
+      label: Foto 1
+      type: image
+    - name: foto1_alt
+      label: 'Foto 1: korte beschrijving (voor Google en blinden)'
+      type: string
+    - name: kop1
+      label: Kop 1
+      type: string
+    - name: tekst1
+      label: Tekst 1
+      type: text
+    - name: foto2
+      label: Foto 2
+      type: image
+    - name: foto2_alt
+      label: 'Foto 2: korte beschrijving (voor Google en blinden)'
+      type: string
+    - name: kop2
+      label: Kop 2
+      type: string
+    - name: tekst2
+      label: Tekst 2
+      type: text
+    - name: foto3
+      label: Foto 3
+      type: image
+    - name: foto3_alt
+      label: 'Foto 3: korte beschrijving (voor Google en blinden)'
+      type: string
+    - name: kop3
+      label: Kop 3
+      type: string
+    - name: tekst3
+      label: Tekst 3
+      type: text
+  - name: blok3
+    label: 'Blok 3: Artistieke portretten'
+    type: object
+    fields:
+    - name: foto1
+      label: Foto 1
+      type: image
+    - name: foto1_alt
+      label: 'Foto 1: korte beschrijving (voor Google en blinden)'
+      type: string
+    - name: foto2
+      label: Foto 2
+      type: image
+    - name: foto2_alt
+      label: 'Foto 2: korte beschrijving (voor Google en blinden)'
+      type: string
+    - name: foto3
+      label: Foto 3
+      type: image
+    - name: foto3_alt
+      label: 'Foto 3: korte beschrijving (voor Google en blinden)'
+      type: string
+    - name: foto4
+      label: Foto 4
+      type: image
+    - name: foto4_alt
+      label: 'Foto 4: korte beschrijving (voor Google en blinden)'
+      type: string
+    - name: foto5
+      label: Foto 5
+      type: image
+    - name: foto5_alt
+      label: 'Foto 5: korte beschrijving (voor Google en blinden)'
+      type: string
+    - name: foto6
+      label: Foto 6
+      type: image
+    - name: foto6_alt
+      label: 'Foto 6: korte beschrijving (voor Google en blinden)'
+      type: string
+    - name: foto7
+      label: Foto 7
+      type: image
+    - name: foto7_alt
+      label: 'Foto 7: korte beschrijving (voor Google en blinden)'
+      type: string
+    - name: foto8
+      label: Foto 8
+      type: image
+    - name: foto8_alt
+      label: 'Foto 8: korte beschrijving (voor Google en blinden)'
+      type: string
+    - name: foto9
+      label: Foto 9
+      type: image
+    - name: foto9_alt
+      label: 'Foto 9: korte beschrijving (voor Google en blinden)'
+      type: string
+    - name: foto10
+      label: Foto 10
+      type: image
+    - name: foto10_alt
+      label: 'Foto 10: korte beschrijving (voor Google en blinden)'
+      type: string
+    - name: foto11
+      label: Foto 11
+      type: image
+    - name: foto11_alt
+      label: 'Foto 11: korte beschrijving (voor Google en blinden)'
+      type: string
+    - name: foto12
+      label: Foto 12
+      type: image
+    - name: foto12_alt
+      label: 'Foto 12: korte beschrijving (voor Google en blinden)'
+      type: string
+    - name: foto13
+      label: Foto 13
+      type: image
+    - name: foto13_alt
+      label: 'Foto 13: korte beschrijving (voor Google en blinden)'
+      type: string
+    - name: foto14
+      label: Foto 14
+      type: image
+    - name: foto14_alt
+      label: 'Foto 14: korte beschrijving (voor Google en blinden)'
+      type: string
+    - name: foto15
+      label: Foto 15
+      type: image
+    - name: foto15_alt
+      label: 'Foto 15: korte beschrijving (voor Google en blinden)'
+      type: string
+    - name: foto16
+      label: Foto 16
+      type: image
+    - name: foto16_alt
+      label: 'Foto 16: korte beschrijving (voor Google en blinden)'
+      type: string
+    - name: foto17
+      label: Foto 17
+      type: image
+    - name: foto17_alt
+      label: 'Foto 17: korte beschrijving (voor Google en blinden)'
+      type: string
+    - name: foto18
+      label: Foto 18
+      type: image
+    - name: foto18_alt
+      label: 'Foto 18: korte beschrijving (voor Google en blinden)'
+      type: string
+    - name: foto19
+      label: Foto 19
+      type: image
+    - name: foto19_alt
+      label: 'Foto 19: korte beschrijving (voor Google en blinden)'
+      type: string
+    - name: foto20
+      label: Foto 20
+      type: image
+    - name: foto20_alt
+      label: 'Foto 20: korte beschrijving (voor Google en blinden)'
+      type: string
+    - name: foto21
+      label: Foto 21
+      type: image
+    - name: foto21_alt
+      label: 'Foto 21: korte beschrijving (voor Google en blinden)'
+      type: string
+    - name: foto22
+      label: Foto 22
+      type: image
+    - name: foto22_alt
+      label: 'Foto 22: korte beschrijving (voor Google en blinden)'
+      type: string
+    - name: foto23
+      label: Foto 23
+      type: image
+    - name: foto23_alt
+      label: 'Foto 23: korte beschrijving (voor Google en blinden)'
+      type: string
+    - name: foto24
+      label: Foto 24
+      type: image
+    - name: foto24_alt
+      label: 'Foto 24: korte beschrijving (voor Google en blinden)'
+      type: string
+    - name: kopje1
+      label: Klein kopje 1
+      type: string
+    - name: titel1
+      label: Titel 1
+      type: string
+    - name: foto25
+      label: Foto 25
+      type: image
+    - name: foto25_alt
+      label: 'Foto 25: korte beschrijving (voor Google en blinden)'
+      type: string
+    - name: foto26
+      label: Foto 26
+      type: image
+    - name: foto26_alt
+      label: 'Foto 26: korte beschrijving (voor Google en blinden)'
+      type: string
+    - name: foto27
+      label: Foto 27
+      type: image
+    - name: foto27_alt
+      label: 'Foto 27: korte beschrijving (voor Google en blinden)'
+      type: string
+    - name: foto28
+      label: Foto 28
+      type: image
+    - name: foto28_alt
+      label: 'Foto 28: korte beschrijving (voor Google en blinden)'
+      type: string
+    - name: foto29
+      label: Foto 29
+      type: image
+    - name: foto29_alt
+      label: 'Foto 29: korte beschrijving (voor Google en blinden)'
+      type: string
+    - name: foto30
+      label: Foto 30
+      type: image
+    - name: foto30_alt
+      label: 'Foto 30: korte beschrijving (voor Google en blinden)'
+      type: string
+    - name: foto31
+      label: Foto 31
+      type: image
+    - name: foto31_alt
+      label: 'Foto 31: korte beschrijving (voor Google en blinden)'
+      type: string
+    - name: foto32
+      label: Foto 32
+      type: image
+    - name: foto32_alt
+      label: 'Foto 32: korte beschrijving (voor Google en blinden)'
+      type: string
+    - name: foto33
+      label: Foto 33
+      type: image
+    - name: foto33_alt
+      label: 'Foto 33: korte beschrijving (voor Google en blinden)'
+      type: string
+    - name: tekst1
+      label: Tekst 1
+      type: text
+    - name: knop1
+      label: Knoptekst 1
+      type: string
+  - name: blok4
+    label: 'Blok 4: Maak er jouw fotoshoot van'
+    type: object
+    fields:
+    - name: foto1
+      label: Foto 1
+      type: image
+    - name: foto1_alt
+      label: 'Foto 1: korte beschrijving (voor Google en blinden)'
+      type: string
+    - name: kopje1
+      label: Klein kopje 1
+      type: string
+    - name: titel1
+      label: Titel 1
+      type: string
+    - name: prijs1
+      label: Prijs 1
+      type: string
+    - name: prijs2
+      label: Prijs 2
+      type: string
+    - name: kop1
+      label: Kop 1
+      type: string
+    - name: tekst1
+      label: Tekst 1
+      type: text
+    - name: kop2
+      label: Kop 2
+      type: string
+    - name: tekst2
+      label: Tekst 2
+      type: text
+    - name: kop3
+      label: Kop 3
+      type: string
+    - name: tekst3
+      label: Tekst 3
+      type: text
+    - name: kop4
+      label: Kop 4
+      type: string
+    - name: tekst4
+      label: Tekst 4
+      type: text
+    - name: knop1
+      label: Knoptekst 1
+      type: string
+    - name: knop2
+      label: Knoptekst 2
+      type: string
+  - name: blok5
+    label: 'Blok 5: Van aanvraag tot kunstwerk'
+    type: object
+    fields:
+    - name: kopje1
+      label: Klein kopje 1
+      type: string
+    - name: titel1
+      label: Titel 1
+      type: string
+    - name: kop1
+      label: Kop 1
+      type: string
+    - name: tekst1
+      label: Tekst 1
+      type: text
+    - name: kop2
+      label: Kop 2
+      type: string
+    - name: tekst2
+      label: Tekst 2
+      type: text
+    - name: kop3
+      label: Kop 3
+      type: string
+    - name: tekst3
+      label: Tekst 3
+      type: text
+    - name: kop4
+      label: Kop 4
+      type: string
+    - name: tekst4
+      label: Tekst 4
+      type: text
+    - name: kop5
+      label: Kop 5
+      type: string
+    - name: tekst5
+      label: Tekst 5
+      type: text
+    - name: kop6
+      label: Kop 6
+      type: string
+    - name: tekst6
+      label: Tekst 6
+      type: text
+    - name: knop1
+      label: Knoptekst 1
+      type: string
+  - name: blok6
+    label: 'Blok 6: Wat baasjes zeggen'
+    type: object
+    fields:
+    - name: kopje1
+      label: Klein kopje 1
+      type: string
+    - name: titel1
+      label: Titel 1
+      type: string
+  - name: blok7
+    label: 'Blok 7: Veelgestelde vragen'
+    type: object
+    fields:
+    - name: titel1
+      label: Titel 1
+      type: string
+    - name: vraag1
+      label: Vraag 1
+      type: string
+    - name: antwoord1
+      label: Antwoord 1
+      type: text
+    - name: vraag2
+      label: Vraag 2
+      type: string
+    - name: antwoord2
+      label: Antwoord 2
+      type: rich-text
+    - name: vraag3
+      label: Vraag 3
+      type: string
+    - name: antwoord3
+      label: Antwoord 3
+      type: rich-text
+    - name: vraag4
+      label: Vraag 4
+      type: string
+    - name: antwoord4
+      label: Antwoord 4
+      type: text
+    - name: vraag5
+      label: Vraag 5
+      type: string
+    - name: antwoord5
+      label: Antwoord 5
+      type: text
+    - name: vraag6
+      label: Vraag 6
+      type: string
+    - name: antwoord6
+      label: Antwoord 6
+      type: text
+    - name: vraag7
+      label: Vraag 7
+      type: string
+    - name: antwoord7
+      label: Antwoord 7
+      type: text
+    - name: knop1
+      label: Knoptekst 1
+      type: string
+  - name: blok8
+    label: 'Blok 8: Bekijk ook de emotionele fotoshoot'
+    type: object
+    fields:
+    - name: foto1
+      label: Foto 1
+      type: image
+    - name: foto1_alt
+      label: 'Foto 1: korte beschrijving (voor Google en blinden)'
+      type: string
+    - name: kopje1
+      label: Klein kopje 1
+      type: string
+    - name: titel1
+      label: Titel 1
+      type: string
+    - name: tekst1
+      label: Tekst 1
+      type: text
+    - name: tekst2
+      label: Tekst 2
+      type: string
+  - name: blok9
+    label: 'Blok 9: Laten we het karakter van jouw hond vastleggen'
+    type: object
+    fields:
+    - name: kopje1
+      label: Klein kopje 1
+      type: string
+    - name: titel1
+      label: Titel 1
+      type: string
+    - name: tekst1
+      label: Tekst 1
+      type: text
+    - name: knop1
+      label: Knoptekst 1
+      type: string
+    - name: knop2
+      label: Knoptekst 2
+      type: string
+- name: pagina-minishoot
+  label: 'Pagina: Minishoot'
+  type: file
+  path: content/pages/minishoot.yml
+  fields:
+  - name: seo
+    label: 'Google: titel en beschrijving'
+    type: object
+    fields:
+    - name: titel
+      label: Titel in Google en het browsertabblad
+      type: string
+    - name: beschrijving
+      label: Beschrijving in Google
+      type: text
+  - name: blok1
+    label: 'Blok 1: Minishoot'
+    type: object
+    fields:
+    - name: foto1
+      label: Foto 1
+      type: image
+    - name: foto1_alt
+      label: 'Foto 1: korte beschrijving (voor Google en blinden)'
+      type: string
+    - name: foto2
+      label: Foto 2
+      type: image
+    - name: foto2_alt
+      label: 'Foto 2: korte beschrijving (voor Google en blinden)'
+      type: string
+    - name: foto3
+      label: Foto 3
+      type: image
+    - name: foto3_alt
+      label: 'Foto 3: korte beschrijving (voor Google en blinden)'
+      type: string
+    - name: foto4
+      label: Foto 4
+      type: image
+    - name: foto4_alt
+      label: 'Foto 4: korte beschrijving (voor Google en blinden)'
+      type: string
+    - name: titel1
+      label: Titel 1
+      type: string
+    - name: intro1
+      label: Intro 1
+      type: text
+    - name: knop1
+      label: Knoptekst 1
+      type: string
+    - name: knop2
+      label: Knoptekst 2
+      type: string
+  - name: blok2
+    label: 'Blok 2: Is de winter wel mooi voor foto''s?'
+    type: object
+    fields:
+    - name: kopje1
+      label: Klein kopje 1
+      type: string
+    - name: titel1
+      label: Titel 1
+      type: string
+    - name: tekst1
+      label: Tekst 1
+      type: rich-text
+    - name: foto1
+      label: Foto 1
+      type: image
+    - name: foto1_alt
+      label: 'Foto 1: korte beschrijving (voor Google en blinden)'
+      type: string
+    - name: kop1
+      label: Kop 1
+      type: string
+    - name: tekst2
+      label: Tekst 2
+      type: text
+    - name: foto2
+      label: Foto 2
+      type: image
+    - name: foto2_alt
+      label: 'Foto 2: korte beschrijving (voor Google en blinden)'
+      type: string
+    - name: kop2
+      label: Kop 2
+      type: string
+    - name: tekst3
+      label: Tekst 3
+      type: text
+    - name: foto3
+      label: Foto 3
+      type: image
+    - name: foto3_alt
+      label: 'Foto 3: korte beschrijving (voor Google en blinden)'
+      type: string
+    - name: kop3
+      label: Kop 3
+      type: string
+    - name: tekst4
+      label: Tekst 4
+      type: text
+  - name: blok3
+    label: 'Blok 3: Foto''s uit het naaldbos'
+    type: object
+    fields:
+    - name: foto1
+      label: Foto 1
+      type: image
+    - name: foto1_alt
+      label: 'Foto 1: korte beschrijving (voor Google en blinden)'
+      type: string
+    - name: foto2
+      label: Foto 2
+      type: image
+    - name: foto2_alt
+      label: 'Foto 2: korte beschrijving (voor Google en blinden)'
+      type: string
+    - name: foto3
+      label: Foto 3
+      type: image
+    - name: foto3_alt
+      label: 'Foto 3: korte beschrijving (voor Google en blinden)'
+      type: string
+    - name: foto4
+      label: Foto 4
+      type: image
+    - name: foto4_alt
+      label: 'Foto 4: korte beschrijving (voor Google en blinden)'
+      type: string
+    - name: foto5
+      label: Foto 5
+      type: image
+    - name: foto5_alt
+      label: 'Foto 5: korte beschrijving (voor Google en blinden)'
+      type: string
+    - name: foto6
+      label: Foto 6
+      type: image
+    - name: foto6_alt
+      label: 'Foto 6: korte beschrijving (voor Google en blinden)'
+      type: string
+    - name: foto7
+      label: Foto 7
+      type: image
+    - name: foto7_alt
+      label: 'Foto 7: korte beschrijving (voor Google en blinden)'
+      type: string
+    - name: foto8
+      label: Foto 8
+      type: image
+    - name: foto8_alt
+      label: 'Foto 8: korte beschrijving (voor Google en blinden)'
+      type: string
+    - name: foto9
+      label: Foto 9
+      type: image
+    - name: foto9_alt
+      label: 'Foto 9: korte beschrijving (voor Google en blinden)'
+      type: string
+    - name: foto10
+      label: Foto 10
+      type: image
+    - name: foto10_alt
+      label: 'Foto 10: korte beschrijving (voor Google en blinden)'
+      type: string
+    - name: foto11
+      label: Foto 11
+      type: image
+    - name: foto11_alt
+      label: 'Foto 11: korte beschrijving (voor Google en blinden)'
+      type: string
+    - name: foto12
+      label: Foto 12
+      type: image
+    - name: foto12_alt
+      label: 'Foto 12: korte beschrijving (voor Google en blinden)'
+      type: string
+    - name: foto13
+      label: Foto 13
+      type: image
+    - name: foto13_alt
+      label: 'Foto 13: korte beschrijving (voor Google en blinden)'
+      type: string
+    - name: foto14
+      label: Foto 14
+      type: image
+    - name: foto14_alt
+      label: 'Foto 14: korte beschrijving (voor Google en blinden)'
+      type: string
+    - name: foto15
+      label: Foto 15
+      type: image
+    - name: foto15_alt
+      label: 'Foto 15: korte beschrijving (voor Google en blinden)'
+      type: string
+    - name: foto16
+      label: Foto 16
+      type: image
+    - name: foto16_alt
+      label: 'Foto 16: korte beschrijving (voor Google en blinden)'
+      type: string
+    - name: foto17
+      label: Foto 17
+      type: image
+    - name: foto17_alt
+      label: 'Foto 17: korte beschrijving (voor Google en blinden)'
+      type: string
+    - name: foto18
+      label: Foto 18
+      type: image
+    - name: foto18_alt
+      label: 'Foto 18: korte beschrijving (voor Google en blinden)'
+      type: string
+    - name: foto19
+      label: Foto 19
+      type: image
+    - name: foto19_alt
+      label: 'Foto 19: korte beschrijving (voor Google en blinden)'
+      type: string
+    - name: foto20
+      label: Foto 20
+      type: image
+    - name: foto20_alt
+      label: 'Foto 20: korte beschrijving (voor Google en blinden)'
+      type: string
+    - name: foto21
+      label: Foto 21
+      type: image
+    - name: foto21_alt
+      label: 'Foto 21: korte beschrijving (voor Google en blinden)'
+      type: string
+    - name: foto22
+      label: Foto 22
+      type: image
+    - name: foto22_alt
+      label: 'Foto 22: korte beschrijving (voor Google en blinden)'
+      type: string
+    - name: foto23
+      label: Foto 23
+      type: image
+    - name: foto23_alt
+      label: 'Foto 23: korte beschrijving (voor Google en blinden)'
+      type: string
+    - name: foto24
+      label: Foto 24
+      type: image
+    - name: foto24_alt
+      label: 'Foto 24: korte beschrijving (voor Google en blinden)'
+      type: string
+    - name: kopje1
+      label: Klein kopje 1
+      type: string
+    - name: titel1
+      label: Titel 1
+      type: string
+    - name: foto25
+      label: Foto 25
+      type: image
+    - name: foto25_alt
+      label: 'Foto 25: korte beschrijving (voor Google en blinden)'
+      type: string
+    - name: foto26
+      label: Foto 26
+      type: image
+    - name: foto26_alt
+      label: 'Foto 26: korte beschrijving (voor Google en blinden)'
+      type: string
+    - name: foto27
+      label: Foto 27
+      type: image
+    - name: foto27_alt
+      label: 'Foto 27: korte beschrijving (voor Google en blinden)'
+      type: string
+    - name: foto28
+      label: Foto 28
+      type: image
+    - name: foto28_alt
+      label: 'Foto 28: korte beschrijving (voor Google en blinden)'
+      type: string
+    - name: foto29
+      label: Foto 29
+      type: image
+    - name: foto29_alt
+      label: 'Foto 29: korte beschrijving (voor Google en blinden)'
+      type: string
+    - name: foto30
+      label: Foto 30
+      type: image
+    - name: foto30_alt
+      label: 'Foto 30: korte beschrijving (voor Google en blinden)'
+      type: string
+    - name: foto31
+      label: Foto 31
+      type: image
+    - name: foto31_alt
+      label: 'Foto 31: korte beschrijving (voor Google en blinden)'
+      type: string
+    - name: foto32
+      label: Foto 32
+      type: image
+    - name: foto32_alt
+      label: 'Foto 32: korte beschrijving (voor Google en blinden)'
+      type: string
+    - name: foto33
+      label: Foto 33
+      type: image
+    - name: foto33_alt
+      label: 'Foto 33: korte beschrijving (voor Google en blinden)'
+      type: string
+    - name: tekst1
+      label: Tekst 1
+      type: text
+    - name: knop1
+      label: Knoptekst 1
+      type: string
+  - name: blok4
+    label: 'Blok 4: Maak er jouw minishoot van'
+    type: object
+    fields:
+    - name: foto1
+      label: Foto 1
+      type: image
+    - name: foto1_alt
+      label: 'Foto 1: korte beschrijving (voor Google en blinden)'
+      type: string
+    - name: kopje1
+      label: Klein kopje 1
+      type: string
+    - name: titel1
+      label: Titel 1
+      type: string
+    - name: prijs1
+      label: Prijs 1
+      type: string
+    - name: prijs2
+      label: Prijs 2
+      type: string
+    - name: prijs3
+      label: Prijs 3
+      type: string
+    - name: kop1
+      label: Kop 1
+      type: string
+    - name: tekst1
+      label: Tekst 1
+      type: text
+    - name: kop2
+      label: Kop 2
+      type: string
+    - name: tekst2
+      label: Tekst 2
+      type: text
+    - name: kop3
+      label: Kop 3
+      type: string
+    - name: tekst3
+      label: Tekst 3
+      type: text
+    - name: kop4
+      label: Kop 4
+      type: string
+    - name: tekst4
+      label: Tekst 4
+      type: text
+    - name: knop1
+      label: Knoptekst 1
+      type: string
+    - name: knop2
+      label: Knoptekst 2
+      type: string
+  - name: blok5
+    label: 'Blok 5: Van aanvraag tot jouw foto''s'
+    type: object
+    fields:
+    - name: kopje1
+      label: Klein kopje 1
+      type: string
+    - name: titel1
+      label: Titel 1
+      type: string
+    - name: kop1
+      label: Kop 1
+      type: string
+    - name: tekst1
+      label: Tekst 1
+      type: text
+    - name: kop2
+      label: Kop 2
+      type: string
+    - name: tekst2
+      label: Tekst 2
+      type: text
+    - name: kop3
+      label: Kop 3
+      type: string
+    - name: tekst3
+      label: Tekst 3
+      type: text
+    - name: kop4
+      label: Kop 4
+      type: string
+    - name: tekst4
+      label: Tekst 4
+      type: text
+    - name: kop5
+      label: Kop 5
+      type: string
+    - name: tekst5
+      label: Tekst 5
+      type: text
+    - name: kop6
+      label: Kop 6
+      type: string
+    - name: tekst6
+      label: Tekst 6
+      type: text
+    - name: knop1
+      label: Knoptekst 1
+      type: string
+  - name: blok6
+    label: 'Blok 6: Wat baasjes zeggen'
+    type: object
+    fields:
+    - name: kopje1
+      label: Klein kopje 1
+      type: string
+    - name: titel1
+      label: Titel 1
+      type: string
+  - name: blok7
+    label: 'Blok 7: Veelgestelde vragen'
+    type: object
+    fields:
+    - name: titel1
+      label: Titel 1
+      type: string
+    - name: vraag1
+      label: Vraag 1
+      type: string
+    - name: antwoord1
+      label: Antwoord 1
+      type: text
+    - name: vraag2
+      label: Vraag 2
+      type: string
+    - name: antwoord2
+      label: Antwoord 2
+      type: text
+    - name: vraag3
+      label: Vraag 3
+      type: string
+    - name: antwoord3
+      label: Antwoord 3
+      type: text
+    - name: vraag4
+      label: Vraag 4
+      type: string
+    - name: antwoord4
+      label: Antwoord 4
+      type: text
+    - name: vraag5
+      label: Vraag 5
+      type: string
+    - name: antwoord5
+      label: Antwoord 5
+      type: text
+    - name: vraag6
+      label: Vraag 6
+      type: string
+    - name: antwoord6
+      label: Antwoord 6
+      type: text
+    - name: knop1
+      label: Knoptekst 1
+      type: string
+  - name: blok8
+    label: 'Blok 8: Bekijk de emotionele fotoshoot'
+    type: object
+    fields:
+    - name: foto1
+      label: Foto 1
+      type: image
+    - name: foto1_alt
+      label: 'Foto 1: korte beschrijving (voor Google en blinden)'
+      type: string
+    - name: kopje1
+      label: Klein kopje 1
+      type: string
+    - name: titel1
+      label: Titel 1
+      type: string
+    - name: tekst1
+      label: Tekst 1
+      type: text
+    - name: tekst2
+      label: Tekst 2
+      type: string
+  - name: blok9
+    label: 'Blok 9: Laten we het karakter van jouw hond vastleggen'
+    type: object
+    fields:
+    - name: kopje1
+      label: Klein kopje 1
+      type: string
+    - name: titel1
+      label: Titel 1
+      type: string
+    - name: tekst1
+      label: Tekst 1
+      type: text
+    - name: knop1
+      label: Knoptekst 1
+      type: string
+    - name: knop2
+      label: Knoptekst 2
+      type: string
+- name: pagina-het-project
+  label: 'Pagina: Het project'
+  type: file
+  path: content/pages/het-project.yml
+  fields:
+  - name: seo
+    label: 'Google: titel en beschrijving'
+    type: object
+    fields:
+    - name: titel
+      label: Titel in Google en het browsertabblad
+      type: string
+    - name: beschrijving
+      label: Beschrijving in Google
+      type: text
+  - name: blok1
+    label: 'Blok 1: Iedere hond verdient een herinnering'
+    type: object
+    fields:
+    - name: kopje1
+      label: Klein kopje 1
+      type: string
+    - name: titel1
+      label: Titel 1
+      type: string
+    - name: intro1
+      label: Intro 1
+      type: rich-text
+    - name: knop1
+      label: Knoptekst 1
+      type: string
+    - name: knop2
+      label: Knoptekst 2
+      type: string
+    - name: foto1
+      label: Foto 1
+      type: image
+    - name: foto1_alt
+      label: 'Foto 1: korte beschrijving (voor Google en blinden)'
+      type: string
+    - name: foto2
+      label: Foto 2
+      type: image
+    - name: foto2_alt
+      label: 'Foto 2: korte beschrijving (voor Google en blinden)'
+      type: string
+    - name: foto3
+      label: Foto 3
+      type: image
+    - name: foto3_alt
+      label: 'Foto 3: korte beschrijving (voor Google en blinden)'
+      type: string
+  - name: blok2
+    label: 'Blok 2: Hoe het begon'
+    type: object
+    fields:
+    - name: titel1
+      label: Titel 1
+      type: string
+    - name: tekst1
+      label: Tekst 1
+      type: rich-text
+    - name: tekst2
+      label: Tekst 2
+      type: rich-text
+    - name: citaat1
+      label: Citaat 1
+      type: text
+  - name: blok3
+    label: 'Blok 3: Waarom ik dit doe'
+    type: object
+    fields:
+    - name: foto1
+      label: Foto 1
+      type: image
+    - name: foto1_alt
+      label: 'Foto 1: korte beschrijving (voor Google en blinden)'
+      type: string
+    - name: titel1
+      label: Titel 1
+      type: string
+    - name: intro1
+      label: Intro 1
+      type: text
+    - name: tekst1
+      label: Tekst 1
+      type: rich-text
+    - name: tekst2
+      label: Tekst 2
+      type: text
+    - name: citaat1
+      label: Citaat 1
+      type: text
+    - name: tekst3
+      label: Tekst 3
+      type: rich-text
+    - name: tekst4
+      label: Tekst 4
+      type: text
+    - name: knop1
+      label: Knoptekst 1
+      type: string
+    - name: knop2
+      label: Knoptekst 2
+      type: string
+  - name: blok4
+    label: 'Blok 4: Hoe ik te werk ga'
+    type: object
+    fields:
+    - name: titel1
+      label: Titel 1
+      type: string
+    - name: tekst1
+      label: Tekst 1
+      type: text
+    - name: kop1
+      label: Kop 1
+      type: string
+    - name: tekst2
+      label: Tekst 2
+      type: text
+    - name: kop2
+      label: Kop 2
+      type: string
+    - name: tekst3
+      label: Tekst 3
+      type: text
+    - name: kop3
+      label: Kop 3
+      type: string
+    - name: tekst4
+      label: Tekst 4
+      type: text
+    - name: kop4
+      label: Kop 4
+      type: string
+    - name: tekst5
+      label: Tekst 5
+      type: text
+    - name: kop5
+      label: Kop 5
+      type: string
+    - name: tekst6
+      label: Tekst 6
+      type: text
+    - name: kop6
+      label: Kop 6
+      type: string
+    - name: tekst7
+      label: Tekst 7
+      type: text
+    - name: foto1
+      label: Foto 1
+      type: image
+    - name: foto1_alt
+      label: 'Foto 1: korte beschrijving (voor Google en blinden)'
+      type: string
+    - name: tekst8
+      label: Tekst 8
+      type: text
+    - name: tekst9
+      label: Tekst 9
+      type: text
+    - name: tekst10
+      label: Tekst 10
+      type: text
+  - name: blok5
+    label: 'Blok 5: Wat ik probeer vast te leggen'
+    type: object
+    fields:
+    - name: titel1
+      label: Titel 1
+      type: string
+    - name: tekst1
+      label: Tekst 1
+      type: text
+    - name: foto1
+      label: Foto 1
+      type: image
+    - name: foto1_alt
+      label: 'Foto 1: korte beschrijving (voor Google en blinden)'
+      type: string
+    - name: kop1
+      label: Kop 1
+      type: string
+    - name: tekst2
+      label: Tekst 2
+      type: text
+    - name: foto2
+      label: Foto 2
+      type: image
+    - name: foto2_alt
+      label: 'Foto 2: korte beschrijving (voor Google en blinden)'
+      type: string
+    - name: kop2
+      label: Kop 2
+      type: string
+    - name: tekst3
+      label: Tekst 3
+      type: text
+    - name: foto3
+      label: Foto 3
+      type: image
+    - name: foto3_alt
+      label: 'Foto 3: korte beschrijving (voor Google en blinden)'
+      type: string
+    - name: kop3
+      label: Kop 3
+      type: string
+    - name: tekst4
+      label: Tekst 4
+      type: text
+    - name: foto4
+      label: Foto 4
+      type: image
+    - name: foto4_alt
+      label: 'Foto 4: korte beschrijving (voor Google en blinden)'
+      type: string
+    - name: kop4
+      label: Kop 4
+      type: string
+    - name: tekst5
+      label: Tekst 5
+      type: text
+    - name: foto5
+      label: Foto 5
+      type: image
+    - name: foto5_alt
+      label: 'Foto 5: korte beschrijving (voor Google en blinden)'
+      type: string
+    - name: kop5
+      label: Kop 5
+      type: string
+    - name: tekst6
+      label: Tekst 6
+      type: text
+    - name: foto6
+      label: Foto 6
+      type: image
+    - name: foto6_alt
+      label: 'Foto 6: korte beschrijving (voor Google en blinden)'
+      type: string
+    - name: kop6
+      label: Kop 6
+      type: string
+    - name: tekst7
+      label: Tekst 7
+      type: text
+  - name: blok6
+    label: 'Blok 6: Iedere hond verdient een herinnering. En iedere eigenaa…'
+    type: object
+    fields:
+    - name: foto1
+      label: Foto 1
+      type: image
+    - name: foto1_alt
+      label: 'Foto 1: korte beschrijving (voor Google en blinden)'
+      type: string
+    - name: kopje1
+      label: Klein kopje 1
+      type: string
+    - name: titel1
+      label: Titel 1
+      type: string
+  - name: blok7
+    label: 'Blok 7: Wat je met je foto kunt doen'
+    type: object
+    fields:
+    - name: kopje1
+      label: Klein kopje 1
+      type: string
+    - name: titel1
+      label: Titel 1
+      type: string
+    - name: tekst1
+      label: Tekst 1
+      type: text
+    - name: kop1
+      label: Kop 1
+      type: string
+    - name: tekst2
+      label: Tekst 2
+      type: text
+    - name: knop1
+      label: Knoptekst 1
+      type: string
+    - name: kop2
+      label: Kop 2
+      type: string
+    - name: tekst3
+      label: Tekst 3
+      type: text
+    - name: knop2
+      label: Knoptekst 2
+      type: string
+    - name: kop3
+      label: Kop 3
+      type: string
+    - name: tekst4
+      label: Tekst 4
+      type: rich-text
+    - name: knop3
+      label: Knoptekst 3
+      type: string
+    - name: knop4
+      label: Knoptekst 4
+      type: string
+  - name: blok8
+    label: 'Blok 8: Volg het project'
+    type: object
+    fields:
+    - name: kopje1
+      label: Klein kopje 1
+      type: string
+    - name: titel1
+      label: Titel 1
+      type: string
+    - name: tekst1
+      label: Tekst 1
+      type: text
+    - name: foto1
+      label: Foto 1
+      type: image
+    - name: foto1_alt
+      label: 'Foto 1: korte beschrijving (voor Google en blinden)'
+      type: string
+    - name: foto2
+      label: Foto 2
+      type: image
+    - name: foto2_alt
+      label: 'Foto 2: korte beschrijving (voor Google en blinden)'
+      type: string
+    - name: foto3
+      label: Foto 3
+      type: image
+    - name: foto3_alt
+      label: 'Foto 3: korte beschrijving (voor Google en blinden)'
+      type: string
+    - name: foto4
+      label: Foto 4
+      type: image
+    - name: foto4_alt
+      label: 'Foto 4: korte beschrijving (voor Google en blinden)'
+      type: string
+    - name: foto5
+      label: Foto 5
+      type: image
+    - name: foto5_alt
+      label: 'Foto 5: korte beschrijving (voor Google en blinden)'
+      type: string
+    - name: foto6
+      label: Foto 6
+      type: image
+    - name: foto6_alt
+      label: 'Foto 6: korte beschrijving (voor Google en blinden)'
+      type: string
+    - name: foto7
+      label: Foto 7
+      type: image
+    - name: foto7_alt
+      label: 'Foto 7: korte beschrijving (voor Google en blinden)'
+      type: string
+    - name: foto8
+      label: Foto 8
+      type: image
+    - name: foto8_alt
+      label: 'Foto 8: korte beschrijving (voor Google en blinden)'
+      type: string
+    - name: foto9
+      label: Foto 9
+      type: image
+    - name: foto9_alt
+      label: 'Foto 9: korte beschrijving (voor Google en blinden)'
+      type: string
+    - name: foto10
+      label: Foto 10
+      type: image
+    - name: foto10_alt
+      label: 'Foto 10: korte beschrijving (voor Google en blinden)'
+      type: string
+    - name: foto11
+      label: Foto 11
+      type: image
+    - name: foto11_alt
+      label: 'Foto 11: korte beschrijving (voor Google en blinden)'
+      type: string
+    - name: foto12
+      label: Foto 12
+      type: image
+    - name: foto12_alt
+      label: 'Foto 12: korte beschrijving (voor Google en blinden)'
+      type: string
+    - name: foto13
+      label: Foto 13
+      type: image
+    - name: foto13_alt
+      label: 'Foto 13: korte beschrijving (voor Google en blinden)'
+      type: string
+    - name: foto14
+      label: Foto 14
+      type: image
+    - name: foto14_alt
+      label: 'Foto 14: korte beschrijving (voor Google en blinden)'
+      type: string
+    - name: foto15
+      label: Foto 15
+      type: image
+    - name: foto15_alt
+      label: 'Foto 15: korte beschrijving (voor Google en blinden)'
+      type: string
+    - name: foto16
+      label: Foto 16
+      type: image
+    - name: foto16_alt
+      label: 'Foto 16: korte beschrijving (voor Google en blinden)'
+      type: string
+    - name: foto17
+      label: Foto 17
+      type: image
+    - name: foto17_alt
+      label: 'Foto 17: korte beschrijving (voor Google en blinden)'
+      type: string
+    - name: foto18
+      label: Foto 18
+      type: image
+    - name: foto18_alt
+      label: 'Foto 18: korte beschrijving (voor Google en blinden)'
+      type: string
+    - name: foto19
+      label: Foto 19
+      type: image
+    - name: foto19_alt
+      label: 'Foto 19: korte beschrijving (voor Google en blinden)'
+      type: string
+    - name: foto20
+      label: Foto 20
+      type: image
+    - name: foto20_alt
+      label: 'Foto 20: korte beschrijving (voor Google en blinden)'
+      type: string
+    - name: foto21
+      label: Foto 21
+      type: image
+    - name: foto21_alt
+      label: 'Foto 21: korte beschrijving (voor Google en blinden)'
+      type: string
+    - name: foto22
+      label: Foto 22
+      type: image
+    - name: foto22_alt
+      label: 'Foto 22: korte beschrijving (voor Google en blinden)'
+      type: string
+    - name: foto23
+      label: Foto 23
+      type: image
+    - name: foto23_alt
+      label: 'Foto 23: korte beschrijving (voor Google en blinden)'
+      type: string
+    - name: foto24
+      label: Foto 24
+      type: image
+    - name: foto24_alt
+      label: 'Foto 24: korte beschrijving (voor Google en blinden)'
+      type: string
+    - name: foto25
+      label: Foto 25
+      type: image
+    - name: foto25_alt
+      label: 'Foto 25: korte beschrijving (voor Google en blinden)'
+      type: string
+    - name: foto26
+      label: Foto 26
+      type: image
+    - name: foto26_alt
+      label: 'Foto 26: korte beschrijving (voor Google en blinden)'
+      type: string
+    - name: foto27
+      label: Foto 27
+      type: image
+    - name: foto27_alt
+      label: 'Foto 27: korte beschrijving (voor Google en blinden)'
+      type: string
+    - name: foto28
+      label: Foto 28
+      type: image
+    - name: foto28_alt
+      label: 'Foto 28: korte beschrijving (voor Google en blinden)'
+      type: string
+    - name: knop1
+      label: Knoptekst 1
+      type: string
+  - name: blok9
+    label: 'Blok 9: Heb jij een hond, of ken je iemand met een hond?'
+    type: object
+    fields:
+    - name: kopje1
+      label: Klein kopje 1
+      type: string
+    - name: titel1
+      label: Titel 1
+      type: string
+    - name: tekst1
+      label: Tekst 1
+      type: text
+    - name: knop1
+      label: Knoptekst 1
+      type: string
+    - name: knop2
+      label: Knoptekst 2
+      type: string
+- name: pagina-verhalen
+  label: 'Pagina: Verhalen (pagina)'
+  type: file
+  path: content/pages/verhalen.yml
+  fields:
+  - name: seo
+    label: 'Google: titel en beschrijving'
+    type: object
+    fields:
+    - name: titel
+      label: Titel in Google en het browsertabblad
+      type: string
+    - name: beschrijving
+      label: Beschrijving in Google
+      type: text
+  - name: blok1
+    label: 'Blok 1: Achter elke foto zit een hond met een verhaal'
+    type: object
+    fields:
+    - name: kopje1
+      label: Klein kopje 1
+      type: string
+    - name: titel1
+      label: Titel 1
+      type: string
+    - name: intro1
+      label: Intro 1
+      type: text
+  - name: blok3
+    label: 'Blok 3: Het verhaal van jouw hond vastleggen?'
+    type: object
+    fields:
+    - name: titel1
+      label: Titel 1
+      type: string
+    - name: tekst1
+      label: Tekst 1
+      type: text
+    - name: knop1
+      label: Knoptekst 1
+      type: string
+- name: pagina-shop
+  label: 'Pagina: Shop'
+  type: file
+  path: content/pages/shop.yml
+  fields:
+  - name: seo
+    label: 'Google: titel en beschrijving'
+    type: object
+    fields:
+    - name: titel
+      label: Titel in Google en het browsertabblad
+      type: string
+    - name: beschrijving
+      label: Beschrijving in Google
+      type: text
+  - name: blok1
+    label: 'Blok 1: Prints en cadeaubonnen'
+    type: object
+    fields:
+    - name: kopje1
+      label: Klein kopje 1
+      type: string
+    - name: titel1
+      label: Titel 1
+      type: string
+    - name: intro1
+      label: Intro 1
+      type: text
+  - name: blok2
+    label: 'Blok 2: Prints'
+    type: object
+    fields:
+    - name: foto1
+      label: Foto 1
+      type: image
+    - name: foto1_alt
+      label: 'Foto 1: korte beschrijving (voor Google en blinden)'
+      type: string
+    - name: titel1
+      label: Titel 1
+      type: string
+    - name: tekst1
+      label: Tekst 1
+      type: text
+    - name: knop1
+      label: Knoptekst 1
+      type: string
+    - name: foto2
+      label: Foto 2
+      type: image
+    - name: foto2_alt
+      label: 'Foto 2: korte beschrijving (voor Google en blinden)'
+      type: string
+    - name: titel2
+      label: Titel 2
+      type: string
+    - name: tekst2
+      label: Tekst 2
+      type: text
+    - name: knop2
+      label: Knoptekst 2
+      type: string
+    - name: knop3
+      label: Knoptekst 3
+      type: string
+    - name: knop4
+      label: Knoptekst 4
+      type: string
+- name: pagina-prints
+  label: 'Pagina: Prints'
+  type: file
+  path: content/pages/prints.yml
+  fields:
+  - name: seo
+    label: 'Google: titel en beschrijving'
+    type: object
+    fields:
+    - name: titel
+      label: Titel in Google en het browsertabblad
+      type: string
+    - name: beschrijving
+      label: Beschrijving in Google
+      type: text
+  - name: blok1
+    label: 'Blok 1: Je hond aan de muur'
+    type: object
+    fields:
+    - name: kopje1
+      label: Klein kopje 1
+      type: string
+    - name: titel1
+      label: Titel 1
+      type: string
+    - name: intro1
+      label: Intro 1
+      type: text
+  - name: blok2
+    label: 'Blok 2: Zo kan jouw foto eruitzien'
+    type: object
+    fields:
+    - name: kopje1
+      label: Klein kopje 1
+      type: string
+    - name: titel1
+      label: Titel 1
+      type: string
+    - name: tekst1
+      label: Tekst 1
+      type: text
+    - name: foto1
+      label: Foto 1
+      type: image
+    - name: foto1_alt
+      label: 'Foto 1: korte beschrijving (voor Google en blinden)'
+      type: string
+    - name: onderschrift1
+      label: Onderschrift 1
+      type: string
+    - name: foto2
+      label: Foto 2
+      type: image
+    - name: foto2_alt
+      label: 'Foto 2: korte beschrijving (voor Google en blinden)'
+      type: string
+    - name: onderschrift2
+      label: Onderschrift 2
+      type: string
+    - name: foto3
+      label: Foto 3
+      type: image
+    - name: foto3_alt
+      label: 'Foto 3: korte beschrijving (voor Google en blinden)'
+      type: string
+    - name: onderschrift3
+      label: Onderschrift 3
+      type: string
+    - name: foto4
+      label: Foto 4
+      type: image
+    - name: foto4_alt
+      label: 'Foto 4: korte beschrijving (voor Google en blinden)'
+      type: string
+    - name: onderschrift4
+      label: Onderschrift 4
+      type: string
+  - name: blok3
+    label: 'Blok 3: Bestel je print'
+    type: object
+    fields:
+    - name: titel1
+      label: Titel 1
+      type: string
+    - name: tekst1
+      label: Tekst 1
+      type: text
+    - name: prijs1
+      label: Prijs 1
+      type: string
+    - name: tekst2
+      label: Tekst 2
+      type: text
+    - name: knop1
+      label: Knoptekst 1
+      type: string
+    - name: knop2
+      label: Knoptekst 2
+      type: string
+- name: pagina-cadeaubon
+  label: 'Pagina: Cadeaubon'
+  type: file
+  path: content/pages/cadeaubon.yml
+  fields:
+  - name: seo
+    label: 'Google: titel en beschrijving'
+    type: object
+    fields:
+    - name: titel
+      label: Titel in Google en het browsertabblad
+      type: string
+    - name: beschrijving
+      label: Beschrijving in Google
+      type: text
+  - name: blok1
+    label: 'Blok 1: Geef een herinnering cadeau'
+    type: object
+    fields:
+    - name: kopje1
+      label: Klein kopje 1
+      type: string
+    - name: titel1
+      label: Titel 1
+      type: string
+    - name: intro1
+      label: Intro 1
+      type: text
+  - name: blok2
+    label: 'Blok 2: Kies je cadeaubon'
+    type: object
+    fields:
+    - name: kopje1
+      label: Klein kopje 1
+      type: string
+    - name: titel1
+      label: Titel 1
+      type: string
+    - name: foto1
+      label: Foto 1
+      type: image
+    - name: foto1_alt
+      label: 'Foto 1: korte beschrijving (voor Google en blinden)'
+      type: string
+    - name: kopje2
+      label: Klein kopje 2
+      type: string
+    - name: kop1
+      label: Kop 1
+      type: string
+    - name: prijs1
+      label: Prijs 1
+      type: string
+    - name: punt1
+      label: Punt 1
+      type: text
+    - name: punt2
+      label: Punt 2
+      type: text
+    - name: punt3
+      label: Punt 3
+      type: text
+    - name: knop1
+      label: Knoptekst 1
+      type: string
+    - name: knop2
+      label: Knoptekst 2
+      type: string
+    - name: foto2
+      label: Foto 2
+      type: image
+    - name: foto2_alt
+      label: 'Foto 2: korte beschrijving (voor Google en blinden)'
+      type: string
+    - name: kopje3
+      label: Klein kopje 3
+      type: string
+    - name: kop2
+      label: Kop 2
+      type: string
+    - name: prijs2
+      label: Prijs 2
+      type: string
+    - name: punt4
+      label: Punt 4
+      type: text
+    - name: punt5
+      label: Punt 5
+      type: text
+    - name: tekst1
+      label: Tekst 1
+      type: text
+    - name: knop3
+      label: Knoptekst 3
+      type: string
+    - name: knop4
+      label: Knoptekst 4
+      type: string
+    - name: tekst2
+      label: Tekst 2
+      type: rich-text
+- name: pagina-over-mij
+  label: 'Pagina: Over mij'
+  type: file
+  path: content/pages/over-mij.yml
+  fields:
+  - name: seo
+    label: 'Google: titel en beschrijving'
+    type: object
+    fields:
+    - name: titel
+      label: Titel in Google en het browsertabblad
+      type: string
+    - name: beschrijving
+      label: Beschrijving in Google
+      type: text
+  - name: blok1
+    label: 'Blok 1: Waar het begon'
+    type: object
+    fields:
+    - name: kopje1
+      label: Klein kopje 1
+      type: string
+    - name: titel1
+      label: Titel 1
+      type: string
+    - name: intro1
+      label: Intro 1
+      type: rich-text
+    - name: foto1
+      label: Foto 1
+      type: image
+    - name: foto1_alt
+      label: 'Foto 1: korte beschrijving (voor Google en blinden)'
+      type: string
+  - name: blok2
+    label: Blok 2
+    type: object
+    fields:
+    - name: tekst1
+      label: Tekst 1
+      type: rich-text
+    - name: tekst2
+      label: Tekst 2
+      type: rich-text
+    - name: tekst3
+      label: Tekst 3
+      type: rich-text
+    - name: tekst4
+      label: Tekst 4
+      type: text
+    - name: knop1
+      label: Knoptekst 1
+      type: string
+    - name: knop2
+      label: Knoptekst 2
+      type: string
+  - name: blok3
+    label: 'Blok 3: Verder kijken dan de lens'
+    type: object
+    fields:
+    - name: foto1
+      label: Foto 1
+      type: image
+    - name: foto1_alt
+      label: 'Foto 1: korte beschrijving (voor Google en blinden)'
+      type: string
+    - name: titel1
+      label: Titel 1
+      type: string
+    - name: tekst1
+      label: Tekst 1
+      type: rich-text
+    - name: tekst2
+      label: Tekst 2
+      type: rich-text
+    - name: tekst3
+      label: Tekst 3
+      type: rich-text
+  - name: blok4
+    label: 'Blok 4: Iedere hond heeft een verhaal. Laat het vertellen.'
+    type: object
+    fields:
+    - name: titel1
+      label: Titel 1
+      type: string
+    - name: tekst1
+      label: Tekst 1
+      type: rich-text
+    - name: tekst2
+      label: Tekst 2
+      type: rich-text
+    - name: tekst3
+      label: Tekst 3
+      type: text
+  - name: blok5
+    label: 'Blok 5: Welke fotoshoot past bij jou?'
+    type: object
+    fields:
+    - name: kopje1
+      label: Klein kopje 1
+      type: string
+    - name: titel1
+      label: Titel 1
+      type: string
+    - name: foto1
+      label: Foto 1
+      type: image
+    - name: foto1_alt
+      label: 'Foto 1: korte beschrijving (voor Google en blinden)'
+      type: string
+    - name: kopje2
+      label: Klein kopje 2
+      type: string
+    - name: kop1
+      label: Kop 1
+      type: string
+    - name: tekst1
+      label: Tekst 1
+      type: text
+    - name: knop1
+      label: Knoptekst 1
+      type: string
+    - name: knop2
+      label: Knoptekst 2
+      type: string
+    - name: foto2
+      label: Foto 2
+      type: image
+    - name: foto2_alt
+      label: 'Foto 2: korte beschrijving (voor Google en blinden)'
+      type: string
+    - name: kopje3
+      label: Klein kopje 3
+      type: string
+    - name: kop2
+      label: Kop 2
+      type: string
+    - name: tekst2
+      label: Tekst 2
+      type: text
+    - name: knop3
+      label: Knoptekst 3
+      type: string
+    - name: knop4
+      label: Knoptekst 4
+      type: string
+- name: pagina-contact
+  label: 'Pagina: Contact'
+  type: file
+  path: content/pages/contact.yml
+  fields:
+  - name: seo
+    label: 'Google: titel en beschrijving'
+    type: object
+    fields:
+    - name: titel
+      label: Titel in Google en het browsertabblad
+      type: string
+    - name: beschrijving
+      label: Beschrijving in Google
+      type: text
+  - name: blok1
+    label: 'Blok 1: Vraag een fotoshoot aan'
+    type: object
+    fields:
+    - name: kopje1
+      label: Klein kopje 1
+      type: string
+    - name: titel1
+      label: Titel 1
+      type: string
+    - name: intro1
+      label: Intro 1
+      type: rich-text
+  - name: blok2
+    label: 'Blok 2: Jouw gegevens'
+    type: object
+    fields:
+    - name: foto1
+      label: Foto 1
+      type: image
+    - name: foto1_alt
+      label: 'Foto 1: korte beschrijving (voor Google en blinden)'
+      type: string
+    - name: titel1
+      label: Titel 1
+      type: string
+    - name: punt1
+      label: Punt 1
+      type: text
+    - name: punt2
+      label: Punt 2
+      type: text
+    - name: punt3
+      label: Punt 3
+      type: text
+    - name: titel2
+      label: Titel 2
+      type: string
+    - name: punt4
+      label: Punt 4
+      type: text
+    - name: punt5
+      label: Punt 5
+      type: text
+    - name: punt6
+      label: Punt 6
+      type: text
+    - name: titel3
+      label: Titel 3
+      type: string
+    - name: tekst1
+      label: Tekst 1
+      type: rich-text
+- name: pagina-bedankt
+  label: 'Pagina: Bedankt (na versturen formulier)'
+  type: file
+  path: content/pages/bedankt.yml
+  fields:
+  - name: seo
+    label: 'Google: titel en beschrijving'
+    type: object
+    fields:
+    - name: titel
+      label: Titel in Google en het browsertabblad
+      type: string
+    - name: beschrijving
+      label: Beschrijving in Google
+      type: text
+  - name: blok1
+    label: 'Blok 1: Bedankt! Ik heb je aanvraag ontvangen.'
+    type: object
+    fields:
+    - name: kopje1
+      label: Klein kopje 1
+      type: string
+    - name: titel1
+      label: Titel 1
+      type: string
+    - name: intro1
+      label: Intro 1
+      type: text
+    - name: knop1
+      label: Knoptekst 1
+      type: string
+    - name: knop2
+      label: Knoptekst 2
+      type: string
+    - name: tekst1
+      label: Tekst 1
+      type: rich-text
+- name: pagina-algemene-voorwaarden
+  label: 'Pagina: Algemene voorwaarden'
+  type: file
+  path: content/pages/algemene-voorwaarden.yml
+  fields:
+  - name: seo
+    label: 'Google: titel en beschrijving'
+    type: object
+    fields:
+    - name: titel
+      label: Titel in Google en het browsertabblad
+      type: string
+    - name: beschrijving
+      label: Beschrijving in Google
+      type: text
+  - name: blok1
+    label: 'Blok 1: Algemene voorwaarden'
+    type: object
+    fields:
+    - name: titel1
+      label: Titel 1
+      type: string
+    - name: intro1
+      label: Intro 1
+      type: text
+  - name: blok2
+    label: 'Blok 2: 1. Aanvraag en boeking'
+    type: object
+    fields:
+    - name: inhoud1
+      label: Inhoud
+      type: rich-text
+- name: pagina-privacy
+  label: 'Pagina: Privacyverklaring'
+  type: file
+  path: content/pages/privacy.yml
+  fields:
+  - name: seo
+    label: 'Google: titel en beschrijving'
+    type: object
+    fields:
+    - name: titel
+      label: Titel in Google en het browsertabblad
+      type: string
+    - name: beschrijving
+      label: Beschrijving in Google
+      type: text
+  - name: blok1
+    label: 'Blok 1: Privacyverklaring'
+    type: object
+    fields:
+    - name: titel1
+      label: Titel 1
+      type: string
+    - name: intro1
+      label: Intro 1
+      type: text
+  - name: blok2
+    label: 'Blok 2: Wie ben ik?'
+    type: object
+    fields:
+    - name: inhoud1
+      label: Inhoud
+      type: rich-text
+- name: site
+  label: Algemeen (e-mailadres)
+  type: file
+  path: content/site.yml
+  fields:
+  - name: email
+    label: E-mailadres op de website
+    type: string

@@ -1,0 +1,30 @@
+seo:
+  titel: Prints | Pootografie
+  beschrijving: Een print van je hond, om iedere dag te zien. Bekijk voorbeeldprints van Pootografie.
+blok1:
+  kopje1: Shop · Prints
+  titel1: Je hond aan de muur
+  intro1: Op je telefoon verdwijnt een foto snel tussen de rest. Als print voelt de herinnering echter, en zie je je hond iedere dag.
+blok2:
+  kopje1: Voorbeeldprints
+  titel1: Zo kan jouw foto eruitzien
+  tekst1: Een paar foto's als voorbeeld. Jouw print maak ik van de foto van je eigen hond.
+  foto1: /img/golden-herfstbos.jpg
+  foto1_alt: Lichte golden retriever staat op een pad vol herfstbladeren
+  onderschrift1: Golden retriever in het herfstbos
+  foto2: /img/dalmatier-heide-mist-1920.jpg
+  foto2_alt: Dalmatiër kijkt opzij boven de paarse heide, met zachte mist op de achtergrond
+  onderschrift2: Dalmatiër in de heide
+  foto3: /img/bordercollie-donker-1920.jpg
+  foto3_alt: Zwart-witte border collie tegen een donkere achtergrond, met open bek en zachte blik
+  onderschrift3: Border collie, donker portret
+  foto4: /img/hond-boomstronk-tegenlicht.jpg
+  foto4_alt: Bruine hond zit op een boomstronk in een bos met zonlicht van achteren
+  onderschrift4: Op de boomstronk in tegenlicht
+blok3:
+  titel1: Bestel je print
+  tekst1: Formaten en prijzen volgen binnenkort.
+  prijs1: 'Prijs: <span class="price-blank">€ —</span>'
+  tekst2: Heb ik jouw hond gefotografeerd tijdens het project? Ook die foto kun je als print laten maken.
+  knop1: Bestel een print
+  knop2: Stel een vraag

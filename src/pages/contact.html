@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+
+<html lang="nl">
+<head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0" name="viewport">
+<title>{{ c.seo.titel }}</title>
+<meta content="{{ c.seo.beschrijving|e }}" name="description">
+<link href="https://pootografie.nl/contact.html" rel="canonical">
+<meta content="{{ c.seo.titel|e }}" property="og:title">
+<meta content="{{ c.seo.beschrijving|e }}" property="og:description">
+<meta content="website" property="og:type">
+<meta content="nl_NL" property="og:locale">
+<meta content="https://pootografie.nl/img/hond-heide-zonsondergang.jpg" property="og:image">
+<link href="img/logo-pootografie-embleem.png" rel="icon" type="image/png">
+<link as="font" crossorigin href="fonts/gfs-didot.woff2" rel="preload" type="font/woff2">
+<link href="css/style.css?v={{ v }}" rel="stylesheet">
+</head>
+<body class="">
+<a class="skip-link" href="#inhoud">Naar de inhoud</a>
+<header class="site-header">
+<div class="container header-inner">
+<a class="brand" href="index.html"><img alt="Pootografie logo" height="66" src="img/logo-pootografie-embleem.png" width="63"><span>Pootografie</span></a>
+<nav aria-label="Hoofdmenu" class="main-nav" id="hoofdmenu">
+<ul>
+<li><a href="index.html">Home</a></li>
+<li class="has-sub">
+<button aria-controls="submenu-fotografie" aria-expanded="false" class="sub-toggle" type="button">Fotoshoot</button>
+<ul class="sub" id="submenu-fotografie">
+<li><a href="emotionele-hondenfotografie.html">Emotionele hondenfotografie</a></li>
+<li><a href="artistieke-hondenfotografie.html">Artistieke hondenfotografie</a></li>
+<li><a href="minishoot.html">Minishoot</a></li>
+</ul>
+</li>
+<li><a href="het-project.html">Het project</a></li>
+<li><a href="verhalen.html">Verhalen</a></li>
+<li><a href="shop.html">Shop</a></li>
+<li><a href="over-mij.html">Over mij</a></li>
+<li><a aria-current="page" href="contact.html">Contact</a></li>
+<li class="nav-cta"><a class="btn" href="contact.html">Vraag een fotoshoot aan</a></li>
+</ul>
+</nav>
+<a class="btn btn-small header-cta" href="contact.html">Vraag een fotoshoot aan</a>
+<button aria-controls="hoofdmenu" aria-expanded="false" class="nav-toggle" type="button">Menu</button>
+</div>
+</header>
+<main id="inhoud">
+<section class="page-hero">
+<div class="container">
+{{ c.blok1.kopje1|para('<p class="eyebrow">') }}
+<h1>{{ c.blok1.titel1|inline }}</h1>
+{{ c.blok1.intro1|para('<p class="lead">') }}
+</div>
+</section>
+<section class="section section-white" style="padding-top:2.5rem">
+<div class="container contact-layout">
+<div class="form-wrap">
+<!-- TODO-JOAH: kies een formulierdienst die bestanden (foto-uploads) ondersteunt, bijvoorbeeld een betaald Web3Forms-plan of een Make.com-webhook, en zet de sleutel/URL hieronder. Zonder sleutel opent het formulier een vooraf ingevulde e-mail. -->
+<form action="https://api.web3forms.com/submit" enctype="multipart/form-data" id="aanvraagformulier" method="POST" novalidate>
+<input name="access_key" type="hidden" value="VUL-HIER-JE-WEB3FORMS-SLEUTEL-IN">
+<input name="from_name" type="hidden" value="Website Pootografie">
+<div aria-hidden="true" class="hp-field">
+<label for="botcheck">Laat dit veld leeg</label>
+<input id="botcheck" name="botcheck" tabindex="-1" type="checkbox">
+</div>
+<fieldset>
+<legend>Waar gaat je aanvraag over? <span class="req">*</span></legend>
+<div class="choice-list">
+<label class="choice"><input data-label="Emotionele hondenfotografie" name="onderwerp" required type="radio" value="emotioneel"> Emotionele fotoshoot</label>
+<label class="choice"><input data-label="Artistieke hondenfotografie" name="onderwerp" type="radio" value="artistiek"> Artistieke fotoshoot</label>
+<label class="choice"><input data-label="Minishoot winter" name="onderwerp" type="radio" value="minishoot"> Minishoot winter</label>
+<label class="choice"><input data-label="Een andere vraag" name="onderwerp" type="radio" value="vraag"> Een andere vraag</label>
+</div>
+</fieldset>
+<div class="form-section" data-show-for="artistiek emotioneel minishoot vraag">
+<h2>Jouw gegevens</h2>
+<p>Velden met <span class="req">*</span> zijn verplicht.</p>
+<div class="form-grid">
+<div><label for="voornaam">Voornaam <span class="req">*</span></label><input autocomplete="given-name" id="voornaam" name="voornaam" required type="text"></div>
+<div><label for="achternaam">Achternaam <span class="req">*</span></label><input autocomplete="family-name" id="achternaam" name="achternaam" required type="text"></div>
+<div><label for="email">E-mailadres <span class="req">*</span></label><input autocomplete="email" id="email" inputmode="email" name="email" required type="email"></div>
+<div><label for="telefoon">Telefoonnummer (WhatsApp) <span class="req">*</span></label><input autocomplete="tel" id="telefoon" inputmode="tel" name="telefoon" placeholder="06 12345678" required type="tel"></div>
+</div>
+</div>
+<div class="form-section" data-show-for="artistiek emotioneel minishoot">
+<h2>Factuurgegevens</h2>
+<p>Die heb ik nodig voor je factuur. Woon je in Nederland? Vul je postcode en huisnummer in, dan vul ik de rest voor je in.</p>
+<div class="form-grid address-grid">
+<div class="full address-search" data-nl-only>
+<label for="adres_zoek">Zoek je adres <span class="optional">(snelste manier)</span></label>
+<div class="combo">
+<input aria-autocomplete="list" aria-controls="adres_suggesties" aria-expanded="false" autocomplete="off" id="adres_zoek" placeholder="Bijvoorbeeld: Akerstraat 12 Heerlen of 6411 AB 12" role="combobox" type="text">
+<ul class="combo-list" hidden id="adres_suggesties" role="listbox"></ul>
+</div>
+</div>
+<div><label for="postcode">Postcode <span class="req">*</span></label><input autocomplete="postal-code" id="postcode" name="postcode" placeholder="1234 AB" required type="text"></div>
+<div><label for="huisnummer">Huisnummer en toevoeging <span class="req">*</span></label><input autocomplete="address-line2" id="huisnummer" name="huisnummer" placeholder="12 of 12A" required type="text"></div>
+<div><label for="straat">Straat <span class="req">*</span></label><input autocomplete="address-line1" id="straat" name="straat" required type="text"></div>
+<div><label for="plaats">Plaats <span class="req">*</span></label><input autocomplete="address-level2" id="plaats" name="plaats" required type="text"></div>
+<p aria-live="polite" class="full address-status small mb-0" id="adres_status" role="status"></p>
+<div><label for="land">Land <span class="req">*</span></label>
+<select autocomplete="country-name" id="land" name="land" required>
+<option value="Nederland">Nederland</option>
+<option value="Belgi&euml;">Belgi&euml;</option>
+<option value="Duitsland">Duitsland</option>
+<option value="Anders">Anders</option>
+</select>
+</div>
+<div><label for="bedrijf">Bedrijfsnaam <span class="optional">(optioneel)</span></label><input autocomplete="organization" id="bedrijf" name="bedrijf" type="text"></div>
+</div>
+</div>
+<div class="form-section" data-show-for="artistiek emotioneel minishoot">
+<h2>Over je hond</h2>
+<p>Zo kan ik me goed voorbereiden. Kom je met meer honden? Vertel over allemaal.</p>
+<div class="form-grid form-grid--3">
+<div><label for="hond_ras">Ras <span class="req">*</span></label><input id="hond_ras" name="hond_ras" placeholder="Bijv. kruising" required type="text"></div>
+<div><label for="hond_leeftijd">Leeftijd <span class="req">*</span></label><input id="hond_leeftijd" name="hond_leeftijd" placeholder="Bijv. 4 jaar" required type="text"></div>
+<div><label for="aantal_honden">Aantal honden <span class="req">*</span></label><input id="aantal_honden" inputmode="numeric" max="20" min="1" name="aantal_honden" required type="number" value="1"></div>
+<div class="full"><label for="hond_karakter">Hoe zou je het karakter en de energie van je hond omschrijven? <span class="req">*</span></label><textarea id="hond_karakter" name="hond_karakter" required></textarea></div>
+<div class="full"><label for="hond_bijzonderheden">Bijzonderheden <span class="optional">(optioneel: bijvoorbeeld gezondheid, angsten of hoe je hond reageert op vreemden)</span></label><textarea id="hond_bijzonderheden" name="hond_bijzonderheden" style="min-height:90px"></textarea></div>
+<div class="full">
+<label for="fotos">Foto's van je hond <span class="optional">(optioneel, maximaal 3)</span></label>
+<input accept="image/jpeg,image/png,image/heic,image/webp" id="fotos" multiple name="fotos" type="file">
+<p class="small mb-0" style="margin-top:.4rem">Zo zie ik je hond alvast en kan ik idee&euml;n voorbereiden.</p>
+</div>
+</div>
+</div>
+<div class="form-section" data-show-for="vraag">
+<h2>Je vraag</h2>
+<div class="form-grid">
+<div class="full"><label for="vraag_tekst">Wat wil je weten? <span class="req">*</span></label><textarea id="vraag_tekst" name="vraag_tekst" required></textarea></div>
+</div>
+</div>
+<div class="form-section" data-show-for="artistiek emotioneel minishoot vraag">
+<div class="form-grid">
+<div class="full"><label class="consent"><input id="akkoord" name="akkoord" required type="checkbox" value="ja"> <span>Ik ga akkoord met de <a href="algemene-voorwaarden.html" target="_blank">algemene voorwaarden</a> en de <a href="privacy.html" target="_blank">privacyverklaring</a>. <span class="req">*</span></span></label></div>
+<div class="full" data-show-for="artistiek emotioneel minishoot"><label class="consent"><input id="publicatie" name="publicatie" type="checkbox" value="ja"> <span>Pootografie mag foto's van mijn hond gebruiken op de website en sociale media. <span class="optional">(optioneel)</span></span></label></div>
+<div class="full">
+<button class="btn" type="submit">Verstuur mijn aanvraag</button>
+<p class="submit-note small" data-show-for="artistiek emotioneel minishoot">Je aanvraag is nog niet bindend. Ik neem eerst persoonlijk contact met je op via WhatsApp. Pas na de betaling staat je fotoshoot vast.</p>
+<p aria-live="polite" class="form-status" id="form-status" role="status"></p>
+</div>
+</div>
+</div>
+</form>
+</div>
+<aside class="contact-aside">
+<figure class="contact-photo"><img alt="{{ c.blok2.foto1_alt|e }}" loading="lazy" sizes="440px" {{ img(c.blok2.foto1) }}></figure>
+<div class="contact-card">
+<h2>{{ c.blok2.titel1|inline }}</h2>
+<ol style="padding-left:1.1rem;margin:0">
+<li>{{ c.blok2.punt1|inline }}</li>
+<li>{{ c.blok2.punt2|inline }}</li>
+<li>{{ c.blok2.punt3|inline }}</li>
+</ol>
+</div>
+<div class="contact-card">
+<h2>{{ c.blok2.titel2|inline }}</h2>
+<ul class="facts">
+<li>{{ c.blok2.punt4|inline }}</li>
+<li>{{ c.blok2.punt5|inline }}</li>
+<li>{{ c.blok2.punt6|inline }}</li>
+</ul>
+</div>
+<div class="contact-card">
+<h2>{{ c.blok2.titel3|inline }}</h2>
+{{ c.blok2.tekst1|para('<p class="mb-0">') }}
+</div>
+</aside>
+</div>
+</section>
+</main>
+<footer class="site-footer">
+<div class="container footer-simple">
+<a class="footer-brand" href="index.html"><img alt="Pootografie logo" height="42" loading="lazy" src="img/logo-pootografie-embleem.png" width="40"><span>Pootografie</span></a>
+<ul class="footer-contact">
+<li><a href="mailto:{{ site.email }}">{{ site.email }}</a></li>
+<li><a href="https://www.instagram.com/dogs.across.borders/" rel="noopener"><svg aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" viewBox="0 0 24 24"><rect height="17" rx="5" width="17" x="3.5" y="3.5"></rect><circle cx="12" cy="12" r="4"></circle><circle cx="17.2" cy="6.8" fill="currentColor" r=".6"></circle></svg><span>@dogs.across.borders</span></a></li>
+</ul>
+<p class="footer-legal">&copy; Pootografie &middot; <a href="emotionele-hondenfotografie.html#faq">Veelgestelde vragen</a> &middot; <a href="algemene-voorwaarden.html">Algemene voorwaarden</a> &middot; <a href="privacy.html">Privacy</a></p>
+</div>
+</footer>
+<a aria-label="Stuur Joah een bericht via WhatsApp" class="wa-float" href="https://wa.me/31643293809?text=Hoi%20Joah%21%20Ik%20heb%20een%20vraag%20over%20een%20fotoshoot." rel="noopener" target="_blank"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z" fill="currentColor"></path></svg><span class="wa-label">Vraag het via WhatsApp</span></a>
+<script defer src="js/main.js?v={{ v }}"></script>
+</body>
+</html>
