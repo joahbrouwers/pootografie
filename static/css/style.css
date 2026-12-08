@@ -1981,3 +1981,176 @@ input.is-filled { background-color: rgba(80, 122, 74, 0.07); transition: backgro
 .story-photos { display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: .8rem; margin-top: 2rem; }
 .story-photos img { width: 100%; height: auto; aspect-ratio: 1; object-fit: cover; border-radius: var(--radius); }
 .story-back { margin-top: 2rem; }
+
+/* ===== v22: aparte slideshow met staande foto's op telefoon en rechtop gehouden iPad ===== */
+.slides-mobile { display: none; }
+@media (orientation: portrait) and (max-width: 1100px) {
+  .slides-desktop { display: none; }
+  .slides-mobile { display: block; }
+  .slides-mobile .slide img { object-position: 50% 40%; }
+}
+
+/* ===== v23: reviews op de telefoon met uitgelichte zin (uitkomst review-chatroom 5, 8 dec 2026)
+   Schone foto, daaronder één letterlijke zin uit de review, naam en 'Lees de hele review'.
+   Reviews zonder (geldige) uitgelichte zin houden de vorige weergave. ===== */
+.review-highlight { display: none; }
+@media (min-width: 761px) { .review-more.only-phone { display: none; } }
+@media (max-width: 760px) {
+  .review-track { overflow-anchor: none; }
+  .review-track.is-locked { overflow-x: hidden; }
+  /* vierkante foto (regel: reviewfoto's altijd vierkant), nooit hoger dan ongeveer de helft van het scherm */
+  .review-slide.has-highlight img,
+  .review-slide.has-highlight > div { width: min(100%, 46svh); margin-left: auto; margin-right: auto; }
+  .review-slide.has-highlight img { aspect-ratio: 1 / 1; height: auto; max-height: none; object-fit: cover; object-position: 50% 50%; }
+  .review-slide.has-highlight > div {
+    position: static; background: none; color: var(--text); padding: .9rem 0 0; border-radius: 0;
+    display: flex; flex-direction: column; align-items: flex-start;
+  }
+  .review-slide.has-highlight .review-highlight {
+    display: block; order: 1; position: relative; margin: 0 0 .45rem; padding-left: 1.6rem;
+    font-family: var(--font-display); font-size: 1.2rem; line-height: 1.35; color: var(--text);
+  }
+  .review-slide.has-highlight .review-highlight::before {
+    content: "\201C"; position: absolute; left: 0; top: -.15rem;
+    font-size: 2.4rem; line-height: 1; color: var(--sage);
+  }
+  .review-slide.has-highlight > div blockquote { display: none; order: 2; color: var(--text); text-shadow: none; }
+  .review-slide.has-highlight > div blockquote::before { color: var(--sage); opacity: 1; }
+  .review-slide.has-highlight.is-reading > div blockquote { display: block; }
+  .review-slide.has-highlight.is-reading .review-highlight { display: none; }
+  .review-slide.has-highlight > div figcaption { order: 3; margin: 0 0 0 1.6rem; color: var(--taupe); font-size: 1.15rem; }
+  .review-slide.has-highlight > div .review-more { order: 4; margin: 0 0 0 1.6rem; color: var(--sage-dark); text-decoration-color: rgba(77, 121, 70, .6); }
+}
+
+/* ===== v24 (8 dec 2026): reviewpijlen duidelijker; schaduw in de eerste slideshow alleen achter de tekst ===== */
+.review-arrow svg { width: 24px; height: 24px; stroke-width: 2; }
+@media (pointer: coarse) {
+  .review-arrow { width: 48px; height: 48px; }
+  .review-arrow svg { width: 26px; height: 26px; }
+}
+/* Geen donkere laag meer over de hele foto: de foto's zijn te zien zoals ze zijn. */
+.slideshow::after, .hero-slides .slideshow::after, .shoot-hero::after { display: none; background: none; }
+.slideshow-text, .shoot-hero-text { isolation: isolate; }
+.slideshow-text::before, .shoot-hero-text::before {
+  content: ""; position: absolute; z-index: -1; pointer-events: none;
+  left: 0; right: 0; top: -3.5rem; bottom: -2.5rem;
+  background: linear-gradient(to top, rgba(10, 10, 10, 0) 0%, rgba(10, 10, 10, .5) 22%, rgba(10, 10, 10, .5) 62%, rgba(10, 10, 10, 0) 100%);
+}
+@media (min-width: 761px) {
+  /* op brede schermen staat de tekst links: de schaduw loopt naar rechts weg */
+  .slideshow-text::before, .shoot-hero-text::before {
+    -webkit-mask-image: linear-gradient(to right, #000 0%, #000 50%, transparent 85%);
+    mask-image: linear-gradient(to right, #000 0%, #000 50%, transparent 85%);
+  }
+}
+
+/* ===== v25 (8 dec 2026): reviewpijlen op iPad (Safari geeft knoppen eigen padding, waardoor het icoon kromp) ===== */
+.review-arrow {
+  -webkit-appearance: none; appearance: none; padding: 0; margin: 0;
+  flex: 0 0 auto; box-sizing: border-box; overflow: visible;
+}
+.review-arrow svg { flex: 0 0 auto; display: block; min-width: 24px; min-height: 24px; }
+@media (pointer: coarse), (hover: none) {
+  .review-arrow { width: 52px; height: 52px; }
+  .review-arrow svg { width: 30px; height: 30px; min-width: 30px; min-height: 30px; stroke-width: 2; }
+}
+
+/* ===== v26 (8 dec 2026): oog-animatie soepeler op iPad (Safari) ===== */
+.eye.eye-pre .eye-item, .eye.eye-run .eye-item {
+  will-change: transform, opacity;
+  -webkit-backface-visibility: hidden; backface-visibility: hidden;
+}
+/* tijdens het draaien geen zware schaduw herberekenen */
+.eye.eye-pre .eye-item, .eye.eye-run .eye-item { box-shadow: 0 6px 16px rgba(0, 0, 0, .12); }
+.eye-item img { -webkit-backface-visibility: hidden; backface-visibility: hidden; }
+
+/* ===== v27 (8 dec 2026): foto bij "Maak er jouw ... van" alleen op de pc; telefoon en iPad zonder foto ===== */
+@media (max-width: 1100px), (any-pointer: coarse) {
+  .plan-photo { display: none; }
+  .plan { grid-template-columns: 1fr; max-width: 46rem; margin-inline: auto; }
+}
+
+/* ===== v28 (8 dec 2026): Over mij geoptimaliseerd voor de iPad (staand, 761-1100px breed):
+   leesbare kolom en tekstmaat, staande foto naast de tekst, liggende foto's niet te hoog, kaarten onder elkaar ===== */
+@media (min-width: 761px) and (max-width: 1100px), (min-width: 761px) and (any-pointer: coarse) {
+  .page-over main .container { width: min(100% - 4rem, 780px); }
+  .page-over main p, .page-over main li { font-size: 1.15rem; line-height: 1.7; }
+  .page-over main .eyebrow { font-size: 1rem; }
+  .page-over main h1 { font-size: 3.3rem; }
+  .page-over main h2 { font-size: 2.3rem; }
+
+  /* Opening: tekst over de volle breedte, foto eronder in liggend formaat */
+  .page-over .page-hero .split { grid-template-columns: 1fr; gap: 2.2rem; }
+  .page-over .page-hero .lead { max-width: 38em; font-size: 1.3rem; line-height: 1.6; }
+  .page-over .page-hero .split-photo img { aspect-ratio: 3 / 2; height: auto; max-height: 52vh; object-fit: cover; object-position: 50% 35%; }
+
+  /* Verhaal: rustige leeskolom */
+  .page-over main .container.narrow { max-width: 640px; }
+
+  /* Staande foto naast de tekst, net als op de pc maar compacter */
+  .page-over main section:not(.page-hero) > .split { grid-template-columns: 5fr 6fr; gap: 2.4rem; align-items: center; }
+  .page-over main section:not(.page-hero) > .split .split-photo img { aspect-ratio: 4 / 5; max-height: 70vh; }
+  .page-over main section:not(.page-hero) > .split h2 { font-size: 2rem; }
+  .page-over main section:not(.page-hero) > .split p { font-size: 1.08rem; line-height: 1.65; }
+
+  /* Fotoshootkaarten: onder elkaar, breed en niet te hoog */
+  .page-over main .offer-grid { grid-template-columns: 1fr; gap: 1.4rem; }
+  .page-over main .choose .offer { height: min(48vh, 520px); }
+  .page-over main .choose .offer-body p:not(.eyebrow) { max-width: 30em; }
+  .page-over main .choose .offer-body h3 { font-size: 2.1rem; }
+}
+
+/* ===== v29 (8 dec 2026): Contact op de iPad (staand, 761-1100px): dezelfde indeling als op de telefoon
+   (alles in één kolom onder elkaar), maar groter en in een rustige kolom in het midden ===== */
+@media (min-width: 761px) and (max-width: 1100px), (min-width: 761px) and (any-pointer: coarse) {
+  .page-contact main .container { width: calc(100% - 2.5rem); max-width: none; }
+  .page-contact main h1 { font-size: 3.3rem; }
+  .page-contact .page-hero .lead { font-size: 1.3rem; line-height: 1.6; max-width: none; }
+  .page-contact main p, .page-contact main li { font-size: 1.15rem; line-height: 1.7; }
+  .page-contact main .eyebrow { font-size: 1rem; }
+  .page-contact .contact-layout { grid-template-columns: 1fr; }
+  .page-contact .form-grid, .page-contact .form-grid--3, .page-contact .choice-list { grid-template-columns: 1fr; }
+  .page-contact .form-wrap { padding: 2rem 2rem 2.2rem; }
+  .page-contact .form-wrap h2 { font-size: 2.3rem; margin-top: .6rem; }
+  .page-contact .form-wrap .small { font-size: 1.15rem; line-height: 1.55; }
+  .page-contact .form-wrap :is(label, legend) { font-size: 1.15rem; }
+  .page-contact .form-wrap .optional { font-size: .9rem; }
+  .page-contact .form-wrap :is(input:not([type="radio"]):not([type="checkbox"]):not([type="file"]), select, textarea) {
+    font-size: 1.15rem; min-height: 54px; padding: .8rem 1rem;
+  }
+  .page-contact .form-wrap textarea { min-height: 140px; }
+  .page-contact .choice { font-size: 1.15rem; min-height: 58px; padding-block: .9rem; }
+  .page-contact .form-wrap input[type="radio"], .page-contact .form-wrap input[type="checkbox"] { width: 22px; height: 22px; }
+  .page-contact .submit-note { max-width: none; }
+  .page-contact .form-wrap .btn { font-size: 1.15rem; min-height: 54px; padding-inline: 1.8rem; }
+  .page-contact .contact-aside { grid-template-columns: 1fr; gap: 1.2rem; }
+  .page-contact .contact-card { padding: 1.8rem 2rem; }
+  .page-contact .contact-card h2 { font-size: 2.3rem; }
+  .page-contact .contact-card :is(p, li) { font-size: 1.15rem; line-height: 1.7; }
+}
+
+/* ===== v30 (8 dec 2026): op de iPad (ook liggend) altijd de knop "Menu", nooit de hele menubalk ===== */
+@media (any-pointer: coarse) and (min-width: 1101px) {
+  .nav-toggle { display: inline-block; }
+  .header-cta { display: none; }
+  .main-nav {
+    display: none;
+    position: absolute; left: 0; right: 0; top: 100%;
+    background: var(--cream);
+    border-bottom: 1px solid rgba(127, 102, 79, 0.25);
+    box-shadow: var(--shadow);
+    max-height: calc(100vh - var(--header-h)); overflow-y: auto;
+  }
+  .main-nav.is-open { display: block; }
+  .main-nav ul { flex-direction: column; gap: 0; padding: 0.5rem 1.25rem 1.25rem; }
+  .main-nav li a { display: block; padding: 0.8rem 0; font-size: 1.25rem; border-bottom: 1px solid rgba(127,102,79,.15); }
+  .main-nav > ul > li > a:not(.btn) { background-image: none; border-bottom: 1px solid rgba(127,102,79,.15); }
+  .main-nav .nav-cta { display: block; margin-top: 1rem; }
+  .main-nav .nav-cta a { border: 0; text-align: center; color: var(--white); }
+  .sub-toggle { display: block; width: 100%; text-align: left; font-size: 1.25rem; padding: .8rem 0; border-bottom: 1px solid rgba(127,102,79,.15); background-image: none; }
+  .sub-toggle::after { content: ""; display: none; }
+  .main-nav .sub, .main-nav .has-sub:hover .sub, .main-nav .has-sub:focus-within .sub, .main-nav .has-sub.open .sub {
+    display: flex; position: static; box-shadow: none; border: 0; background: none; padding: 0 0 0 1rem; min-width: 0;
+  }
+  .main-nav .sub a { font-size: 1.1rem !important; padding: .65rem 0 !important; border-bottom: 1px solid rgba(127,102,79,.1) !important; }
+}

@@ -1,6 +1,23 @@
 seo:
   titel: Pootografie | Hondenfotografie in Limburg
   beschrijving: Pootografie legt het karakter van jouw hond vast. Emotionele en artistieke hondenfotografie in Limburg, voor hondenliefhebbers uit Nederland en België.
+slideshow_mobiel:
+- foto: /img/aussie-heide-portret.jpg
+  beschrijving: Een Australian Shepherd met één blauw oog en de tong uit de bek zit tussen de paarse heide
+- foto: /img/golden-herfstbos.jpg
+  beschrijving: Lichte golden retriever staat op een pad vol herfstbladeren
+- foto: /img/hond-donker.jpg
+  beschrijving: Zwart-grijze hond lacht met open bek tegen een donkere achtergrond
+- foto: /img/pup-heide.jpg
+  beschrijving: Zwart-witte pup zit tussen het droge heidegras en kijkt in de camera
+- foto: /img/keeshond-gras.jpg
+  beschrijving: Grijze keeshond staat lachend in het hoge gras
+- foto: /img/hond-heide-kop.jpg
+  beschrijving: Bruin-witte hond steekt zijn kop vrolijk boven de paarse heide uit
+- foto: /img/berner-staand.jpg
+  beschrijving: Berner Sennenhond staat statig in een groen bos
+- foto: /img/hond-boomstronk-tegenlicht.jpg
+  beschrijving: Bruine hond zit op een boomstronk in een bos met zonlicht van achteren
 blok1:
   foto1: /img/spaniel-mos-1920.jpg
   foto1_alt: Zwarte spaniel ligt met zijn kop op het mos en kijkt recht in de camera
@@ -40,7 +57,7 @@ blok2:
   tekst2: Portretten die ik zorgvuldig opbouw, gemaakt om als kunstwerk aan je muur te hangen.
   knop2: Bekijk artistiek
   tekst3: Nederlands Limburg
-  tekst4: Altijd digitale foto's
+  tekst4: ''
   tekst5: Oude honden extra welkom
   tekst6: Veelgestelde vragen
 blok3:

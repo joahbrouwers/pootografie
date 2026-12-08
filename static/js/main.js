@@ -203,28 +203,40 @@
     track.addEventListener("scroll", function () { window.requestAnimationFrame(update); });
 
     /* Lange reviews: eerst een kort stuk, met 'Lees meer' voor de hele tekst (tekst blijft ongewijzigd). */
+    /* Telefoon: reviews met een uitgelichte zin tonen eerst alleen die zin, met 'Lees de hele review'. */
     var reading = false;
+    var phone = window.matchMedia("(max-width: 760px)");
+    var labels = [];
     items.forEach(function (item) {
       var quote = item.querySelector("blockquote");
       if (!quote) return;
+      var hl = item.querySelector(".review-highlight");
       quote.classList.add("is-clamped");
       var p = quote.querySelector("p");
-      if (!p || p.scrollHeight <= p.clientHeight + 4) { quote.classList.remove("is-clamped"); return; }
+      var overflow = p && p.scrollHeight > p.clientHeight + 4;
+      if (!overflow) quote.classList.remove("is-clamped");
+      if (!overflow && !hl) return;
       var more = document.createElement("button");
       more.type = "button";
-      more.className = "review-more";
-      more.textContent = "Lees meer";
-      more.setAttribute("aria-expanded", "false");
+      more.className = "review-more" + (overflow ? "" : " only-phone");
+      var label = function () {
+        var open = quote.classList.contains("is-open");
+        more.textContent = open ? "Lees minder" : (hl && phone.matches ? "Lees de hele review" : "Lees meer");
+        more.setAttribute("aria-expanded", open ? "true" : "false");
+      };
+      labels.push(label);
+      label();
       more.addEventListener("click", function () {
         var open = quote.classList.toggle("is-open");
-        more.textContent = open ? "Lees minder" : "Lees meer";
-        more.setAttribute("aria-expanded", open ? "true" : "false");
         item.classList.toggle("is-reading", open);
+        label();
         reading = slider.querySelector("blockquote.is-open") !== null;
+        track.classList.toggle("is-locked", reading); /* niet swipen tijdens het lezen */
         if (reading) stopAuto(); else startAuto();
       });
       quote.insertAdjacentElement("afterend", more);
     });
+    if (phone.addEventListener) phone.addEventListener("change", function () { labels.forEach(function (f) { f(); }); });
 
     /* Automatisch door alle reviews heen, daarna weer vooraan beginnen.
        Loopt door bij aanwijzen; pauzeert bij focus of aanraken; uit bij 'minder beweging'. */
@@ -239,7 +251,7 @@
       if (reduceMotion || !onScreen || hovered || focused || reading || items.length < 2) return;
       autoTimer = window.setInterval(function () {
         if (!document.hidden) goTo(index() + 1);
-      }, 8000);
+      }, 10000);
     };
     slider.addEventListener("focusin", function () { focused = true; stopAuto(); });
     slider.addEventListener("focusout", function (e) {
@@ -266,23 +278,59 @@
   document.querySelectorAll(".eye").forEach(function (eye) {
     if (calm || !("IntersectionObserver" in window)) return;
     var items = eye.querySelectorAll(".eye-item");
+    /* Startpositie direct in de style zetten (geen CSS-variabelen): Safari op iPad nam die niet goed over,
+       waardoor de foto's van boven kwamen in plaats van uit het midden. */
     var place = function () {
-      var box = eye.getBoundingClientRect();
-      var cx = box.width / 2, cy = box.height / 2;
+      var cx = eye.offsetWidth / 2, cy = eye.offsetHeight / 2;
       items.forEach(function (it, i) {
         var x = it.offsetLeft + it.offsetWidth / 2, y = it.offsetTop + it.offsetHeight / 2;
-        it.style.setProperty("--dx", (cx - x) + "px");
-        it.style.setProperty("--dy", (cy - y) + "px");
-        it.style.setProperty("--rot", ROT[i % ROT.length] + "deg");
+        var c = it.classList.contains("eye-c");
+        it.style.transition = "none";
+        it.style.opacity = "0";
+        it.style.transform = c ? "rotate(-90deg) scale(0.2)"
+          : "translate(" + Math.round(cx - x) + "px, " + Math.round(cy - y) + "px) rotate(" + ROT[i % ROT.length] + "deg) scale(0.35)";
       });
     };
     eye.classList.add("eye-pre");
     place();
+    /* Foto's eerst laden en klaarzetten, anders start (vooral Safari op iPad) het draaien met lege of half geladen foto's. */
+    var imgs = Array.prototype.slice.call(eye.querySelectorAll("img"));
+    var ready = null;
+    var preload = function () {
+      if (ready) return ready;
+      ready = Promise.all(imgs.map(function (im) {
+        im.loading = "eager";
+        if (im.complete && im.naturalWidth) return im.decode ? im.decode().catch(function () {}) : null;
+        return new Promise(function (res) {
+          im.addEventListener("load", res, { once: true }); im.addEventListener("error", res, { once: true });
+        }).then(function () { return im.decode ? im.decode().catch(function () {}) : null; });
+      }));
+      return ready;
+    };
+    var nearIo = new IntersectionObserver(function (entries) {
+      if (entries.some(function (en) { return en.isIntersecting; })) { preload(); nearIo.disconnect(); }
+    }, { rootMargin: "900px 0px" });
+    nearIo.observe(eye);
+    var started = false;
+    var start = function () {
+      if (started) return; started = true;
+      place();
+      eye.classList.add("eye-run");
+      void eye.offsetWidth; /* startpositie eerst echt laten tekenen */
+      window.requestAnimationFrame(function () {
+        window.requestAnimationFrame(function () {
+          items.forEach(function (it) { it.style.transition = ""; it.style.opacity = ""; it.style.transform = ""; });
+          eye.classList.remove("eye-pre");
+        });
+      });
+      window.setTimeout(function () { eye.classList.remove("eye-run"); }, 2600);
+    };
     var eyeIo = new IntersectionObserver(function (entries) {
       entries.forEach(function (entry) {
         if (entry.isIntersecting) {
-          window.requestAnimationFrame(function () { eye.classList.remove("eye-pre"); });
           eyeIo.disconnect();
+          /* wacht op de foto's, maar nooit langer dan 1,5 seconde */
+          Promise.race([preload(), new Promise(function (r) { window.setTimeout(r, 1500); })]).then(start);
         }
       });
     }, { threshold: 0.3 });

@@ -40,6 +40,12 @@ SITEMAP_ORDER = ["index", "emotionele-hondenfotografie", "artistieke-hondenfotog
                  "algemene-voorwaarden", "privacy"]
 
 problems = []
+notes = []  # warnings that do not stop the build
+
+
+def _norm(text):
+    text = str(text or "").replace("’", "'").replace("‘", "'")
+    return re.sub(r"\s+", " ", text).strip()
 
 
 def load_yaml(path):
@@ -199,6 +205,14 @@ def main():
     env.filters.update(rich=rich, para=para, inline=inline, lines=lines, story_body=story_body)
     site = load_yaml(os.path.join(CONTENT, "site.yml"))
     reviews = load_yaml(os.path.join(CONTENT, "reviews.yml")).get("reviews") or []
+    for r in reviews:  # uitgelichte zin: alleen tonen als hij letterlijk in de review staat
+        hl = str(r.get("uitgelicht") or "").strip()
+        r["highlight"] = ""
+        if hl and _norm(hl) in _norm(r.get("tekst")):
+            r["highlight"] = hl
+        elif hl:
+            notes.append(f"Uitgelichte zin van {r.get('naam')} staat niet letterlijk in de review; "
+                         "de site toont daarom het begin van de review.")
     stories = load_stories()
     env.globals.update(img=img, big=big, site=site, reviews=reviews, verhalen=stories, v=version)
 
@@ -224,6 +238,8 @@ def main():
     open(os.path.join(OUT, "sitemap.xml"), "w", encoding="utf-8", newline="\n").write("\n".join(xml) + "\n")
 
     print(f"Klaar: {len(pages)} pagina's, {len(stories)} verhalen, {len(_img_cache)} foto's -> _site/")
+    for n in notes:
+        print("Opmerking:", n)
     if problems:
         print("Let op:")
         for p in sorted(set(problems)):

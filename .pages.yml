@@ -60,6 +60,12 @@ content:
     - name: tekst
       label: Review
       type: text
+    - name: uitgelicht
+      label: Uitgelichte zin (op de telefoon)
+      type: string
+      description: Kopieer één zin letterlijk uit de review, het liefst de meest positieve. Maximaal 110 tekens. Op de telefoon staat deze zin onder de foto, met een knop voor de hele review. Laat leeg om alleen het begin van de review te tonen.
+      options:
+        maxlength: 110
     - name: foto
       label: Foto
       type: image
@@ -81,6 +87,19 @@ content:
     - name: beschrijving
       label: Beschrijving in Google
       type: text
+  - &id001
+    name: slideshow_mobiel
+    label: Slideshow bovenaan op telefoon en iPad (staande foto's)
+    description: Deze foto's zie je bovenaan op een telefoon of een rechtop gehouden iPad. Op de computer blijft de gewone slideshow (Blok 1). Gebruik staande foto's.
+    type: object
+    list: true
+    fields:
+    - name: foto
+      label: Foto
+      type: image
+    - name: beschrijving
+      label: Korte beschrijving (voor Google en blinden)
+      type: string
   - name: blok1
     label: 'Blok 1: Foto''s waarbij je denkt: dat is míjn hond.'
     type: object
@@ -327,6 +346,7 @@ content:
     - name: beschrijving
       label: Beschrijving in Google
       type: text
+  - *id001
   - name: blok1
     label: 'Blok 1: Emotionele hondenfotografie'
     type: object
@@ -852,6 +872,7 @@ content:
     - name: beschrijving
       label: Beschrijving in Google
       type: text
+  - *id001
   - name: blok1
     label: 'Blok 1: Artistieke hondenfotografie'
     type: object
@@ -1371,6 +1392,7 @@ content:
     - name: beschrijving
       label: Beschrijving in Google
       type: text
+  - *id001
   - name: blok1
     label: 'Blok 1: Minishoot'
     type: object
