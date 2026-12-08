@@ -2154,3 +2154,13 @@ input.is-filled { background-color: rgba(80, 122, 74, 0.07); transition: backgro
   }
   .main-nav .sub a { font-size: 1.1rem !important; padding: .65rem 0 !important; border-bottom: 1px solid rgba(127,102,79,.1) !important; }
 }
+
+/* ===== v31 (8 dec 2026): pc: donkere band achter de headertekst loopt door tot de linkerrand van het scherm,
+   zodat er geen harde streep links van de tekst te zien is ===== */
+@media (min-width: 761px) {
+  .slideshow-text::before, .shoot-hero-text::before { left: calc(50% - 50vw); }
+  .slideshow-text::before, .shoot-hero-text::before {
+    -webkit-mask-image: linear-gradient(to right, #000 0%, #000 55%, transparent 88%);
+            mask-image: linear-gradient(to right, #000 0%, #000 55%, transparent 88%);
+  }
+}
