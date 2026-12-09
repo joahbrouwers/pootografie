@@ -1356,8 +1356,7 @@ html.lb-open { overflow: hidden; }
   .shoot-hero .text-link { align-self: center; }
 }
 @media (max-width: 480px) {
-  .shoot-hero .lead { display: none; }
-  .shoot-hero h1 { margin-bottom: 1rem; }
+  .shoot-hero h1 { margin-bottom: .6rem; }
 }
 
 /* Onderbalk mobiel: weg zolang de knop in de header zichtbaar is */
@@ -1621,8 +1620,9 @@ html.lb-open .wa-float { display: none; }
   .hero-slides .slideshow-text .lead { display: none; }
   .hero-lead-below { display: block; text-align: center; margin: 0 auto 1.6rem; max-width: 30ch; }
 }
-@media (max-width: 480px) and (min-height: 740px) {
-  .shoot-hero .lead { display: block; color: var(--white); font-size: .98rem; margin-bottom: 1rem; }
+/* Fotoshootpagina's: zin onder de kop altijd zichtbaar op telefoon */
+@media (max-width: 760px) {
+  .shoot-hero .lead { display: block; color: var(--white); font-size: .98rem; line-height: 1.45; margin-bottom: 1rem; max-width: 34ch; text-shadow: 0 1px 14px rgba(0, 0, 0, .35); }
 }
 
 /* Onderbalk en WhatsApp: niet in het eerste scherm (main.js zet html.cta-hidden) */
