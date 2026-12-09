@@ -155,6 +155,34 @@ def big(path):
     return v[-1][0] if v else quote(str(path or "").lstrip("/"))
 
 
+# Media queries per apparaat (zelfde grenzen als in de CSS; iPad ook herkend aan het touchscreen)
+MQ_PHONE = "(max-width: 760px)"
+MQ_IPAD = "(min-width: 761px) and (max-width: 1100px), (min-width: 761px) and (any-pointer: coarse)"
+
+
+def _srcset(path):
+    v = _variants(path) if path else None
+    return ", ".join(f"{u} {vw}w" for u, vw, _ in v) if v else ""
+
+
+def pic(laptop, telefoon=None, ipad=None, alt="", sizes="100vw", lazy=True):
+    """<picture> met een eigen foto per apparaat. Lege telefoon/iPad-foto: de laptopfoto wordt gebruikt."""
+    from markupsafe import Markup, escape
+    parts = ["<picture>"]
+    if telefoon:
+        ss = _srcset(telefoon)
+        if ss:
+            parts.append(f'<source media="{MQ_PHONE}" srcset="{ss}" sizes="100vw">')
+    if ipad:
+        ss = _srcset(ipad)
+        if ss:
+            parts.append(f'<source media="{MQ_IPAD}" srcset="{ss}" sizes="50vw">')
+    load = ' loading="lazy"' if lazy else ""
+    parts.append(f'<img alt="{escape(alt or "")}"{load} sizes="{sizes}" {img(laptop)}>')
+    parts.append("</picture>")
+    return Markup("".join(parts))
+
+
 # ---------- stories ----------
 def slugify(text):
     text = unicodedata.normalize("NFKD", str(text)).encode("ascii", "ignore").decode()
@@ -214,7 +242,7 @@ def main():
             notes.append(f"Uitgelichte zin van {r.get('naam')} staat niet letterlijk in de review; "
                          "de site toont daarom het begin van de review.")
     stories = load_stories()
-    env.globals.update(img=img, big=big, site=site, reviews=reviews, verhalen=stories, v=version)
+    env.globals.update(img=img, big=big, pic=pic, site=site, reviews=reviews, verhalen=stories, v=version)
 
     pages = []
     for tpl in sorted(glob.glob(os.path.join(SRC, "pages", "*.html"))):

@@ -31,6 +31,8 @@ blok5:
   titel1: Welke fotoshoot past bij jou?
   foto1: /img/hond-poot.jpg
   foto1_alt: Langharige hond geeft een poot aan de hand van zijn baasje
+  foto1_telefoon: ''
+  foto1_ipad: ''
   kopje2: Herinneringen voor altijd
   kop1: Emotionele hondenfotografie
   tekst1: Over het karakter van je hond en de band tussen jullie. Foto's die je jarenlang blijft bekijken.
@@ -38,6 +40,8 @@ blok5:
   knop2: Direct aanvragen
   foto2: /img/hond-boomstronk-tegenlicht.jpg
   foto2_alt: Bruine hond zit op een boomstronk in het bos, met de opkomende zon tussen de bomen
+  foto2_telefoon: ''
+  foto2_ipad: ''
   kopje3: Kunst voor aan de muur
   kop2: Artistieke hondenfotografie
   tekst2: Portretten die ik zorgvuldig opbouw, gemaakt om als kunstwerk aan je muur te hangen.

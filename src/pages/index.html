@@ -97,9 +97,9 @@
 </div>
 <div class="offer-grid">
 <article class="offer">
-<img alt="{{ c.blok2.foto1_alt|e }}" loading="lazy" sizes="(max-width: 760px) 100vw, 50vw" {{ img(c.blok2.foto1) }}>
+{{ pic(c.blok2.foto1, c.blok2.foto1_telefoon, c.blok2.foto1_ipad, c.blok2.foto1_alt, "(max-width: 760px) 100vw, 50vw") }}
+{{ c.blok2.kopje2|para('<p class="offer-tag">') }}
 <div class="offer-body">
-{{ c.blok2.kopje2|para('<p class="eyebrow">') }}
 <h3>{{ c.blok2.kop1|inline }}</h3>
 {{ c.blok2.tekst1|para('<p>') }}
 <div class="actions">
@@ -108,9 +108,9 @@
 </div>
 </article>
 <article class="offer">
-<img alt="{{ c.blok2.foto2_alt|e }}" loading="lazy" sizes="(max-width: 760px) 100vw, 50vw" {{ img(c.blok2.foto2) }}>
+{{ pic(c.blok2.foto2, c.blok2.foto2_telefoon, c.blok2.foto2_ipad, c.blok2.foto2_alt, "(max-width: 760px) 100vw, 50vw") }}
+{{ c.blok2.kopje3|para('<p class="offer-tag">') }}
 <div class="offer-body">
-{{ c.blok2.kopje3|para('<p class="eyebrow">') }}
 <h3>{{ c.blok2.kop2|inline }}</h3>
 {{ c.blok2.tekst2|para('<p>') }}
 <div class="actions">

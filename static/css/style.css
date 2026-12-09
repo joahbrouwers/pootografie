@@ -2178,3 +2178,30 @@ input.is-filled { background-color: rgba(80, 122, 74, 0.07); transition: backgro
   }
   .shoot-hero::after, .shoot-hero::before { content: none; display: none; background: none; }
 }
+
+/* ===== v33 (9 dec 2026): fotoshootkaarten ("Welke fotoshoot past bij jou?"):
+   klein kopje als label rechtsboven in de hoek, rustiger tekstblok voor langere teksten ===== */
+.choose .offer-tag {
+  position: absolute; top: clamp(.8rem, 1.6vw, 1.2rem); right: clamp(.8rem, 1.6vw, 1.2rem); z-index: 3;
+  margin: 0; padding: .38rem .85rem; border-radius: 999px;
+  font-family: var(--font-display); font-size: .92rem; letter-spacing: .06em; line-height: 1.2;
+  color: var(--white); background: rgba(20, 18, 16, .38);
+  -webkit-backdrop-filter: blur(6px); backdrop-filter: blur(6px);
+  pointer-events: none;
+}
+.choose .offer::after {
+  background: linear-gradient(to top, rgba(0, 0, 0, .74) 0%, rgba(0, 0, 0, .5) 32%, rgba(0, 0, 0, .14) 58%, rgba(0, 0, 0, 0) 72%);
+}
+.choose .offer-body { padding: clamp(1.3rem, 2.6vw, 2.1rem); }
+.choose .offer-body h3 { font-size: clamp(1.55rem, 2.3vw, 2rem); line-height: 1.15; margin-bottom: .45em; }
+.choose .offer-body p {
+  font-size: clamp(.98rem, 1.05vw, 1.06rem); line-height: 1.55; max-width: 31rem;
+  margin-bottom: 1.1rem; opacity: .95;
+}
+.choose .offer-body :is(h3, p) { text-shadow: 0 1px 2px rgba(0, 0, 0, .45); }
+.choose .offer .btn { padding: .6rem 1.25rem; min-height: 44px; font-size: 1rem; }
+@media (max-width: 760px) {
+  .choose .offer-tag { font-size: .85rem; padding: .32rem .75rem; }
+  .choose .offer-body h3 { font-size: 1.5rem; }
+  .choose .offer-body p { font-size: .98rem; }
+}
