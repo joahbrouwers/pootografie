@@ -17,7 +17,7 @@ from urllib.parse import quote
 
 import markdown
 import yaml
-from jinja2 import Environment, FileSystemLoader, StrictUndefined
+from jinja2 import Environment, FileSystemLoader, ChainableUndefined
 from PIL import Image, ImageOps
 
 try:  # foto's van een iPhone (HEIC)
@@ -200,7 +200,7 @@ def main():
         h.update(open(os.path.join(STATIC, f), "rb").read())
     version = h.hexdigest()[:8]
 
-    env = Environment(loader=FileSystemLoader(SRC), autoescape=False, undefined=StrictUndefined,
+    env = Environment(loader=FileSystemLoader(SRC), autoescape=False, undefined=ChainableUndefined,
                       keep_trailing_newline=True)
     env.filters.update(rich=rich, para=para, inline=inline, lines=lines, story_body=story_body)
     site = load_yaml(os.path.join(CONTENT, "site.yml"))
