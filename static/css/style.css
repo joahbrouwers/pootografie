@@ -2224,3 +2224,13 @@ input.is-filled { background-color: rgba(80, 122, 74, 0.07); transition: backgro
   .page-over main .choose .offer-body h3 { font-size: 1.6rem; }
   .page-over main .choose .offer-body p:not(.eyebrow) { font-size: 1rem; }
 }
+
+/* ===== v35 (9 dec 2026): fotoshootkaarten: laatste zin klein onder de knop ===== */
+.choose .offer-body .actions { margin-top: .2rem; }
+.choose .offer-body p.offer-after {
+  margin: .75rem 0 0; font-size: .92rem; line-height: 1.4; font-style: italic;
+  color: var(--warm-white); opacity: .85; max-width: 28rem;
+}
+@media (max-width: 1100px), (any-pointer: coarse) {
+  .choose .offer-body p.offer-after { font-size: .86rem; margin-top: .6rem; }
+}

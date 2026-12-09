@@ -164,8 +164,14 @@ content:
     - name: knop1
       label: Knoptekst 1
       type: string
+    - name: onder1
+      label: 'Zin onder knop 1 (kort, klein onder de knop)'
+      type: string
     - name: knop2
       label: Knoptekst 2
+      type: string
+    - name: onder2
+      label: 'Zin onder knop 2 (kort, klein onder de knop)'
       type: string
   - name: blok2
     label: 'Blok 2: Welke fotoshoot past bij jou?'
