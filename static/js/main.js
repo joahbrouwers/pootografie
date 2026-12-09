@@ -711,3 +711,30 @@
       });
   });
 })();
+
+/* Veelgestelde vragen: na vraag 5 inklappen, knop toont de rest */
+(function () {
+  var btn = document.querySelector(".faq-toggle");
+  if (!btn) return;
+  var faq = btn.closest(".faq");
+  var more = btn.textContent;
+  var less = btn.getAttribute("data-less") || "Minder vragen";
+  function set(open) {
+    faq.classList.toggle("is-collapsed", !open);
+    btn.setAttribute("aria-expanded", open ? "true" : "false");
+    btn.textContent = open ? less : more;
+  }
+  faq.classList.add("has-toggle");
+  var target = location.hash && document.querySelector(location.hash);
+  set(!!(target && target.classList && target.classList.contains("faq-more")));
+  btn.addEventListener("click", function () {
+    var open = faq.classList.contains("is-collapsed");
+    set(open);
+    if (open) {
+      var first = faq.querySelector(".faq-more summary");
+      if (first) first.focus();
+    } else {
+      btn.scrollIntoView({ block: "center" });
+    }
+  });
+})();

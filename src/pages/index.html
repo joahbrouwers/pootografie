@@ -64,14 +64,14 @@
 <!-- Notities voor Joah: zoek in alle bestanden op "TODO-JOAH". De foto's komen uit de map "portfolio foto's". -->
 <section class="hero-slides">
 <div aria-label="Een selectie van mijn foto's" aria-roledescription="slideshow" class="slideshow{% if c.slideshow_mobiel %} slides-desktop{% endif %}">
-<figure aria-label="1 van 8" aria-roledescription="dia" class="slide is-active"><img alt="{{ c.blok1.foto1_alt|e }}" fetchpriority="high" sizes="100vw" {{ img(c.blok1.foto1) }}></figure>
-<figure aria-hidden="true" aria-label="2 van 8" aria-roledescription="dia" class="slide" style="--pos-m:80% 35%"><img alt="{{ c.blok1.foto2_alt|e }}" loading="lazy" sizes="100vw" {{ img(c.blok1.foto2) }}></figure>
-<figure aria-hidden="true" aria-label="3 van 8" aria-roledescription="dia" class="slide"><img alt="{{ c.blok1.foto3_alt|e }}" loading="lazy" sizes="100vw" {{ img(c.blok1.foto3) }}></figure>
-<figure aria-hidden="true" aria-label="4 van 8" aria-roledescription="dia" class="slide"><img alt="{{ c.blok1.foto4_alt|e }}" loading="lazy" sizes="100vw" {{ img(c.blok1.foto4) }}></figure>
-<figure aria-hidden="true" aria-label="5 van 8" aria-roledescription="dia" class="slide"><img alt="{{ c.blok1.foto5_alt|e }}" loading="lazy" sizes="100vw" {{ img(c.blok1.foto5) }}></figure>
-<figure aria-hidden="true" aria-label="6 van 8" aria-roledescription="dia" class="slide"><img alt="{{ c.blok1.foto6_alt|e }}" loading="lazy" sizes="100vw" {{ img(c.blok1.foto6) }}></figure>
-<figure aria-hidden="true" aria-label="7 van 8" aria-roledescription="dia" class="slide" style="--pos-m:68% 40%"><img alt="{{ c.blok1.foto7_alt|e }}" loading="lazy" sizes="100vw" {{ img(c.blok1.foto7) }}></figure>
-<figure aria-hidden="true" aria-label="8 van 8" aria-roledescription="dia" class="slide" style="--pos-m:28% 40%"><img alt="{{ c.blok1.foto8_alt|e }}" loading="lazy" sizes="100vw" {{ img(c.blok1.foto8) }}></figure>
+<figure aria-label="1 van 8" aria-roledescription="dia" class="slide is-active" style="--pos:50% 60%"><img alt="{{ c.blok1.foto1_alt|e }}" fetchpriority="high" sizes="100vw" {{ img(c.blok1.foto1) }}></figure>
+<figure aria-hidden="true" aria-label="2 van 8" aria-roledescription="dia" class="slide" style="--pos:50% 50%;--pos-m:80% 35%"><img alt="{{ c.blok1.foto2_alt|e }}" loading="lazy" sizes="100vw" {{ img(c.blok1.foto2) }}></figure>
+<figure aria-hidden="true" aria-label="3 van 8" aria-roledescription="dia" class="slide" style="--pos:50% 35%"><img alt="{{ c.blok1.foto3_alt|e }}" loading="lazy" sizes="100vw" {{ img(c.blok1.foto3) }}></figure>
+<figure aria-hidden="true" aria-label="4 van 8" aria-roledescription="dia" class="slide" style="--pos:50% 75%"><img alt="{{ c.blok1.foto4_alt|e }}" loading="lazy" sizes="100vw" {{ img(c.blok1.foto4) }}></figure>
+<figure aria-hidden="true" aria-label="5 van 8" aria-roledescription="dia" class="slide" style="--pos:50% 75%"><img alt="{{ c.blok1.foto5_alt|e }}" loading="lazy" sizes="100vw" {{ img(c.blok1.foto5) }}></figure>
+<figure aria-hidden="true" aria-label="6 van 8" aria-roledescription="dia" class="slide" style="--pos:50% 45%"><img alt="{{ c.blok1.foto6_alt|e }}" loading="lazy" sizes="100vw" {{ img(c.blok1.foto6) }}></figure>
+<figure aria-hidden="true" aria-label="7 van 8" aria-roledescription="dia" class="slide" style="--pos:50% 50%;--pos-m:68% 40%"><img alt="{{ c.blok1.foto7_alt|e }}" loading="lazy" sizes="100vw" {{ img(c.blok1.foto7) }}></figure>
+<figure aria-hidden="true" aria-label="8 van 8" aria-roledescription="dia" class="slide" style="--pos:50% 65%;--pos-m:28% 40%"><img alt="{{ c.blok1.foto8_alt|e }}" loading="lazy" sizes="100vw" {{ img(c.blok1.foto8) }}></figure>
 </div>
 {% if c.slideshow_mobiel %}<div aria-label="Een selectie van mijn foto's" aria-roledescription="slideshow" class="slideshow slides-mobile">
 {% for f in c.slideshow_mobiel %}<figure aria-label="{{ loop.index }} van {{ c.slideshow_mobiel|length }}" aria-roledescription="dia" class="slide{% if loop.first %} is-active{% endif %}"{% if not loop.first %} aria-hidden="true"{% endif %}><img {{ img(f.foto) }} sizes="100vw" alt="{{ f.beschrijving|e }}" loading="lazy"></figure>

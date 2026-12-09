@@ -47,9 +47,9 @@
 <main id="inhoud">
 <section class="shoot-hero">
 <div aria-label="Fine art foto's" aria-roledescription="slideshow" class="shoot-slides{% if c.slideshow_mobiel %} slides-desktop{% endif %}">
-<figure aria-label="1 van 4" aria-roledescription="dia" class="slide is-active" style="--pos:50% 50%;--pos-m:50% 50%"><img alt="{{ c.blok1.foto1_alt|e }}" fetchpriority="high" sizes="100vw" {{ img(c.blok1.foto1) }}></figure>
-<figure aria-hidden="true" aria-label="2 van 4" aria-roledescription="dia" class="slide" style="--pos:50% 50%;--pos-m:50% 50%"><img alt="{{ c.blok1.foto2_alt|e }}" loading="lazy" sizes="100vw" {{ img(c.blok1.foto2) }}></figure>
-<figure aria-hidden="true" aria-label="3 van 4" aria-roledescription="dia" class="slide" style="--pos:50% 50%;--pos-m:50% 50%"><img alt="{{ c.blok1.foto3_alt|e }}" loading="lazy" sizes="100vw" {{ img(c.blok1.foto3) }}></figure>
+<figure aria-label="1 van 4" aria-roledescription="dia" class="slide is-active" style="--pos:50% 60%;--pos-m:50% 50%"><img alt="{{ c.blok1.foto1_alt|e }}" fetchpriority="high" sizes="100vw" {{ img(c.blok1.foto1) }}></figure>
+<figure aria-hidden="true" aria-label="2 van 4" aria-roledescription="dia" class="slide" style="--pos:50% 35%;--pos-m:50% 50%"><img alt="{{ c.blok1.foto2_alt|e }}" loading="lazy" sizes="100vw" {{ img(c.blok1.foto2) }}></figure>
+<figure aria-hidden="true" aria-label="3 van 4" aria-roledescription="dia" class="slide" style="--pos:50% 85%;--pos-m:50% 50%"><img alt="{{ c.blok1.foto3_alt|e }}" loading="lazy" sizes="100vw" {{ img(c.blok1.foto3) }}></figure>
 <figure aria-hidden="true" aria-label="4 van 4" aria-roledescription="dia" class="slide" style="--pos:50% 50%;--pos-m:50% 50%"><img alt="{{ c.blok1.foto4_alt|e }}" loading="lazy" sizes="100vw" {{ img(c.blok1.foto4) }}></figure>
 </div>
 {% if c.slideshow_mobiel %}<div aria-label="Fine art foto's" aria-roledescription="slideshow" class="shoot-slides slides-mobile">
@@ -166,8 +166,9 @@
 <section class="section" id="faq">
 <div class="container narrow faq" style="margin-inline:auto">
 <h2 class="center">{{ c.blok7.titel1|inline }}</h2>
-{% for n in range(1, 13) %}{% set q = c.blok7['vraag' ~ n] %}{% if q %}<details{% if n == 1 %} open{% endif %}{% if n == 4 %} id="faq-welkom"{% endif %}><summary>{{ q|inline }}</summary>{{ c.blok7['antwoord' ~ n]|para('<p>') }}</details>
+{% for n in range(1, 13) %}{% set q = c.blok7['vraag' ~ n] %}{% if q %}<details{% if n > 5 %} class="faq-more"{% endif %}{% if n == 1 %} open{% endif %}{% if n == 4 %} id="faq-welkom"{% endif %}><summary>{{ q|inline }}</summary>{{ c.blok7['antwoord' ~ n]|para('<p>') }}</details>
 {% endif %}{% endfor %}
+{% if c.blok7.vraag6 %}<div class="faq-more-wrap"><button aria-expanded="false" class="btn btn-outline faq-toggle" data-less="{{ (c.blok7.knop_minder or 'Minder vragen')|e }}" type="button">{{ (c.blok7.knop_meer or 'Bekijk alle vragen')|e }}</button></div>{% endif %}
 <div class="actions" style="justify-content:center;margin-top:2rem">
 <a class="btn btn-outline" href="contact.html?onderwerp=vraag">{{ c.blok7.knop1|inline }}</a>
 </div>

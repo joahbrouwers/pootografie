@@ -798,6 +798,12 @@ content:
     - name: titel1
       label: Titel 1
       type: string
+    - name: knop_meer
+      label: 'Knop om alle vragen te tonen (na vraag 5)'
+      type: string
+    - name: knop_minder
+      label: 'Knop om weer minder vragen te tonen'
+      type: string
     - name: vraag1
       label: Vraag 1
       type: string
@@ -1356,6 +1362,12 @@ content:
     fields:
     - name: titel1
       label: Titel 1
+      type: string
+    - name: knop_meer
+      label: 'Knop om alle vragen te tonen (na vraag 5)'
+      type: string
+    - name: knop_minder
+      label: 'Knop om weer minder vragen te tonen'
       type: string
     - name: vraag1
       label: Vraag 1
@@ -1927,6 +1939,12 @@ content:
     fields:
     - name: titel1
       label: Titel 1
+      type: string
+    - name: knop_meer
+      label: 'Knop om alle vragen te tonen (na vraag 5)'
+      type: string
+    - name: knop_minder
+      label: 'Knop om weer minder vragen te tonen'
       type: string
     - name: vraag1
       label: Vraag 1

@@ -2245,3 +2245,16 @@ input.is-filled { background-color: rgba(80, 122, 74, 0.07); transition: backgro
 @media (max-width: 760px) {
   .slideshow-text::before, .shoot-hero-text::before { -webkit-mask-image: none; mask-image: none; }
 }
+
+/* Laptop: brede header snijdt liggende foto's bij; per foto een eigen uitsnede (--pos) */
+.hero-slides .slides-desktop .slide img { object-position: var(--pos, 50% 50%); }
+/* Laptop: keuzekaarten een vaste vorm, zodat de foto niet de ene keer staand en de andere keer liggend wordt uitgesneden */
+@media (min-width: 1101px) and (hover: hover) and (pointer: fine) {
+  .choose .offer, .page-over main .choose .offer { height: auto; aspect-ratio: 5 / 4; }
+  .choose .offer:last-child img { object-position: 50% 50%; }
+}
+/* Veelgestelde vragen: eerst 5, de rest na een klik (zonder JavaScript staan ze er gewoon allemaal) */
+.faq.is-collapsed .faq-more { display: none; }
+.faq-more-wrap { display: none; text-align: center; margin-top: 1.4rem; }
+.faq.has-toggle .faq-more-wrap { display: block; }
+.quote-band > img, .quote-band > picture > img { object-position: 50% 42%; }
