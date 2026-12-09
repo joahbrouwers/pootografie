@@ -4,7 +4,7 @@
 <head>
 <meta charset="utf-8">
 <meta content="width=device-width, initial-scale=1.0" name="viewport">
-<title>{{ c.seo.titel }}</title>
+<title>{{ c.seo.titel|e }}</title>
 <meta content="{{ c.seo.beschrijving|e }}" name="description">
 <link href="https://pootografie.nl/contact.html" rel="canonical">
 <meta content="{{ c.seo.titel|e }}" property="og:title">
@@ -94,7 +94,7 @@
 </div>
 </div>
 <div><label for="postcode">Postcode <span class="req">*</span></label><input autocomplete="postal-code" id="postcode" name="postcode" placeholder="1234 AB" required type="text"></div>
-<div><label for="huisnummer">Huisnummer en toevoeging <span class="req">*</span></label><input autocomplete="address-line2" id="huisnummer" name="huisnummer" placeholder="12 of 12A" required type="text"></div>
+<div><label for="huisnummer">Huisnummer en toevoeging <span class="req">*</span></label><input autocomplete="off" id="huisnummer" name="huisnummer" placeholder="12 of 12A" required type="text"></div>
 <div><label for="straat">Straat <span class="req">*</span></label><input autocomplete="address-line1" id="straat" name="straat" required type="text"></div>
 <div><label for="plaats">Plaats <span class="req">*</span></label><input autocomplete="address-level2" id="plaats" name="plaats" required type="text"></div>
 <p aria-live="polite" class="full address-status small mb-0" id="adres_status" role="status"></p>
@@ -133,7 +133,7 @@
 </div>
 <div class="form-section" data-show-for="artistiek emotioneel minishoot vraag">
 <div class="form-grid">
-<div class="full"><label class="consent"><input id="akkoord" name="akkoord" required type="checkbox" value="ja"> <span>Ik ga akkoord met de <a href="algemene-voorwaarden.html" target="_blank">algemene voorwaarden</a> en de <a href="privacy.html" target="_blank">privacyverklaring</a>. <span class="req">*</span></span></label></div>
+<div class="full"><label class="consent"><input id="akkoord" name="akkoord" required type="checkbox" value="ja"> <span>Ik ga akkoord met de <a href="algemene-voorwaarden.html" rel="noopener" target="_blank">algemene voorwaarden</a> en de <a href="privacy.html" rel="noopener" target="_blank">privacyverklaring</a>. <span class="req">*</span></span></label></div>
 <div class="full" data-show-for="artistiek emotioneel minishoot"><label class="consent"><input id="publicatie" name="publicatie" type="checkbox" value="ja"> <span>Pootografie mag foto's van mijn hond gebruiken op de website en sociale media. <span class="optional">(optioneel)</span></span></label></div>
 <div class="full">
 <button class="btn" type="submit">Verstuur mijn aanvraag</button>

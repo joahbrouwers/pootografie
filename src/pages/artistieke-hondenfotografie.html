@@ -4,7 +4,7 @@
 <head>
 <meta charset="utf-8">
 <meta content="width=device-width, initial-scale=1.0" name="viewport">
-<title>{{ c.seo.titel }}</title>
+<title>{{ c.seo.titel|e }}</title>
 <meta content="{{ c.seo.beschrijving|e }}" name="description">
 <link href="https://pootografie.nl/artistieke-hondenfotografie.html" rel="canonical">
 <meta content="{{ c.seo.titel|e }}" property="og:title">
@@ -53,7 +53,7 @@
 <figure aria-hidden="true" aria-label="4 van 4" aria-roledescription="dia" class="slide" style="--pos:50% 50%;--pos-m:50% 50%"><img alt="{{ c.blok1.foto4_alt|e }}" loading="lazy" sizes="100vw" {{ img(c.blok1.foto4) }}></figure>
 </div>
 {% if c.slideshow_mobiel %}<div aria-label="Fine art foto's" aria-roledescription="slideshow" class="shoot-slides slides-mobile">
-{% for f in c.slideshow_mobiel %}<figure aria-label="{{ loop.index }} van {{ c.slideshow_mobiel|length }}" aria-roledescription="dia" class="slide{% if loop.first %} is-active{% endif %}"{% if not loop.first %} aria-hidden="true"{% endif %}><img {{ img(f.foto) }} sizes="100vw" alt="{{ f.beschrijving|e }}" loading="lazy"></figure>
+{% for f in c.slideshow_mobiel %}<figure aria-label="{{ loop.index }} van {{ c.slideshow_mobiel|length }}" aria-roledescription="dia" class="slide{% if loop.first %} is-active{% endif %}"{% if not loop.first %} aria-hidden="true"{% endif %}><img {{ img(f.foto) }} sizes="100vw" alt="{{ f.beschrijving|e }}"{% if not loop.first %} loading="lazy"{% endif %}></figure>
 {% endfor %}</div>{% endif %}
 <div class="container shoot-hero-text">
 <h1>{{ c.blok1.titel1|inline }}</h1>
@@ -82,7 +82,7 @@
 <div aria-hidden="true" class="side-reel side-right"><div class="reel-track"><img alt="{{ c.blok3.foto13_alt|e }}" loading="lazy" sizes="240px" {{ img(c.blok3.foto13) }}><img alt="{{ c.blok3.foto14_alt|e }}" loading="lazy" sizes="240px" {{ img(c.blok3.foto14) }}><img alt="{{ c.blok3.foto15_alt|e }}" loading="lazy" sizes="240px" {{ img(c.blok3.foto15) }}><img alt="{{ c.blok3.foto16_alt|e }}" loading="lazy" sizes="240px" {{ img(c.blok3.foto16) }}><img alt="{{ c.blok3.foto17_alt|e }}" loading="lazy" sizes="240px" {{ img(c.blok3.foto17) }}><img alt="{{ c.blok3.foto18_alt|e }}" loading="lazy" sizes="240px" {{ img(c.blok3.foto18) }}><img alt="{{ c.blok3.foto19_alt|e }}" loading="lazy" sizes="240px" {{ img(c.blok3.foto19) }}><img alt="{{ c.blok3.foto20_alt|e }}" loading="lazy" sizes="240px" {{ img(c.blok3.foto20) }}><img alt="{{ c.blok3.foto21_alt|e }}" loading="lazy" sizes="240px" {{ img(c.blok3.foto21) }}><img alt="{{ c.blok3.foto22_alt|e }}" loading="lazy" sizes="240px" {{ img(c.blok3.foto22) }}><img alt="{{ c.blok3.foto23_alt|e }}" loading="lazy" sizes="240px" {{ img(c.blok3.foto23) }}><img alt="{{ c.blok3.foto24_alt|e }}" loading="lazy" sizes="240px" {{ img(c.blok3.foto24) }}></div></div>
 <div class="container">
 <div class="section-head center">{{ c.blok3.kopje1|para('<p class="eyebrow">') }}<h2>{{ c.blok3.titel1|inline }}</h2></div>
-<div aria-label="Portfolio: 9 foto's, klik om te vergroten" class="eye">
+<div aria-label="Portfolio: 9 foto's, klik om te vergroten" class="eye" role="group">
 <a aria-label="Bekijk groot: {{ c.blok3.foto25_alt|e }}" class="eye-item eye-c" href="{{ big(c.blok3.foto25) }}" style="--i:0"><img alt="{{ c.blok3.foto25_alt|e }}" loading="lazy" sizes="(max-width: 760px) 50vw, 30vw" {{ img(c.blok3.foto25) }}></a>
 <a aria-label="Bekijk groot: {{ c.blok3.foto26_alt|e }}" class="eye-item eye-t" href="{{ big(c.blok3.foto26) }}" style="--i:1"><img alt="{{ c.blok3.foto26_alt|e }}" loading="lazy" sizes="(max-width: 760px) 50vw, 30vw" {{ img(c.blok3.foto26) }}></a>
 <a aria-label="Bekijk groot: {{ c.blok3.foto27_alt|e }}" class="eye-item eye-tr" href="{{ big(c.blok3.foto27) }}" style="--i:2"><img alt="{{ c.blok3.foto27_alt|e }}" loading="lazy" sizes="(max-width: 760px) 50vw, 30vw" {{ img(c.blok3.foto27) }}></a>
@@ -145,7 +145,7 @@
 </div>
 <!-- TODO-JOAH: vraag klanten om toestemming om hun review en de foto van hun hond te publiceren. -->
 <div aria-label="Reviews van klanten" aria-roledescription="carrousel" class="review-slider">
-<div class="review-track" tabindex="0">{% for r in reviews %}
+<div aria-label="Reviews" class="review-track" role="group" tabindex="0">{% for r in reviews %}
           <figure class="review-slide{% if r.highlight %} has-highlight{% endif %}" aria-roledescription="dia" aria-label="{{ loop.index }} van {{ reviews|length }}">
             <img {{ img(r.foto) }} sizes="(max-width: 760px) 100vw, 40vw" alt="{{ r.fotobeschrijving|e }}" loading="lazy">
             <div>

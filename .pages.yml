@@ -164,14 +164,8 @@ content:
     - name: knop1
       label: Knoptekst 1
       type: string
-    - name: onder1
-      label: 'Zin onder knop 1 (kort, klein onder de knop)'
-      type: string
     - name: knop2
       label: Knoptekst 2
-      type: string
-    - name: onder2
-      label: 'Zin onder knop 2 (kort, klein onder de knop)'
       type: string
   - name: blok2
     label: 'Blok 2: Welke fotoshoot past bij jou?'
@@ -3170,6 +3164,43 @@ content:
       type: string
     - name: tekst1
       label: Tekst 1
+      type: rich-text
+- name: pagina-404
+  label: 'Pagina: Niet gevonden (404)'
+  type: file
+  path: content/pages/404.yml
+  fields:
+  - name: seo
+    label: 'Titel en beschrijving'
+    type: object
+    fields:
+    - name: titel
+      label: Titel in het browsertabblad
+      type: string
+    - name: beschrijving
+      label: Beschrijving
+      type: text
+  - name: blok1
+    label: 'Blok 1: Deze pagina bestaat niet (meer).'
+    type: object
+    fields:
+    - name: kopje1
+      label: Klein kopje 1
+      type: string
+    - name: titel1
+      label: Titel 1
+      type: string
+    - name: intro1
+      label: Intro 1
+      type: text
+    - name: knop1
+      label: Knoptekst 1 (naar de homepage)
+      type: string
+    - name: knop2
+      label: Knoptekst 2 (naar contact)
+      type: string
+    - name: tekst1
+      label: 'Tekst 1 (links altijd met / ervoor, bijvoorbeeld /contact.html)'
       type: rich-text
 - name: pagina-algemene-voorwaarden
   label: 'Pagina: Algemene voorwaarden'

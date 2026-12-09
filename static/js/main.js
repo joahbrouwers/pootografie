@@ -12,6 +12,9 @@
       toggle.textContent = open ? "Sluiten" : "Menu";
       document.documentElement.classList.toggle("nav-open", open);
     });
+    document.addEventListener("keydown", function (e) {
+      if (e.key === "Escape" && nav.classList.contains("is-open")) { toggle.click(); toggle.focus(); }
+    });
   }
 
   /* ---------- Fotoshootkaarten (home): de hele kaart is klikbaar ---------- */
@@ -19,15 +22,16 @@
     var link = card.querySelector("a.btn");
     if (!link) return;
     card.addEventListener("click", function (e) {
-      if (e.target.closest("a")) return;
-      window.location.href = link.href;
+      if (e.target.closest("a") || e.button !== 0 || e.metaKey || e.ctrlKey || e.shiftKey || String(window.getSelection())) return;
+      link.click();
     });
   });
 
   /* ---------- Link naar een veelgestelde vraag: die vraag meteen openklappen ---------- */
   var openFromHash = function () {
     if (!location.hash) return;
-    var target = document.getElementById(location.hash.slice(1));
+    var id; try { id = decodeURIComponent(location.hash.slice(1)); } catch (err) { return; }
+    var target = document.getElementById(id);
     if (target && target.tagName === "DETAILS") target.open = true;
   };
   openFromHash();
@@ -124,8 +128,11 @@
     document.addEventListener("click", function (e) {
       if (!item.contains(e.target)) { item.classList.remove("open"); btn.setAttribute("aria-expanded", "false"); }
     });
+    item.addEventListener("focusout", function (e) {
+      if (e.relatedTarget && !item.contains(e.relatedTarget)) { item.classList.remove("open"); btn.setAttribute("aria-expanded", "false"); }
+    });
     item.addEventListener("keydown", function (e) {
-      if (e.key === "Escape") { item.classList.remove("open"); btn.setAttribute("aria-expanded", "false"); btn.focus(); }
+      if (e.key === "Escape" && item.classList.contains("open")) { e.stopPropagation(); item.classList.remove("open"); btn.setAttribute("aria-expanded", "false"); btn.focus(); }
     });
   });
 
@@ -183,10 +190,11 @@
     var items = track.querySelectorAll(".review-slide");
     var dotsWrap = slider.querySelector(".review-dots");
     var dots = [];
+    var reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
     var index = function () { return Math.round(track.scrollLeft / track.clientWidth); };
     var goTo = function (i) {
       i = (i + items.length) % items.length;
-      track.scrollTo({ left: i * track.clientWidth, behavior: "smooth" });
+      track.scrollTo({ left: i * track.clientWidth, behavior: reduceMotion ? "auto" : "smooth" });
     };
     items.forEach(function (item, i) {
       var b = document.createElement("button");
@@ -207,18 +215,24 @@
     var reading = false;
     var phone = window.matchMedia("(max-width: 760px)");
     var labels = [];
+    var measures = [];
     items.forEach(function (item) {
       var quote = item.querySelector("blockquote");
       if (!quote) return;
       var hl = item.querySelector(".review-highlight");
-      quote.classList.add("is-clamped");
       var p = quote.querySelector("p");
-      var overflow = p && p.scrollHeight > p.clientHeight + 4;
-      if (!overflow) quote.classList.remove("is-clamped");
-      if (!overflow && !hl) return;
       var more = document.createElement("button");
       more.type = "button";
-      more.className = "review-more" + (overflow ? "" : " only-phone");
+      var measure = function () {
+        if (quote.classList.contains("is-open")) return;
+        quote.classList.add("is-clamped");
+        var overflow = p && p.scrollHeight > p.clientHeight + 4;
+        if (!overflow) quote.classList.remove("is-clamped");
+        more.className = "review-more" + (overflow ? "" : " only-phone");
+        more.hidden = !overflow && !hl;
+      };
+      measure();
+      measures.push(measure);
       var label = function () {
         var open = quote.classList.contains("is-open");
         more.textContent = open ? "Lees minder" : (hl && phone.matches ? "Lees de hele review" : "Lees meer");
@@ -236,7 +250,13 @@
       });
       quote.insertAdjacentElement("afterend", more);
     });
-    if (phone.addEventListener) phone.addEventListener("change", function () { labels.forEach(function (f) { f(); }); });
+    var relabel = function () { labels.forEach(function (f) { f(); }); };
+    if (phone.addEventListener) phone.addEventListener("change", relabel);
+    else if (phone.addListener) phone.addListener(relabel);
+    var remeasure = function () { measures.forEach(function (f) { f(); }); };
+    if (document.fonts && document.fonts.ready) document.fonts.ready.then(remeasure);
+    var resizeTimer = null;
+    window.addEventListener("resize", function () { window.clearTimeout(resizeTimer); resizeTimer = window.setTimeout(remeasure, 200); });
 
     /* Automatisch door alle reviews heen, daarna weer vooraan beginnen.
        Loopt door bij aanwijzen; pauzeert bij focus of aanraken; uit bij 'minder beweging'. */
@@ -244,7 +264,6 @@
     var hovered = false;
     var focused = false;
     var onScreen = false; /* pas automatisch doorlopen als de reviews in beeld zijn */
-    var reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
     var stopAuto = function () { if (autoTimer) window.clearInterval(autoTimer); autoTimer = null; };
     var startAuto = function () {
       stopAuto();
@@ -253,6 +272,8 @@
         if (!document.hidden) goTo(index() + 1);
       }, 10000);
     };
+    slider.addEventListener("pointerenter", function (e) { if (e.pointerType !== "mouse") return; hovered = true; stopAuto(); });
+    slider.addEventListener("pointerleave", function (e) { if (e.pointerType !== "mouse") return; hovered = false; startAuto(); });
     slider.addEventListener("focusin", function () { focused = true; stopAuto(); });
     slider.addEventListener("focusout", function (e) {
       if (!slider.contains(e.relatedTarget)) { focused = false; startAuto(); }
@@ -340,7 +361,7 @@
 
   /* ---------- Lightbox: foto groot bekijken, bladeren, sluiten met kruisje ---------- */
   var galleryLinks = Array.prototype.slice.call(document.querySelectorAll(".eye .eye-item"));
-  if (galleryLinks.length && typeof HTMLDialogElement === "function") {
+  if (galleryLinks.length && typeof HTMLDialogElement === "function" && typeof document.createElement("dialog").showModal === "function") {
     var svg = function (d) { return '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">' + d + "</svg>"; };
     var lb = document.createElement("dialog");
     lb.className = "lightbox";
@@ -389,9 +410,9 @@
       lastWheel = now;
       show(at + ((e.deltaY || e.deltaX) > 0 ? 1 : -1));
     }, { passive: false });
-    lb.addEventListener("touchstart", function (e) { touchX = e.touches[0].clientX; }, { passive: true });
+    lb.addEventListener("touchstart", function (e) { touchX = e.touches.length === 1 ? e.touches[0].clientX : null; }, { passive: true });
     lb.addEventListener("touchend", function (e) {
-      if (touchX === null) return;
+      if (touchX === null || e.touches.length) { touchX = null; return; }
       var dx = e.changedTouches[0].clientX - touchX;
       if (Math.abs(dx) > 45) show(at + (dx < 0 ? 1 : -1));
       touchX = null;
@@ -725,8 +746,15 @@
     btn.textContent = open ? less : more;
   }
   faq.classList.add("has-toggle");
-  var target = location.hash && document.querySelector(location.hash);
-  set(!!(target && target.classList && target.classList.contains("faq-more")));
+  var hashTarget = function () {
+    var id; try { id = decodeURIComponent(location.hash.slice(1)); } catch (err) { return null; }
+    var t = id && document.getElementById(id);
+    return (t && faq.contains(t) && t.classList.contains("faq-more")) ? t : null;
+  };
+  var t0 = hashTarget();
+  set(!!t0);
+  if (t0) window.requestAnimationFrame(function () { t0.scrollIntoView(); });
+  window.addEventListener("hashchange", function () { var t = hashTarget(); if (t) { set(true); t.scrollIntoView(); } });
   btn.addEventListener("click", function () {
     var open = faq.classList.contains("is-collapsed");
     set(open);

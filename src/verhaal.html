@@ -4,7 +4,7 @@
 <head>
 <meta charset="utf-8">
 <meta content="width=device-width, initial-scale=1.0" name="viewport">
-<title>{{ s.titel }} | Verhalen | Pootografie</title>
+<title>{{ s.titel|e }} | Verhalen | Pootografie</title>
 <meta content="{{ (s.samenvatting or s.titel)|e }}" name="description">
 <link href="https://pootografie.nl/verhaal-{{ s.slug }}.html" rel="canonical">
 <meta content="{{ s.titel|e }} | Pootografie" property="og:title">

@@ -1135,7 +1135,7 @@ main > section.section-green { background: var(--sage); }
 
 /* ---------- Lightbox ---------- */
 .lightbox {
-  width: 100vw; height: 100vh; max-width: none; max-height: none; margin: 0; padding: 0; border: 0;
+  width: 100vw; height: 100vh; height: 100dvh; max-width: none; max-height: none; margin: 0; padding: 0; border: 0;
   background: rgba(10, 10, 10, .94); color: var(--cream);
 }
 .lightbox[open] { display: grid; place-items: center; animation: lb-in .35s var(--ease-out); }
@@ -1143,7 +1143,7 @@ main > section.section-green { background: var(--sage); }
 @keyframes lb-in { from { opacity: 0; } to { opacity: 1; } }
 .lb-figure { margin: 0; display: grid; justify-items: center; gap: .7rem; }
 .lb-figure img {
-  max-width: min(92vw, 1500px); max-height: calc(100vh - 7rem); width: auto; height: auto;
+  max-width: min(92vw, 1500px); max-height: calc(100vh - 7rem); max-height: calc(100dvh - 7rem); width: auto; height: auto;
   border-radius: 4px; box-shadow: 0 20px 60px rgba(0, 0, 0, .5);
   animation: lb-zoom .45s var(--ease-out);
 }
@@ -1163,7 +1163,7 @@ main > section.section-green { background: var(--sage); }
 .lb-next { right: 1rem; top: 50%; transform: translateY(-50%); }
 @media (max-width: 600px) {
   .lb-prev, .lb-next { top: auto; bottom: 1rem; transform: none; }
-  .lb-figure img { max-height: calc(100vh - 9rem); }
+  .lb-figure img { max-height: calc(100vh - 9rem); max-height: calc(100dvh - 9rem); }
 }
 @media (prefers-reduced-motion: reduce) {
   .lightbox[open], .lb-figure img { animation: none; }
@@ -1319,7 +1319,7 @@ html.lb-open { overflow: hidden; }
    ========================================================= */
 .shoot-hero {
   position: relative; overflow: hidden; color: var(--warm-white); background: var(--text);
-  height: clamp(480px, calc(100svh - var(--header-h)), 800px);
+  height: clamp(480px, calc(100vh - var(--header-h)), 800px); height: clamp(480px, calc(100svh - var(--header-h)), 800px);
 }
 .shoot-slides { position: absolute; inset: 0; }
 .shoot-slides .slide img { object-position: var(--pos, 50% 50%); }
@@ -1346,7 +1346,7 @@ html.lb-open { overflow: hidden; }
 }
 @keyframes hero-up { from { opacity: 0; transform: translateY(18px); } to { opacity: 1; transform: none; } }
 @media (max-width: 700px) {
-  .shoot-hero { height: 78svh; min-height: 460px; }
+  .shoot-hero { height: 78vh; height: 78svh; min-height: 460px; }
   .shoot-slides .slide img { object-position: var(--pos-m, var(--pos, 50% 50%)); }
   .shoot-hero::after {
     background: linear-gradient(to top, rgba(10,10,10,.78) 0%, rgba(10,10,10,.6) 35%, rgba(10,10,10,.25) 50%, rgba(10,10,10,0) 70%);
@@ -1456,7 +1456,7 @@ html.lb-open { overflow: hidden; }
 
 /* Telefoonmenu: vult het hele scherm, pagina scrolt niet mee */
 @media (max-width: 1100px) {
-  .main-nav { height: calc(100dvh - var(--header-h)); max-height: none; overflow-y: auto; background: var(--cream); }
+  .main-nav { height: calc(100vh - var(--header-h)); height: calc(100dvh - var(--header-h)); max-height: none; overflow-y: auto; background: var(--cream); }
   html.nav-open { overflow: hidden; }
   html.nav-open .mobile-cta, html.nav-open .wa-float { display: none; }
 }
@@ -1464,7 +1464,7 @@ html.lb-open { overflow: hidden; }
 /* Home: kopfoto op de telefoon hoger, label boven de titel groter */
 .slideshow-text .eyebrow, .shoot-hero .eyebrow { font-size: 1.15rem; letter-spacing: .08em; }
 @media (max-width: 760px) {
-  .hero-slides .slideshow { aspect-ratio: 1 / 1; max-height: 58svh; }
+  .hero-slides .slideshow { aspect-ratio: 1 / 1; max-height: 58vh; max-height: 58svh; }
 }
 
 /* Home: fotoshootkaarten in zijn geheel klikbaar, minder hoog op de telefoon */
@@ -1590,7 +1590,7 @@ html.lb-open .wa-float { display: none; }
   .nav-toggle { padding: .35rem .75rem; }
 
   /* Home: foto vult het scherm, tekst onderaan over de foto */
-  .hero-slides { display: block; position: relative; height: calc(100svh - var(--header-h)); min-height: 520px; }
+  .hero-slides { display: block; position: relative; height: calc(100vh - var(--header-h)); height: calc(100svh - var(--header-h)); min-height: 520px; }
   .hero-slides .slideshow { position: absolute; inset: 0; height: 100%; min-height: 0; max-height: none; aspect-ratio: auto; }
   .hero-slides .slide img { object-position: var(--pos-m, 50% 35%); }
   .hero-slides .slideshow::after,
@@ -1612,7 +1612,7 @@ html.lb-open .wa-float { display: none; }
   .hero-slides .slideshow-text .text-link { align-self: center; color: var(--white); text-decoration-color: rgba(255, 255, 255, .6); min-height: 44px; display: inline-flex; align-items: center; }
 
   /* Fotoshootpagina's: ook het hele scherm, geen crème strook eronder */
-  .shoot-hero { height: calc(100svh - var(--header-h)); min-height: 520px; }
+  .shoot-hero { height: calc(100vh - var(--header-h)); height: calc(100svh - var(--header-h)); min-height: 520px; }
   .shoot-hero h1 { font-size: clamp(1.9rem, 8.5vw, 2.4rem); }
 }
 /* Korte telefoons (zoals iPhone SE): zin onder de kop pas onder de foto */
@@ -1669,10 +1669,10 @@ html.nav-open body.hero-page .site-header { pointer-events: auto; }
 body.hero-page .site-header:focus-within,
 html.nav-open body.hero-page .site-header { opacity: 1; transform: none; }
 body.hero-page .slideshow { max-height: 100vh; }
-body.hero-page .shoot-hero { height: clamp(480px, 100svh, 1000px); }
+body.hero-page .shoot-hero { height: clamp(480px, 100vh, 1000px); height: clamp(480px, 100svh, 1000px); }
 @media (max-width: 760px) {
   body.hero-page .hero-slides,
-  body.hero-page .shoot-hero { height: 100svh; min-height: 520px; }
+  body.hero-page .shoot-hero { height: 100vh; height: 100svh; min-height: 520px; }
 }
 
 /* 2. Onderbalk (telefoon): na het eerste scherm gewoon vast, zonder schuiven; WhatsApp blijft op dezelfde plek */
@@ -1708,7 +1708,7 @@ main > section.section-green { padding-block: clamp(2.2rem, 4.5vw, 3.4rem); }
 /* 5. Emotionele fotoshoot: staande foto naast "Maak er jouw fotoshoot van" */
 .plan-photo--portrait img { object-position: 50% 40%; }
 @media (max-width: 860px) {
-  .plan-photo--portrait img { aspect-ratio: 4 / 5; max-height: 78svh; }
+  .plan-photo--portrait img { aspect-ratio: 4 / 5; max-height: 78vh; max-height: 78svh; }
 }
 
 /* 6. Reviews op de telefoon: vierkante foto, citaat en naam onderin óver de foto.
@@ -1751,7 +1751,7 @@ main > section.section-green { padding-block: clamp(2.2rem, 4.5vw, 3.4rem); }
    zodat kop, knop en link altijd helemaal te zien zijn */
 @media (max-width: 760px) {
   body.hero-page .hero-slides,
-  body.hero-page .shoot-hero { height: min(100svh, var(--app-h, 100svh)); min-height: 480px; }
+  body.hero-page .shoot-hero { height: min(100vh, var(--app-h, 100vh)); height: min(100svh, var(--app-h, 100svh)); min-height: 480px; }
   body.hero-page .hero-slides .slideshow-text { padding-bottom: calc(1.6rem + env(safe-area-inset-bottom)); }
 }
 
@@ -1759,9 +1759,9 @@ main > section.section-green { padding-block: clamp(2.2rem, 4.5vw, 3.4rem); }
    Vast ten opzichte van de bovenkant van het kleinste zichtbare scherm (100svh). */
 @media (max-width: 760px) {
   html.ios .mobile-cta,
-  html.ios .mobile-cta.is-tucked { bottom: auto; top: 100svh; transform: translateY(-100%); }
+  html.ios .mobile-cta.is-tucked { bottom: auto; top: 100vh; top: 100svh; transform: translateY(-100%); }
   html.ios body.has-mobile-cta .wa-float,
-  html.ios body.has-mobile-cta .mobile-cta.is-tucked ~ .wa-float { bottom: auto; top: calc(100svh - 68px - 52px); }
+  html.ios body.has-mobile-cta .mobile-cta.is-tucked ~ .wa-float { bottom: auto; top: calc(100vh - 68px - 52px); top: calc(100svh - 68px - 52px); }
 }
 /* Versie 15c: vastzetten t.o.v. het grootste scherm (browserbalk ingeklapt). De balk staat dan helemaal
    onderaan en beweegt nooit; schuift de browserbalk erin, dan valt die er even overheen. */
@@ -2001,7 +2001,7 @@ input.is-filled { background-color: rgba(80, 122, 74, 0.07); transition: backgro
   .review-track.is-locked { overflow-x: hidden; }
   /* vierkante foto (regel: reviewfoto's altijd vierkant), nooit hoger dan ongeveer de helft van het scherm */
   .review-slide.has-highlight img,
-  .review-slide.has-highlight > div { width: min(100%, 46svh); margin-left: auto; margin-right: auto; }
+  .review-slide.has-highlight > div { width: min(100%, 46vh); width: min(100%, 46svh); margin-left: auto; margin-right: auto; }
   .review-slide.has-highlight img { aspect-ratio: 1 / 1; height: auto; max-height: none; object-fit: cover; object-position: 50% 50%; }
   .review-slide.has-highlight > div {
     position: static; background: none; color: var(--text); padding: .9rem 0 0; border-radius: 0;
@@ -2258,3 +2258,18 @@ input.is-filled { background-color: rgba(80, 122, 74, 0.07); transition: backgro
 .faq-more-wrap { display: none; text-align: center; margin-top: 1.4rem; }
 .faq.has-toggle .faq-more-wrap { display: block; }
 .quote-band > img, .quote-band > picture > img { object-position: 50% 42%; }
+
+/* Eindcontrole (9 dec 2026) */
+.review-more[hidden] { display: none; }
+/* Telefoon dwars (600-760px breed): eerste blik op home past in het scherm */
+@media (max-width: 760px) and (max-height: 500px) and (min-width: 600px) {
+  body.hero-page .hero-slides { min-height: 0; height: 100vh; height: min(100svh, var(--app-h, 100svh)); }
+}
+/* Minder beweging: ook de latere regels voor slideshow, fotokolommen en reviews */
+@media (prefers-reduced-motion: reduce) {
+  .slide { transition: none; }
+  .side-left .reel-track, .side-right .reel-track { animation: none; }
+  .review-track { scroll-behavior: auto; }
+}
+/* Focusrand goed zichtbaar op de donkere foto bovenaan */
+.slideshow-text :focus-visible, .shoot-hero :focus-visible { outline-color: var(--warm-white); }

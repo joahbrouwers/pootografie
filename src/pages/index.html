@@ -4,7 +4,7 @@
 <head>
 <meta charset="utf-8">
 <meta content="width=device-width, initial-scale=1.0" name="viewport">
-<title>{{ c.seo.titel }}</title>
+<title>{{ c.seo.titel|e }}</title>
 <meta content="{{ c.seo.beschrijving|e }}" name="description">
 <link href="https://pootografie.nl/" rel="canonical">
 <meta content="{{ c.seo.titel|e }}" property="og:title">
@@ -74,7 +74,7 @@
 <figure aria-hidden="true" aria-label="8 van 8" aria-roledescription="dia" class="slide" style="--pos:50% 65%;--pos-m:28% 40%"><img alt="{{ c.blok1.foto8_alt|e }}" loading="lazy" sizes="100vw" {{ img(c.blok1.foto8) }}></figure>
 </div>
 {% if c.slideshow_mobiel %}<div aria-label="Een selectie van mijn foto's" aria-roledescription="slideshow" class="slideshow slides-mobile">
-{% for f in c.slideshow_mobiel %}<figure aria-label="{{ loop.index }} van {{ c.slideshow_mobiel|length }}" aria-roledescription="dia" class="slide{% if loop.first %} is-active{% endif %}"{% if not loop.first %} aria-hidden="true"{% endif %}><img {{ img(f.foto) }} sizes="100vw" alt="{{ f.beschrijving|e }}" loading="lazy"></figure>
+{% for f in c.slideshow_mobiel %}<figure aria-label="{{ loop.index }} van {{ c.slideshow_mobiel|length }}" aria-roledescription="dia" class="slide{% if loop.first %} is-active{% endif %}"{% if not loop.first %} aria-hidden="true"{% endif %}><img {{ img(f.foto) }} sizes="100vw" alt="{{ f.beschrijving|e }}"{% if not loop.first %} loading="lazy"{% endif %}></figure>
 {% endfor %}</div>{% endif %}
 <div class="slideshow-text">
 <div class="container">
@@ -154,7 +154,7 @@
 </div>
 <!-- TODO-JOAH: vraag klanten om toestemming om hun review en de foto van hun hond te publiceren. -->
 <div aria-label="Reviews van klanten" aria-roledescription="carrousel" class="review-slider">
-<div class="review-track" tabindex="0">{% for r in reviews %}
+<div aria-label="Reviews" class="review-track" role="group" tabindex="0">{% for r in reviews %}
           <figure class="review-slide{% if r.highlight %} has-highlight{% endif %}" aria-roledescription="dia" aria-label="{{ loop.index }} van {{ reviews|length }}">
             <img {{ img(r.foto) }} sizes="(max-width: 760px) 100vw, 40vw" alt="{{ r.fotobeschrijving|e }}" loading="lazy">
             <div>

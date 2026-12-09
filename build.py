@@ -34,10 +34,9 @@ OUT = os.path.join(ROOT, "_site")
 CACHE = os.path.join(ROOT, ".cache", "img")
 SITE_URL = "https://pootografie.nl/"
 WIDTHS = (800, 1280, 1920)
-SITEMAP_SKIP = {"bedankt"}
+SITEMAP_SKIP = {"404", "bedankt", "privacy", "algemene-voorwaarden"}
 SITEMAP_ORDER = ["index", "emotionele-hondenfotografie", "artistieke-hondenfotografie", "minishoot",
-                 "het-project", "verhalen", "shop", "prints", "cadeaubon", "over-mij", "contact",
-                 "algemene-voorwaarden", "privacy"]
+                 "het-project", "verhalen", "shop", "prints", "cadeaubon", "over-mij", "contact"]
 
 problems = []
 notes = []  # warnings that do not stop the build
