@@ -157,18 +157,30 @@ blok6:
   titel1: Wat baasjes zeggen
 blok7:
   titel1: Veelgestelde vragen
-  vraag1: Is mijn aanvraag bindend?
-  antwoord1: Nee. Na je aanvraag neem ik contact met je op via WhatsApp. Pas na de betaling staat je minishoot vast.
-  vraag2: Wat kost de minishoot?
-  antwoord2: € 88, inclusief 3 digitale foto's.
-  vraag3: Hoe lang duurt de minishoot?
-  antwoord3: Ongeveer een uur, maar er is geen tijdslimiet. We nemen de tijd die je hond nodig heeft.
-  vraag4: Krijg ik digitale foto's?
-  antwoord4: Ja. Ook bij de minishoot betaal je altijd voor digitale foto's. Je ontvangt ze als bestand.
-  vraag5: Waar vindt de minishoot plaats?
-  antwoord5: In een naaldbomenbos met veel mos in Limburg. Ligt de locatie verder dan 20 km van Heerlen, dan reken ik € 0,35 reiskosten per kilometer.
-  vraag6: Wat als het slecht weer is?
-  antwoord6: Dan verplaatsen we de minishoot naar een ander moment.
+  vraag1: 'Is mijn aanvraag bindend?'
+  antwoord1: 'Nee. Na je aanvraag neem ik contact met je op via WhatsApp. Pas na de betaling staat je minishoot vast.'
+  vraag2: 'Wat als mijn hond niet kan poseren of stilzitten?'
+  antwoord2: 'Dat hoeft ook niet. Bij deze minishoot gaat het om wie je hond is, niet om een perfecte pose. Je hond bepaalt het tempo en we nemen de tijd die nodig is.'
+  vraag3: 'Moet ik zelf ook op de foto?'
+  antwoord3: 'Nee, dat hoeft niet. Je komt er vaak wel even op, maar op veel foto''s zie je je gezicht niet: het gaat om jullie samen, zoals zijn poot in je hand. Hoe ver je in beeld komt, spreken we vooraf af.'
+  vraag4: 'Is mijn hond welkom, ook als hij onzeker, lastig, oud of ziek is?'
+  antwoord4: 'Ja, bijna altijd. Oude honden zijn extra welkom, zieke honden krijgen voorrang en je mag zoveel honden meenemen als je wilt. Is je hond onzeker of wat lastiger, dan forceer ik niets en kies ik een plek waar hij zich veilig voelt; alleen bij extreme agressie of angst, als het voor mensen of je hond niet veilig is, doe ik het niet.'
+  vraag5: 'Moet mijn hond los kunnen lopen?'
+  antwoord5: 'Nee. Je hond mag gewoon aan de lijn blijven. De lijn haal ik daarna uit de foto''s.'
+  vraag6: 'Is het niet te koud voor mijn hond?'
+  antwoord6: 'Het welzijn van je hond gaat altijd voor. Heeft hij een jas nodig om warm te blijven, dan is dat prima. Draagt hij normaal ook een jas, dan mag die gewoon mee op de foto: je hond moet zichzelf kunnen zijn.'
+  vraag7: 'Wat trek ik aan?'
+  antwoord7: 'Kleding die past bij het weer en waarin je je prettig voelt.'
+  vraag8: 'Wat kost de minishoot en wat zit erin?'
+  antwoord8: '€ 88, inclusief 3 digitale foto''s. De minishoot duurt ongeveer een uur, zonder tijdslimiet.'
+  vraag9: 'Waar vindt de minishoot plaats?'
+  antwoord9: 'In een naaldbos met veel mos in Limburg. Ik ken een paar mooie plekken, maar een eigen idee is ook welkom.'
+  vraag10: 'Wat als het regent of mijn hond ziek is?'
+  antwoord10: 'Dan plannen we de minishoot opnieuw, in dezelfde winter. Een heel klein beetje regen kan soms wel, als je het niet erg vindt dat de vacht van je hond nat wordt.'
+  vraag11: 'Ik heb een cadeaubon. Kan ik daarmee deze minishoot boeken?'
+  antwoord11: 'Ja. Met je cadeaubon boek je deze minishoot gewoon hier.'
+  vraag12: 'Komen er ook andere minishoots?'
+  antwoord12: 'Ja. Elk seizoen of elke gelegenheid krijgt een eigen minishoot. Meestal zijn dat er 4 tot 8 per jaar.'
   knop1: Staat je vraag er niet bij? Stel hem hier
 blok8:
   foto1: /img/hond-poot.jpg
