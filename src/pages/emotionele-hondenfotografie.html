@@ -27,8 +27,8 @@
 <li class="has-sub">
 <button aria-controls="submenu-fotografie" aria-current="true" aria-expanded="false" class="sub-toggle" type="button">Fotoshoot</button>
 <ul class="sub" id="submenu-fotografie">
-<li><a aria-current="page" href="emotionele-hondenfotografie.html">Emotionele hondenfotografie</a></li>
-<li><a href="artistieke-hondenfotografie.html">Artistieke hondenfotografie</a></li>
+<li><a aria-current="page" href="emotionele-hondenfotografie.html">Karakter fotografie</a></li>
+<li><a href="artistieke-hondenfotografie.html">Fine art fotografie</a></li>
 <li><a href="minishoot.html">Minishoot</a></li>
 </ul>
 </li>
@@ -46,13 +46,13 @@
 </header>
 <main id="inhoud">
 <section class="shoot-hero">
-<div aria-label="Emotionele foto's" aria-roledescription="slideshow" class="shoot-slides{% if c.slideshow_mobiel %} slides-desktop{% endif %}">
+<div aria-label="Karakter foto's" aria-roledescription="slideshow" class="shoot-slides{% if c.slideshow_mobiel %} slides-desktop{% endif %}">
 <figure aria-label="1 van 4" aria-roledescription="dia" class="slide is-active" style="--pos:60% 40%;--pos-m:62% 40%"><img alt="{{ c.blok1.foto1_alt|e }}" fetchpriority="high" sizes="100vw" {{ img(c.blok1.foto1) }}></figure>
 <figure aria-hidden="true" aria-label="2 van 4" aria-roledescription="dia" class="slide" style="--pos:60% 35%;--pos-m:64% 35%"><img alt="{{ c.blok1.foto2_alt|e }}" loading="lazy" sizes="100vw" {{ img(c.blok1.foto2) }}></figure>
 <figure aria-hidden="true" aria-label="3 van 4" aria-roledescription="dia" class="slide" style="--pos:50% 40%;--pos-m:74% 40%"><img alt="{{ c.blok1.foto3_alt|e }}" loading="lazy" sizes="100vw" {{ img(c.blok1.foto3) }}></figure>
 <figure aria-hidden="true" aria-label="4 van 4" aria-roledescription="dia" class="slide" style="--pos:50% 40%;--pos-m:50% 40%"><img alt="{{ c.blok1.foto4_alt|e }}" loading="lazy" sizes="100vw" {{ img(c.blok1.foto4) }}></figure>
 </div>
-{% if c.slideshow_mobiel %}<div aria-label="Emotionele foto's" aria-roledescription="slideshow" class="shoot-slides slides-mobile">
+{% if c.slideshow_mobiel %}<div aria-label="Karakter foto's" aria-roledescription="slideshow" class="shoot-slides slides-mobile">
 {% for f in c.slideshow_mobiel %}<figure aria-label="{{ loop.index }} van {{ c.slideshow_mobiel|length }}" aria-roledescription="dia" class="slide{% if loop.first %} is-active{% endif %}"{% if not loop.first %} aria-hidden="true"{% endif %}><img {{ img(f.foto) }} sizes="100vw" alt="{{ f.beschrijving|e }}" loading="lazy"></figure>
 {% endfor %}</div>{% endif %}
 <div class="container shoot-hero-text">

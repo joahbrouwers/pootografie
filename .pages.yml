@@ -350,7 +350,7 @@ content:
       label: Knoptekst 2
       type: string
 - name: pagina-emotionele-hondenfotografie
-  label: 'Pagina: Emotionele hondenfotografie'
+  label: 'Pagina: Karakter fotografie'
   type: file
   path: content/pages/emotionele-hondenfotografie.yml
   fields:
@@ -366,7 +366,7 @@ content:
       type: text
   - *id001
   - name: blok1
-    label: 'Blok 1: Emotionele hondenfotografie'
+    label: 'Blok 1: Karakter fotografie'
     type: object
     fields:
     - name: foto1
@@ -452,7 +452,7 @@ content:
       label: Tekst 3
       type: text
   - name: blok3
-    label: 'Blok 3: Emotionele portretten'
+    label: 'Blok 3: Karakterportretten'
     type: object
     fields:
     - name: foto1
@@ -835,7 +835,7 @@ content:
       label: Knoptekst 1
       type: string
   - name: blok8
-    label: 'Blok 8: Bekijk ook de artistieke fotoshoot'
+    label: 'Blok 8: Bekijk ook de fine art fotoshoot'
     type: object
     fields:
     - name: foto1
@@ -876,7 +876,7 @@ content:
       label: Knoptekst 2
       type: string
 - name: pagina-artistieke-hondenfotografie
-  label: 'Pagina: Artistieke hondenfotografie'
+  label: 'Pagina: Fine art fotografie'
   type: file
   path: content/pages/artistieke-hondenfotografie.yml
   fields:
@@ -892,7 +892,7 @@ content:
       type: text
   - *id001
   - name: blok1
-    label: 'Blok 1: Artistieke hondenfotografie'
+    label: 'Blok 1: Fine art fotografie'
     type: object
     fields:
     - name: foto1
@@ -978,7 +978,7 @@ content:
       label: Tekst 3
       type: text
   - name: blok3
-    label: 'Blok 3: Artistieke portretten'
+    label: 'Blok 3: Fine art portretten'
     type: object
     fields:
     - name: foto1
@@ -1355,7 +1355,7 @@ content:
       label: Knoptekst 1
       type: string
   - name: blok8
-    label: 'Blok 8: Bekijk ook de emotionele fotoshoot'
+    label: 'Blok 8: Bekijk ook de karakter fotoshoot'
     type: object
     fields:
     - name: foto1
@@ -1875,7 +1875,7 @@ content:
       label: Knoptekst 1
       type: string
   - name: blok8
-    label: 'Blok 8: Bekijk de emotionele fotoshoot'
+    label: 'Blok 8: Bekijk de karakter fotoshoot'
     type: object
     fields:
     - name: foto1
@@ -2865,6 +2865,9 @@ content:
     - name: knop2
       label: Knoptekst 2
       type: string
+    - name: onder1
+      label: 'Zin onder knop 1 (kort, klein onder de knop)'
+      type: string
     - name: foto2
       label: 'Foto 2 (laptop en pc, liggend)'
       type: image
@@ -2891,6 +2894,9 @@ content:
       type: string
     - name: knop4
       label: Knoptekst 4
+      type: string
+    - name: onder2
+      label: 'Zin onder knop 2 (kort, klein onder de knop)'
       type: string
 - name: pagina-contact
   label: 'Pagina: Contact'
