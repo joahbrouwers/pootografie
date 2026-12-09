@@ -1,23 +1,27 @@
 seo:
   titel: Minishoot met winterthema in Limburg | Pootografie
-  beschrijving: 'Minishoot met winterthema: je hond tussen het mos en de naaldbomen. De winter is juist mooi voor foto''s. Fotoshoots in Limburg.'
+  beschrijving: >-
+    Minishoot met winterthema: je hond tussen het mos en de naaldbomen. De
+    winter is juist mooi voor foto's. Fotoshoots in Limburg.
 slideshow_mobiel:
-- foto: /img/mini-hond-mos-staand.jpg
-  beschrijving: Zwart-bruine hond staat op zijn achterpoten op een mosheuveltje in het bos
-- foto: /img/mini-chihuahua-mosstronk.jpg
-  beschrijving: Wit-zwart hondje zit op een bemoste boomstronk in het bos
-- foto: /img/mini-herder-dennenbos.jpg
-  beschrijving: Langharige herdershond staat met de tong uit de bek op een bospad tussen de dennen
-- foto: /img/mini-hond-boomstam-dennen.jpg
-  beschrijving: Sheltie leunt op een boomstam tussen de dennen
-- foto: /img/mini-hond-dennenbos.jpg
-  beschrijving: Wit-zwarte hond staat in een naaldbos met zacht tegenlicht
-- foto: /img/mini-hond-mist-mos.jpg
-  beschrijving: Zwart-bruine hond staat op het mos in een mistig bos
-- foto: /img/mini-chihuahua-mos.jpg
-  beschrijving: Wit-zwart hondje staat naast een plukje mos in een zonnig naaldbos
-- foto: /img/mini-hond-mosheuvel.jpg
-  beschrijving: Zwart-witte hond zit op een boomstronk vol mos in het bos
+  - foto: /img/mini-hond-mos-staand.jpg
+    beschrijving: Zwart-bruine hond staat op zijn achterpoten op een mosheuveltje in het bos
+  - foto: /img/mini-chihuahua-mosstronk.jpg
+    beschrijving: Wit-zwart hondje zit op een bemoste boomstronk in het bos
+  - foto: /img/mini-herder-dennenbos.jpg
+    beschrijving: >-
+      Langharige herdershond staat met de tong uit de bek op een bospad tussen
+      de dennen
+  - foto: /img/mini-hond-boomstam-dennen.jpg
+    beschrijving: Sheltie leunt op een boomstam tussen de dennen
+  - foto: /img/mini-hond-dennenbos.jpg
+    beschrijving: Wit-zwarte hond staat in een naaldbos met zacht tegenlicht
+  - foto: /img/mini-hond-mist-mos.jpg
+    beschrijving: Zwart-bruine hond staat op het mos in een mistig bos
+  - foto: /img/mini-chihuahua-mos.jpg
+    beschrijving: Wit-zwart hondje staat naast een plukje mos in een zonnig naaldbos
+  - foto: /img/mini-hond-mosheuvel.jpg
+    beschrijving: Zwart-witte hond zit op een boomstronk vol mos in het bos
 blok1:
   foto1: /img/mini-sheltie-mosstronk-1920.jpg
   foto1_alt: Sheltie zit op een met mos begroeide boomstronk in een donker naaldbomenbos
@@ -26,7 +30,9 @@ blok1:
   foto3: /img/mini-cocker-sprong-1920.jpg
   foto3_alt: Bruine cocker spaniel springt over een boomstam in een dennenbos
   foto4: /img/mini-sheltie-boomstam-1920.jpg
-  foto4_alt: Sheltie leunt met zijn voorpoten op een boomstam, met naaldbomen op de achtergrond
+  foto4_alt: >-
+    Sheltie leunt met zijn voorpoten op een boomstam, met naaldbomen op de
+    achtergrond
   titel1: Minishoot
   intro1: Een winterse minishoot tussen het mos en de naaldbomen.
   knop1: Vraag deze minishoot aan
@@ -34,15 +40,20 @@ blok1:
 blok2:
   kopje1: Winterthema
   titel1: Is de winter wel mooi voor foto's?
-  tekst1: Ja, juist wel. Veel mensen denken van niet, maar een naaldbomenbos met veel mos blijft ook in de winter groen. Daardoor is het een mooie plek voor foto's van je hond.
-  foto1: /img/mini-chihuahua-mosstronk.jpg
+  tekst1: >-
+    Ja, juist wel. Veel mensen denken van niet, maar een naaldbomenbos met veel
+    mos blijft ook in de winter groen. Daardoor is het een mooie plek voor
+    foto's van je hond.
+  foto1: >-
+    /img/Pootografie-JoahBrouwers-Hondenfotograaf-fotograaf-kattenfotograaf-hondenfoto's-foto's-limburg-fotograaf
+    limburg-hondenfotograaf limburg-fotograaf heerlen--3.jpg
   foto1_alt: Wit-zwart hondje zit op een bemoste boomstronk in het bos
   foto1_telefoon: /img/mini-spaniel-mos-1920.jpg
   kop1: Groen mos
   tekst2: Zacht en groen, ook midden in de winter.
   foto2: /img/mini-hond-boomstam-dennen.jpg
   foto2_alt: Sheltie leunt op een boomstam tussen de dennen
-  foto2_telefoon: /img/mini-cocker-dennenbos-1920.jpg
+  foto2_telefoon: /img/hond-kop-boomstam-800.jpg
   kop2: Naaldbomen
   tekst3: Een bos dat in de winter groen blijft.
   foto3: /img/mini-hond-mist-mos.jpg
@@ -108,20 +119,26 @@ blok3:
   foto27: /img/mini-staander-stronk-800.jpg
   foto27_alt: Bruine staande hond zit op een boomstronk tussen hoge dennen
   foto28: /img/mini-sheltie-boomstam-1920.jpg
-  foto28_alt: Sheltie leunt met zijn voorpoten op een boomstam, met naaldbomen op de achtergrond
+  foto28_alt: >-
+    Sheltie leunt met zijn voorpoten op een boomstam, met naaldbomen op de
+    achtergrond
   foto28_telefoon: /img/mini-hond-dennenbos.jpg
   foto29: /img/mini-hond-mist-mos-800.jpg
   foto29_alt: Zwart-bruine hond staat op het mos in een mistig bos
   foto30: /img/mini-herder-dennenbos.jpg
-  foto30_alt: Langharige herdershond staat met de tong uit de bek op een bospad tussen de dennen
+  foto30_alt: >-
+    Langharige herdershond staat met de tong uit de bek op een bospad tussen de
+    dennen
   foto31: /img/mini-chihuahua-mosstronk-800.jpg
   foto31_alt: Wit-zwart hondje zit op een bemoste boomstronk in het bos
-  foto32: /img/mini-hond-kop-boomstam.jpg
+  foto32: /img/fineart-liggend-01.jpg
   foto32_alt: Zwart-bruine hond ligt met zijn kop op een boomstam in het naaldbos
   foto32_telefoon: /img/mini-chihuahua-mos.jpg
   foto33: /img/mini-hond-boomstam-dennen-800.jpg
   foto33_alt: Sheltie leunt op een boomstam tussen de dennen
-  tekst1: <span class="hint-touch">Tik</span><span class="hint-click">Klik</span> op een foto om te vergroten
+  tekst1: >-
+    <span class="hint-touch">Tik</span><span class="hint-click">Klik</span> op
+    een foto om te vergroten
   knop1: Ik wil ook zulke foto's
 blok4:
   foto1: /img/mini-sheltie-mosstronk-portret-800.jpg
@@ -164,41 +181,72 @@ blok7:
   titel1: Veelgestelde vragen
   knop_meer: Bekijk alle vragen
   knop_minder: Minder vragen
-  vraag1: 'Is mijn aanvraag bindend?'
-  antwoord1: 'Nee. Na je aanvraag neem ik contact met je op via WhatsApp. Pas na de betaling staat je minishoot vast.'
-  vraag2: 'Wat als mijn hond niet kan poseren of stilzitten?'
-  antwoord2: 'Dat hoeft ook niet. Bij deze minishoot gaat het om wie je hond is, niet om een perfecte pose. Je hond bepaalt het tempo en we nemen de tijd die nodig is.'
-  vraag3: 'Moet ik zelf ook op de foto?'
-  antwoord3: 'Nee, dat hoeft niet. Je komt er vaak wel even op, maar op veel foto''s zie je je gezicht niet: het gaat om jullie samen, zoals zijn poot in je hand. Hoe ver je in beeld komt, spreken we vooraf af.'
-  vraag4: 'Is mijn hond welkom, ook als hij onzeker, lastig, oud of ziek is?'
-  antwoord4: 'Ja, bijna altijd. Oude honden zijn extra welkom, zieke honden krijgen voorrang en je mag zoveel honden meenemen als je wilt. Is je hond onzeker of wat lastiger, dan forceer ik niets en kies ik een plek waar hij zich veilig voelt; alleen bij extreme agressie of angst, als het voor mensen of je hond niet veilig is, doe ik het niet.'
-  vraag5: 'Moet mijn hond los kunnen lopen?'
-  antwoord5: 'Nee. Je hond mag gewoon aan de lijn blijven. De lijn haal ik daarna uit de foto''s.'
-  vraag6: 'Is het niet te koud voor mijn hond?'
-  antwoord6: 'Het welzijn van je hond gaat altijd voor. Heeft hij een jas nodig om warm te blijven, dan is dat prima. Draagt hij normaal ook een jas, dan mag die gewoon mee op de foto: je hond moet zichzelf kunnen zijn.'
-  vraag7: 'Wat trek ik aan?'
-  antwoord7: 'Kleding die past bij het weer en waarin je je prettig voelt.'
-  vraag8: 'Wat kost de minishoot en wat zit erin?'
-  antwoord8: '€ 88, inclusief 3 digitale foto''s. De minishoot duurt ongeveer een uur, zonder tijdslimiet.'
-  vraag9: 'Waar vindt de minishoot plaats?'
-  antwoord9: 'In een naaldbos met veel mos in Limburg. Ik ken een paar mooie plekken, maar een eigen idee is ook welkom.'
-  vraag10: 'Wat als het regent of mijn hond ziek is?'
-  antwoord10: 'Dan plannen we de minishoot opnieuw, in dezelfde winter. Een heel klein beetje regen kan soms wel, als je het niet erg vindt dat de vacht van je hond nat wordt.'
-  vraag11: 'Ik heb een cadeaubon. Kan ik daarmee deze minishoot boeken?'
-  antwoord11: 'Ja. Met je cadeaubon boek je deze minishoot gewoon hier.'
-  vraag12: 'Komen er ook andere minishoots?'
-  antwoord12: 'Ja. Elk seizoen of elke gelegenheid krijgt een eigen minishoot. Meestal zijn dat er 4 tot 8 per jaar.'
+  vraag1: Is mijn aanvraag bindend?
+  antwoord1: >-
+    Nee. Na je aanvraag neem ik contact met je op via WhatsApp. Pas na de
+    betaling staat je minishoot vast.
+  vraag2: Wat als mijn hond niet kan poseren of stilzitten?
+  antwoord2: >-
+    Dat hoeft ook niet. Bij deze minishoot gaat het om wie je hond is, niet om
+    een perfecte pose. Je hond bepaalt het tempo en we nemen de tijd die nodig
+    is.
+  vraag3: Moet ik zelf ook op de foto?
+  antwoord3: >-
+    Nee, dat hoeft niet. Je komt er vaak wel even op, maar op veel foto's zie je
+    je gezicht niet: het gaat om jullie samen, zoals zijn poot in je hand. Hoe
+    ver je in beeld komt, spreken we vooraf af.
+  vraag4: Is mijn hond welkom, ook als hij onzeker, lastig, oud of ziek is?
+  antwoord4: >-
+    Ja, bijna altijd. Oude honden zijn extra welkom, zieke honden krijgen
+    voorrang en je mag zoveel honden meenemen als je wilt. Is je hond onzeker of
+    wat lastiger, dan forceer ik niets en kies ik een plek waar hij zich veilig
+    voelt; alleen bij extreme agressie of angst, als het voor mensen of je hond
+    niet veilig is, doe ik het niet.
+  vraag5: Moet mijn hond los kunnen lopen?
+  antwoord5: >-
+    Nee. Je hond mag gewoon aan de lijn blijven. De lijn haal ik daarna uit de
+    foto's.
+  vraag6: Is het niet te koud voor mijn hond?
+  antwoord6: >-
+    Het welzijn van je hond gaat altijd voor. Heeft hij een jas nodig om warm te
+    blijven, dan is dat prima. Draagt hij normaal ook een jas, dan mag die
+    gewoon mee op de foto: je hond moet zichzelf kunnen zijn.
+  vraag7: Wat trek ik aan?
+  antwoord7: Kleding die past bij het weer en waarin je je prettig voelt.
+  vraag8: Wat kost de minishoot en wat zit erin?
+  antwoord8: >-
+    € 88, inclusief 3 digitale foto's. De minishoot duurt ongeveer een uur,
+    zonder tijdslimiet.
+  vraag9: Waar vindt de minishoot plaats?
+  antwoord9: >-
+    In een naaldbos met veel mos in Limburg. Ik ken een paar mooie plekken, maar
+    een eigen idee is ook welkom.
+  vraag10: Wat als het regent of mijn hond ziek is?
+  antwoord10: >-
+    Dan plannen we de minishoot opnieuw, in dezelfde winter. Een heel klein
+    beetje regen kan soms wel, als je het niet erg vindt dat de vacht van je
+    hond nat wordt.
+  vraag11: Ik heb een cadeaubon. Kan ik daarmee deze minishoot boeken?
+  antwoord11: Ja. Met je cadeaubon boek je deze minishoot gewoon hier.
+  vraag12: Komen er ook andere minishoots?
+  antwoord12: >-
+    Ja. Elk seizoen of elke gelegenheid krijgt een eigen minishoot. Meestal zijn
+    dat er 4 tot 8 per jaar.
   knop1: Staat je vraag er niet bij? Stel hem hier
 blok8:
   foto1: /img/karakter-staand-06.jpg
-  foto1_alt: 'Jonge herdershond staat op een grindpad en kijkt in de camera'
+  foto1_alt: Jonge herdershond staat op een grindpad en kijkt in de camera
   kopje1: Liever een uitgebreide fotoshoot?
   titel1: Bekijk de karakter fotoshoot
-  tekst1: Een persoonlijke kijk op jouw hond, met aandacht voor karakter, details en connectie. Foto's die je jarenlang blijft bekijken.
+  tekst1: >-
+    Een persoonlijke kijk op jouw hond, met aandacht voor karakter, details en
+    connectie. Foto's die je jarenlang blijft bekijken.
   tekst2: Bekijk karakter
 blok9:
   kopje1: Klaar voor jullie minishoot?
   titel1: Laten we het karakter van jouw hond vastleggen
-  tekst1: Een aanvraag is nog geen verplichting. Ik neem persoonlijk contact met je op via WhatsApp.
+  tekst1: >-
+    Een aanvraag is nog geen verplichting. Ik neem persoonlijk contact met je op
+    via WhatsApp.
   knop1: Vraag een minishoot aan
   knop2: Stel eerst een vraag
