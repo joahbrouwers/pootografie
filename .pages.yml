@@ -831,6 +831,24 @@ content:
     - name: antwoord8
       label: Antwoord 8
       type: text
+    - name: vraag9
+      label: Vraag 9
+      type: string
+    - name: antwoord9
+      label: Antwoord 9
+      type: text
+    - name: vraag10
+      label: Vraag 10
+      type: string
+    - name: antwoord10
+      label: Antwoord 10
+      type: text
+    - name: vraag11
+      label: Vraag 11
+      type: string
+    - name: antwoord11
+      label: Antwoord 11
+      type: text
     - name: knop1
       label: Knoptekst 1
       type: string

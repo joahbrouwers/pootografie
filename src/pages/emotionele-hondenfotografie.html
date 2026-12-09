@@ -165,14 +165,8 @@
 <section class="section" id="faq">
 <div class="container narrow faq" style="margin-inline:auto">
 <h2 class="center">{{ c.blok7.titel1|inline }}</h2>
-<details open><summary>{{ c.blok7.vraag1|inline }}</summary>{{ c.blok7.antwoord1|para('<p>') }}</details>
-<details id="faq-welkom"><summary>{{ c.blok7.vraag2|inline }}</summary>{{ c.blok7.antwoord2|para('<p>') }}</details>
-<details><summary>{{ c.blok7.vraag3|inline }}</summary>{{ c.blok7.antwoord3|para('<p>') }}</details>
-<details><summary>{{ c.blok7.vraag4|inline }}</summary>{{ c.blok7.antwoord4|para('<p>') }}</details>
-<details><summary>{{ c.blok7.vraag5|inline }}</summary>{{ c.blok7.antwoord5|para('<p>') }}</details>
-<details><summary>{{ c.blok7.vraag6|inline }}</summary>{{ c.blok7.antwoord6|para('<p>') }}</details>
-<details><summary>{{ c.blok7.vraag7|inline }}</summary>{{ c.blok7.antwoord7|para('<p>') }}</details>
-<details><summary>{{ c.blok7.vraag8|inline }}</summary>{{ c.blok7.antwoord8|para('<p>') }}</details>
+{% for n in range(1, 12) %}{% set q = c.blok7['vraag' ~ n] %}{% if q %}<details{% if n == 1 %} open{% endif %}{% if n == 4 %} id="faq-welkom"{% endif %}><summary>{{ q|inline }}</summary>{{ c.blok7['antwoord' ~ n]|para('<p>') }}</details>
+{% endif %}{% endfor %}
 <div class="actions" style="justify-content:center;margin-top:2rem">
 <a class="btn btn-outline" href="contact.html?onderwerp=vraag">{{ c.blok7.knop1|inline }}</a>
 </div>
