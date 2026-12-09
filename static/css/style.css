@@ -2234,3 +2234,13 @@ input.is-filled { background-color: rgba(80, 122, 74, 0.07); transition: backgro
 @media (max-width: 1100px), (any-pointer: coarse) {
   .choose .offer-body p.offer-after { font-size: .86rem; margin-top: .6rem; }
 }
+
+/* ===== v36 (9 dec 2026): schaduwband achter de headertekst op elk scherm van schermrand tot schermrand,
+   zodat er op telefoon en iPad geen streep naast de knoppen te zien is ===== */
+.slideshow-text::before, .shoot-hero-text::before {
+  left: calc(50% - 50vw) !important; right: calc(50% - 50vw) !important;
+  width: auto;
+}
+@media (max-width: 760px) {
+  .slideshow-text::before, .shoot-hero-text::before { -webkit-mask-image: none; mask-image: none; }
+}
