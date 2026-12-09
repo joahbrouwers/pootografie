@@ -130,17 +130,17 @@
 {{ c.blok5.tekst1|para('<p>') }}
 </div>
 <div class="capture-grid">
-<figure class="feel-card"><img alt="{{ c.blok5.foto1_alt|e }}" loading="lazy" {{ img(c.blok5.foto1) }}><figcaption><h3>{{ c.blok5.kop1|inline }}</h3>{{ c.blok5.tekst2|para('<p>') }}</figcaption></figure>
-<figure class="feel-card"><img alt="{{ c.blok5.foto2_alt|e }}" loading="lazy" {{ img(c.blok5.foto2) }}><figcaption><h3>{{ c.blok5.kop2|inline }}</h3>{{ c.blok5.tekst3|para('<p>') }}</figcaption></figure>
-<figure class="feel-card"><img alt="{{ c.blok5.foto3_alt|e }}" loading="lazy" {{ img(c.blok5.foto3) }}><figcaption><h3>{{ c.blok5.kop3|inline }}</h3>{{ c.blok5.tekst4|para('<p>') }}</figcaption></figure>
-<figure class="feel-card"><img alt="{{ c.blok5.foto4_alt|e }}" loading="lazy" {{ img(c.blok5.foto4) }}><figcaption><h3>{{ c.blok5.kop4|inline }}</h3>{{ c.blok5.tekst5|para('<p>') }}</figcaption></figure>
-<figure class="feel-card"><img alt="{{ c.blok5.foto5_alt|e }}" loading="lazy" {{ img(c.blok5.foto5) }}><figcaption><h3>{{ c.blok5.kop5|inline }}</h3>{{ c.blok5.tekst6|para('<p>') }}</figcaption></figure>
-<figure class="feel-card"><img alt="{{ c.blok5.foto6_alt|e }}" loading="lazy" {{ img(c.blok5.foto6) }}><figcaption><h3>{{ c.blok5.kop6|inline }}</h3>{{ c.blok5.tekst7|para('<p>') }}</figcaption></figure>
+<figure class="feel-card">{{ pic(c.blok5.foto1, c.blok5.foto1_telefoon, None, c.blok5.foto1_alt, "(max-width: 760px) 100vw, 33vw") }}<figcaption><h3>{{ c.blok5.kop1|inline }}</h3>{{ c.blok5.tekst2|para('<p>') }}</figcaption></figure>
+<figure class="feel-card">{{ pic(c.blok5.foto2, c.blok5.foto2_telefoon, None, c.blok5.foto2_alt, "(max-width: 760px) 100vw, 33vw") }}<figcaption><h3>{{ c.blok5.kop2|inline }}</h3>{{ c.blok5.tekst3|para('<p>') }}</figcaption></figure>
+<figure class="feel-card">{{ pic(c.blok5.foto3, c.blok5.foto3_telefoon, None, c.blok5.foto3_alt, "(max-width: 760px) 100vw, 33vw") }}<figcaption><h3>{{ c.blok5.kop3|inline }}</h3>{{ c.blok5.tekst4|para('<p>') }}</figcaption></figure>
+<figure class="feel-card">{{ pic(c.blok5.foto4, c.blok5.foto4_telefoon, None, c.blok5.foto4_alt, "(max-width: 760px) 100vw, 33vw") }}<figcaption><h3>{{ c.blok5.kop4|inline }}</h3>{{ c.blok5.tekst5|para('<p>') }}</figcaption></figure>
+<figure class="feel-card">{{ pic(c.blok5.foto5, c.blok5.foto5_telefoon, None, c.blok5.foto5_alt, "(max-width: 760px) 100vw, 33vw") }}<figcaption><h3>{{ c.blok5.kop5|inline }}</h3>{{ c.blok5.tekst6|para('<p>') }}</figcaption></figure>
+<figure class="feel-card">{{ pic(c.blok5.foto6, c.blok5.foto6_telefoon, None, c.blok5.foto6_alt, "(max-width: 760px) 100vw, 33vw") }}<figcaption><h3>{{ c.blok5.kop6|inline }}</h3>{{ c.blok5.tekst7|para('<p>') }}</figcaption></figure>
 </div>
 </div>
 </section>
 <section aria-labelledby="kern-titel" class="quote-band">
-<img alt="{{ c.blok6.foto1_alt|e }}" loading="lazy" sizes="100vw" {{ img(c.blok6.foto1) }}>
+{{ pic(c.blok6.foto1, c.blok6.foto1_telefoon, None, c.blok6.foto1_alt, "100vw") }}
 <div class="container quote-band-text">
 {{ c.blok6.kopje1|para('<p class="eyebrow">') }}
 <h2 id="kern-titel">{{ c.blok6.titel1|inline }}</h2>

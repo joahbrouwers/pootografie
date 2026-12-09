@@ -2,31 +2,31 @@ seo:
   titel: Fine art fotografie in Limburg | Pootografie
   beschrijving: 'Fine art fotografie: unieke hondenportretten waarin licht, compositie en persoonlijkheid samenkomen. Gemaakt om aan de muur te hangen. Fotoshoots in Limburg.'
 slideshow_mobiel:
-- foto: /img/hond-boomstronk-tegenlicht.jpg
-  beschrijving: Bruine hond zit op een boomstronk in een bos met zonlicht van achteren
-- foto: /img/golden-herfstbos.jpg
-  beschrijving: Lichte golden retriever staat op een pad vol herfstbladeren
-- foto: /img/hond-heide-kop.jpg
-  beschrijving: Bruin-witte hond steekt zijn kop vrolijk boven de paarse heide uit
-- foto: /img/aussie-heide-portret.jpg
-  beschrijving: Een Australian Shepherd met één blauw oog en de tong uit de bek zit tussen de paarse heide
-- foto: /img/berner-staand.jpg
-  beschrijving: Berner Sennenhond staat statig in een groen bos
-- foto: /img/hond-donker.jpg
-  beschrijving: Zwart-grijze hond lacht met open bek tegen een donkere achtergrond
-- foto: /img/keeshond-gras.jpg
-  beschrijving: Grijze keeshond staat lachend in het hoge gras
-- foto: /img/pup-heide.jpg
-  beschrijving: Zwart-witte pup zit tussen het droge heidegras en kijkt in de camera
+  - foto: /img/fineart-staand-02.jpg
+    beschrijving: 'Bruine hond zit op een boomstronk in het bos, met de zon tussen de bomen'
+  - foto: /img/fineart-staand-01.jpg
+    beschrijving: 'Zwart-bruine hond zit rechtop op zijn achterpoten op een mosheuvel in het bos'
+  - foto: /img/fineart-staand-04.jpg
+    beschrijving: 'Bruin-witte hond zit tussen de paarse heide'
+  - foto: /img/fineart-staand-03.jpg
+    beschrijving: 'Wit-zwarte hond staat in een dennenbos met zacht licht'
+  - foto: /img/fineart-staand-05.jpg
+    beschrijving: 'Berner Sennenhond staat in een groen bos'
+  - foto: /img/fineart-staand-08.jpg
+    beschrijving: 'Grijze keeshond staat lachend in het gras'
+  - foto: /img/fineart-staand-06.jpg
+    beschrijving: 'Wit-bruine hond kijkt omhoog in het avondgras'
+  - foto: /img/fineart-staand-10.jpg
+    beschrijving: 'Lichte golden retriever pup staat op een pad vol herfstbladeren'
 blok1:
-  foto1: /img/hond-heide-zonsondergang-1920.jpg
-  foto1_alt: Bruin-witte hond ligt tussen de paarse heide in het licht van de ondergaande zon
-  foto2: /img/berner-bos-tegenlicht-1920.jpg
-  foto2_alt: Berner Sennenhond staat op het gras met warm tegenlicht tussen de bomen
-  foto3: /img/hond-bokeh-1920.jpg
-  foto3_alt: Zwart-witte hond ligt op een bospad en kijkt omhoog in warm tegenlicht
-  foto4: /img/hondje-herfstbos-1920.jpg
-  foto4_alt: Wit-zwart hondje staat tussen de herfstbladeren in een warm verlicht bos
+  foto1: /img/fineart-liggend-01.jpg
+  foto1_alt: 'Zwarte spaniël ligt met zijn kop op het groene mos'
+  foto2: /img/fineart-liggend-07.jpg
+  foto2_alt: 'Berner Sennenhond ligt in de roze heide bij zonsondergang'
+  foto3: /img/fineart-liggend-03.jpg
+  foto3_alt: 'Wit-bruine hond ligt in het bos met warm tegenlicht'
+  foto4: /img/fineart-liggend-06.jpg
+  foto4_alt: 'Grijze hond met een halsband kijkt boven de paarse heide uit'
   titel1: Fine art fotografie
   intro1: Unieke hondenportretten waarin licht, compositie en persoonlijkheid samenkomen.
   knop1: Vraag deze fotoshoot aan
@@ -34,92 +34,97 @@ blok1:
 blok2:
   kopje1: De ervaring
   titel1: Kunst met karakter
-  foto1: /img/hond-bokeh-1920.jpg
-  foto1_alt: Zwart-witte hond ligt op een bospad en kijkt omhoog in warm tegenlicht
+  foto1: /img/fineart-staand-06.jpg
+  foto1_alt: 'Wit-bruine hond kijkt omhoog in het avondgras'
+  foto1_telefoon: /img/fineart-liggend-03.jpg
   kop1: Licht en sfeer
   tekst1: Beelden om in weg te dromen.
-  foto2: /img/dalmatier-bos.jpg
-  foto2_alt: Dalmatiër ligt tussen het groen in het bos en kijkt in de camera
+  foto2: /img/fineart-staand-02.jpg
+  foto2_alt: 'Bruine hond zit op een boomstronk in het bos, met de zon tussen de bomen'
+  foto2_telefoon: /img/fineart-liggend-04.jpg
   kop2: Compositie
   tekst2: Elk detail op zijn plek.
-  foto3: /img/keeshond-gras.jpg
-  foto3_alt: Grijze keeshond staat lachend in het hoge gras
+  foto3: /img/fineart-staand-08.jpg
+  foto3_alt: 'Grijze keeshond staat lachend in het gras'
+  foto3_telefoon: /img/fineart-liggend-10.jpg
   kop3: Altijd jouw hond
   tekst3: Kunst waarin je hem herkent.
 blok3:
-  foto1: /img/side-hondje-stronk-bos.jpg
-  foto1_alt: Wit-zwart hondje staat op een bemoste boomstronk in het bos
-  foto2: /img/side-sheltie-boomstam.jpg
-  foto2_alt: Driekleurige sheltie leunt op een boomstam in het bos
-  foto3: /img/side-berner-bos.jpg
-  foto3_alt: Berner Sennenhond staat in het gras met zacht licht tussen de bomen
-  foto4: /img/side-hond-bos-licht.jpg
-  foto4_alt: Zwart-witte hond staat in het bos met warm licht tussen de bomen
-  foto5: /img/side-hond-opzitten-mos.jpg
-  foto5_alt: Zwart-bruine hond zit rechtop op het mos in een groen bos
-  foto6: /img/side-dalmatier-heidemist.jpg
-  foto6_alt: Dalmatiër kijkt opzij tussen de paarse heide in de mist
-  foto7: /img/side-hondje-stronk-bos.jpg
-  foto7_alt: Wit-zwart hondje staat op een bemoste boomstronk in het bos
-  foto8: /img/side-sheltie-boomstam.jpg
-  foto8_alt: Driekleurige sheltie leunt op een boomstam in het bos
-  foto9: /img/side-berner-bos.jpg
-  foto9_alt: Berner Sennenhond staat in het gras met zacht licht tussen de bomen
-  foto10: /img/side-hond-bos-licht.jpg
-  foto10_alt: Zwart-witte hond staat in het bos met warm licht tussen de bomen
-  foto11: /img/side-hond-opzitten-mos.jpg
-  foto11_alt: Zwart-bruine hond zit rechtop op het mos in een groen bos
-  foto12: /img/side-dalmatier-heidemist.jpg
-  foto12_alt: Dalmatiër kijkt opzij tussen de paarse heide in de mist
-  foto13: /img/side-hond-avondgras.jpg
-  foto13_alt: Zwart-witte hond staat in het hoge gras en kijkt omhoog in het avondlicht
-  foto14: /img/side-wit-hondje-herfstbos.jpg
-  foto14_alt: Wit-zwart hondje staat tussen de herfstbladeren in het bos
-  foto15: /img/side-spaniel-bloesem.jpg
-  foto15_alt: Bruine spaniel staat op een stronk onder roze bloesembomen
-  foto16: /img/side-hond-mistbos.jpg
-  foto16_alt: Zwart-bruine hond staat in het gras met zachte mist tussen de bomen
-  foto17: /img/side-hond-tegenlicht.jpg
-  foto17_alt: Langharige hond ligt in het tegenlicht met warme lichtjes op de achtergrond
-  foto18: /img/side-hond-opzitten.jpg
-  foto18_alt: Zwart-bruine hond zit rechtop op een bemoste stronk in het bos
-  foto19: /img/side-hond-avondgras.jpg
-  foto19_alt: Zwart-witte hond staat in het hoge gras en kijkt omhoog in het avondlicht
-  foto20: /img/side-wit-hondje-herfstbos.jpg
-  foto20_alt: Wit-zwart hondje staat tussen de herfstbladeren in het bos
-  foto21: /img/side-spaniel-bloesem.jpg
-  foto21_alt: Bruine spaniel staat op een stronk onder roze bloesembomen
-  foto22: /img/side-hond-mistbos.jpg
-  foto22_alt: Zwart-bruine hond staat in het gras met zachte mist tussen de bomen
-  foto23: /img/side-hond-tegenlicht.jpg
-  foto23_alt: Langharige hond ligt in het tegenlicht met warme lichtjes op de achtergrond
-  foto24: /img/side-hond-opzitten.jpg
-  foto24_alt: Zwart-bruine hond zit rechtop op een bemoste stronk in het bos
+  foto1: /img/fineart-staand-01.jpg
+  foto1_alt: 'Zwart-bruine hond zit rechtop op zijn achterpoten op een mosheuvel in het bos'
+  foto2: /img/fineart-staand-03.jpg
+  foto2_alt: 'Wit-zwarte hond staat in een dennenbos met zacht licht'
+  foto3: /img/fineart-staand-05.jpg
+  foto3_alt: 'Berner Sennenhond staat in een groen bos'
+  foto4: /img/fineart-staand-07.jpg
+  foto4_alt: 'Bruine spaniël staat onder roze bloesembomen'
+  foto5: /img/fineart-staand-09.jpg
+  foto5_alt: 'Sheltie ligt op een boomstam in het bos'
+  foto6: /img/fineart-staand-11.jpg
+  foto6_alt: 'Zwart-bruine hond staat in het gras in een mistig bos'
+  foto7: /img/fineart-staand-01.jpg
+  foto7_alt: 'Zwart-bruine hond zit rechtop op zijn achterpoten op een mosheuvel in het bos'
+  foto8: /img/fineart-staand-03.jpg
+  foto8_alt: 'Wit-zwarte hond staat in een dennenbos met zacht licht'
+  foto9: /img/fineart-staand-05.jpg
+  foto9_alt: 'Berner Sennenhond staat in een groen bos'
+  foto10: /img/fineart-staand-07.jpg
+  foto10_alt: 'Bruine spaniël staat onder roze bloesembomen'
+  foto11: /img/fineart-staand-09.jpg
+  foto11_alt: 'Sheltie ligt op een boomstam in het bos'
+  foto12: /img/fineart-staand-11.jpg
+  foto12_alt: 'Zwart-bruine hond staat in het gras in een mistig bos'
+  foto13: /img/fineart-staand-02.jpg
+  foto13_alt: 'Bruine hond zit op een boomstronk in het bos, met de zon tussen de bomen'
+  foto14: /img/fineart-staand-04.jpg
+  foto14_alt: 'Bruin-witte hond zit tussen de paarse heide'
+  foto15: /img/fineart-staand-06.jpg
+  foto15_alt: 'Wit-bruine hond kijkt omhoog in het avondgras'
+  foto16: /img/fineart-staand-08.jpg
+  foto16_alt: 'Grijze keeshond staat lachend in het gras'
+  foto17: /img/fineart-staand-10.jpg
+  foto17_alt: 'Lichte golden retriever pup staat op een pad vol herfstbladeren'
+  foto18: /img/fineart-staand-12.jpg
+  foto18_alt: 'Wit-zwart hondje zit op een bemoste boomstronk'
+  foto19: /img/fineart-staand-02.jpg
+  foto19_alt: 'Bruine hond zit op een boomstronk in het bos, met de zon tussen de bomen'
+  foto20: /img/fineart-staand-04.jpg
+  foto20_alt: 'Bruin-witte hond zit tussen de paarse heide'
+  foto21: /img/fineart-staand-06.jpg
+  foto21_alt: 'Wit-bruine hond kijkt omhoog in het avondgras'
+  foto22: /img/fineart-staand-08.jpg
+  foto22_alt: 'Grijze keeshond staat lachend in het gras'
+  foto23: /img/fineart-staand-10.jpg
+  foto23_alt: 'Lichte golden retriever pup staat op een pad vol herfstbladeren'
+  foto24: /img/fineart-staand-12.jpg
+  foto24_alt: 'Wit-zwart hondje zit op een bemoste boomstronk'
   kopje1: Oog voor detail
   titel1: Fine art portretten
-  foto25: /img/hond-zonsondergang.jpg
-  foto25_alt: Krullende hond zit in het hoge gras met de ondergaande zon achter zich
-  foto26: /img/hond-boomstronk-tegenlicht.jpg
-  foto26_alt: Bruine hond zit op een boomstronk in een bos met zonlicht van achteren
-  foto27: /img/keeshond-gras.jpg
-  foto27_alt: Grijze keeshond staat lachend in het hoge gras
-  foto28: /img/sheltie-boomstronk.jpg
-  foto28_alt: Driekleurige langharige hond zit op een boomstronk in een groen, mistig bos
-  foto29: /img/hond-heide-kop.jpg
-  foto29_alt: Bruin-witte hond steekt zijn kop vrolijk boven de paarse heide uit
-  foto30: /img/berner-staand.jpg
-  foto30_alt: Berner Sennenhond staat statig in een groen bos
-  foto31: /img/golden-herfstbos.jpg
-  foto31_alt: Lichte golden retriever staat op een pad vol herfstbladeren
-  foto32: /img/hond-paarse-heide.jpg
-  foto32_alt: Hond met spitse oren kijkt op vanuit de paarse heide bij zonsondergang
-  foto33: /img/hond-boomstam-bos.jpg
-  foto33_alt: Roodbruine hond ligt op een boomstam en kijkt omhoog in een zonnig bos
+  foto25: /img/fineart-liggend-04.jpg
+  foto25_alt: 'Border collie zit op een zandpad tussen de bloeiende heide'
+  foto26: /img/fineart-staand-10.jpg
+  foto26_alt: 'Lichte golden retriever pup staat op een pad vol herfstbladeren'
+  foto27: /img/fineart-liggend-11.jpg
+  foto27_alt: 'Rood-witte hond ligt op een boomstam in een licht bos'
+  foto28: /img/fineart-liggend-08.jpg
+  foto28_alt: 'Berner Sennenhond staat in het gras met bomen op de achtergrond'
+  foto28_telefoon: /img/fineart-staand-03.jpg
+  foto29: /img/fineart-staand-08.jpg
+  foto29_alt: 'Grijze keeshond staat lachend in het gras'
+  foto30: /img/fineart-staand-05.jpg
+  foto30_alt: 'Berner Sennenhond staat in een groen bos'
+  foto31: /img/fineart-liggend-06.jpg
+  foto31_alt: 'Grijze hond met een halsband kijkt boven de paarse heide uit'
+  foto32: /img/fineart-liggend-09.jpg
+  foto32_alt: 'Sheltie zit op een bemoste boomstronk in het bos'
+  foto32_telefoon: /img/fineart-staand-11.jpg
+  foto33: /img/fineart-liggend-05.jpg
+  foto33_alt: 'Langharige hond zit in het hoge gras met de ondergaande zon achter zich'
   tekst1: <span class="hint-touch">Tik</span><span class="hint-click">Klik</span> op een foto om te vergroten
   knop1: Ik wil ook zo'n portret
 blok4:
-  foto1: /img/bordercollie-heidepad.jpg
-  foto1_alt: Zwart-witte border collie zit op een zandpad tussen de bloeiende heide
+  foto1: /img/fineart-staand-09.jpg
+  foto1_alt: 'Sheltie ligt op een boomstam in het bos'
   kopje1: Wat je kunt verwachten
   titel1: Maak er jouw fotoshoot van
   prijs1: Prijs
@@ -181,8 +186,8 @@ blok7:
   antwoord12: 'De prijs hoor je van mij via WhatsApp, en je aanvraag is niet bindend. Er is geen tijdslimiet; de meeste fotoshoots duren ongeveer een uur.'
   knop1: Staat je vraag er niet bij? Stel hem hier
 blok8:
-  foto1: /img/hond-poot.jpg
-  foto1_alt: Langharige hond geeft een poot aan de hand van zijn baasje
+  foto1: /img/karakter-liggend-01.jpg
+  foto1_alt: 'Zwart-bruine hond ligt met zijn kop op een boomstam in het bos'
   kopje1: Twijfel je?
   titel1: Bekijk ook de karakter fotoshoot
   tekst1: Een persoonlijke kijk op jouw hond, met aandacht voor karakter, details en connectie. Foto's die je jarenlang blijft bekijken.

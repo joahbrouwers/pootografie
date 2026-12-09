@@ -29,9 +29,9 @@ blok4:
 blok5:
   kopje1: Twee fotografie-ervaringen
   titel1: Welke fotoshoot past bij jou?
-  foto1: /img/hond-poot.jpg
-  foto1_alt: Langharige hond geeft een poot aan de hand van zijn baasje
-  foto1_telefoon: ''
+  foto1: /img/karakter-liggend-01.jpg
+  foto1_alt: 'Zwart-bruine hond ligt met zijn kop op een boomstam in het bos'
+  foto1_telefoon: /img/karakter-staand-01.jpg
   foto1_ipad: ''
   kopje2: Herinneringen voor altijd
   kop1: Karakter fotografie
@@ -39,10 +39,10 @@ blok5:
   knop1: Bekijk karakter
   onder1: Foto's die je jarenlang blijft bekijken.
   knop2: Direct aanvragen
-  foto2: /img/hond-boomstronk-tegenlicht.jpg
-  foto2_alt: Bruine hond zit op een boomstronk in het bos, met de opkomende zon tussen de bomen
+  foto2: /img/fineart-staand-02.jpg
+  foto2_alt: 'Bruine hond zit op een boomstronk in het bos, met de zon tussen de bomen'
   foto2_telefoon: ''
-  foto2_ipad: ''
+  foto2_ipad: /img/fineart-liggend-04.jpg
   kopje3: Kunst voor aan de muur
   kop2: Fine art fotografie
   tekst2: Unieke hondenportretten waarin licht, compositie en persoonlijkheid samenkomen.

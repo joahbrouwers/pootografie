@@ -37,14 +37,17 @@ blok2:
   tekst1: Ja, juist wel. Veel mensen denken van niet, maar een naaldbomenbos met veel mos blijft ook in de winter groen. Daardoor is het een mooie plek voor foto's van je hond.
   foto1: /img/mini-chihuahua-mosstronk.jpg
   foto1_alt: Wit-zwart hondje zit op een bemoste boomstronk in het bos
+  foto1_telefoon: /img/mini-spaniel-mos-1920.jpg
   kop1: Groen mos
   tekst2: Zacht en groen, ook midden in de winter.
   foto2: /img/mini-hond-boomstam-dennen.jpg
   foto2_alt: Sheltie leunt op een boomstam tussen de dennen
+  foto2_telefoon: /img/mini-cocker-dennenbos-1920.jpg
   kop2: Naaldbomen
   tekst3: Een bos dat in de winter groen blijft.
   foto3: /img/mini-hond-mist-mos.jpg
   foto3_alt: Zwart-bruine hond staat op het mos in een mistig bos
+  foto3_telefoon: /img/mini-sheltie-boomstam-1920.jpg
   kop3: Jouw hond
   tekst4: Zijn karakter, in een winters decor.
 blok3:
@@ -98,24 +101,26 @@ blok3:
   foto24_alt: Bruine staande hond zit op een boomstronk tussen de dennen
   kopje1: Mos en naaldbomen
   titel1: Foto's uit het naaldbos
-  foto25: /img/mini-hond-kop-boomstam.jpg
-  foto25_alt: Zwart-bruine hond ligt met zijn kop op een boomstam in het naaldbos
-  foto26: /img/mini-hond-mos-staand.jpg
-  foto26_alt: Zwart-bruine hond staat op zijn achterpoten op een mosheuveltje in het bos
-  foto27: /img/mini-hond-mosheuvel.jpg
-  foto27_alt: Zwart-witte hond zit op een boomstronk vol mos in het bos
-  foto28: /img/mini-cocker-dennenbos-1920.jpg
-  foto28_alt: Bruine cocker spaniel ligt op een boomstam tussen de hoge dennen
-  foto29: /img/mini-chihuahua-mos.jpg
-  foto29_alt: Wit-zwart hondje staat naast een plukje mos in een zonnig naaldbos
+  foto25: /img/mini-cocker-sprong-1920.jpg
+  foto25_alt: Bruine cocker spaniel springt over een boomstam in een dennenbos
+  foto26: /img/mini-hond-mosheuvel.jpg
+  foto26_alt: Zwart-witte hond zit op een boomstronk vol mos in het bos
+  foto27: /img/mini-staander-stronk-800.jpg
+  foto27_alt: Bruine staande hond zit op een boomstronk tussen hoge dennen
+  foto28: /img/mini-sheltie-boomstam-1920.jpg
+  foto28_alt: Sheltie leunt met zijn voorpoten op een boomstam, met naaldbomen op de achtergrond
+  foto28_telefoon: /img/mini-hond-dennenbos.jpg
+  foto29: /img/mini-hond-mist-mos-800.jpg
+  foto29_alt: Zwart-bruine hond staat op het mos in een mistig bos
   foto30: /img/mini-herder-dennenbos.jpg
   foto30_alt: Langharige herdershond staat met de tong uit de bek op een bospad tussen de dennen
-  foto31: /img/mini-hond-dennenbos.jpg
-  foto31_alt: Wit-zwarte hond staat in een naaldbos met zacht tegenlicht
-  foto32: /img/mini-spaniel-mos-1920.jpg
-  foto32_alt: Zwarte spaniel ligt met zijn kop op het groene mos en kijkt in de camera
-  foto33: /img/mini-staander-stronk.jpg
-  foto33_alt: Bruine staande hond zit op een boomstronk tussen hoge dennen
+  foto31: /img/mini-chihuahua-mosstronk-800.jpg
+  foto31_alt: Wit-zwart hondje zit op een bemoste boomstronk in het bos
+  foto32: /img/mini-hond-kop-boomstam.jpg
+  foto32_alt: Zwart-bruine hond ligt met zijn kop op een boomstam in het naaldbos
+  foto32_telefoon: /img/mini-chihuahua-mos.jpg
+  foto33: /img/mini-hond-boomstam-dennen-800.jpg
+  foto33_alt: Sheltie leunt op een boomstam tussen de dennen
   tekst1: <span class="hint-touch">Tik</span><span class="hint-click">Klik</span> op een foto om te vergroten
   knop1: Ik wil ook zulke foto's
 blok4:
@@ -183,8 +188,8 @@ blok7:
   antwoord12: 'Ja. Elk seizoen of elke gelegenheid krijgt een eigen minishoot. Meestal zijn dat er 4 tot 8 per jaar.'
   knop1: Staat je vraag er niet bij? Stel hem hier
 blok8:
-  foto1: /img/hond-poot.jpg
-  foto1_alt: Langharige hond geeft een poot aan de hand van zijn baasje
+  foto1: /img/karakter-staand-06.jpg
+  foto1_alt: 'Jonge herdershond staat op een grindpad en kijkt in de camera'
   kopje1: Liever een uitgebreide fotoshoot?
   titel1: Bekijk de karakter fotoshoot
   tekst1: Een persoonlijke kijk op jouw hond, met aandacht voor karakter, details en connectie. Foto's die je jarenlang blijft bekijken.

@@ -4,24 +4,22 @@ seo:
     Pootografie legt het karakter van jouw hond vast. Karakter fotografie en fine art
     fotografie van honden in Limburg, voor hondenliefhebbers uit Nederland en België.
 slideshow_mobiel:
-  - foto: /img/aussie-heide-portret.jpg
-    beschrijving: >-
-      Een Australian Shepherd met één blauw oog en de tong uit de bek zit tussen
-      de paarse heide
-  - foto: /img/golden-herfstbos.jpg
-    beschrijving: Lichte golden retriever staat op een pad vol herfstbladeren
-  - foto: /img/hond-donker.jpg
-    beschrijving: Zwart-grijze hond lacht met open bek tegen een donkere achtergrond
-  - foto: /img/pup-heide.jpg
-    beschrijving: Zwart-witte pup zit tussen het droge heidegras en kijkt in de camera
-  - foto: /img/keeshond-gras.jpg
-    beschrijving: Grijze keeshond staat lachend in het hoge gras
-  - foto: /img/hond-heide-kop.jpg
-    beschrijving: Bruin-witte hond steekt zijn kop vrolijk boven de paarse heide uit
-  - foto: /img/berner-staand.jpg
-    beschrijving: Berner Sennenhond staat statig in een groen bos
-  - foto: /img/hond-boomstronk-tegenlicht.jpg
-    beschrijving: Bruine hond zit op een boomstronk in een bos met zonlicht van achteren
+  - foto: /img/carousel-mobiel-01.jpg
+    beschrijving: 'Zwart-bruine hond zit rechtop op zijn achterpoten op een mosheuvel in het bos'
+  - foto: /img/carousel-mobiel-02.jpg
+    beschrijving: 'Zwarte pup met witte bef ligt tussen de madeliefjes'
+  - foto: /img/carousel-mobiel-03.jpg
+    beschrijving: 'Pluizige grijze keeshond lacht tussen het hoge gras'
+  - foto: /img/carousel-mobiel-04.jpg
+    beschrijving: 'Wit-bruine hond kijkt omhoog in het avondgras'
+  - foto: /img/carousel-mobiel-05.jpg
+    beschrijving: 'Langharige hond geeft een poot aan de hand van zijn baasje'
+  - foto: /img/fineart-staand-04.jpg
+    beschrijving: 'Bruin-witte hond zit tussen de paarse heide'
+  - foto: /img/carousel-mobiel-07.jpg
+    beschrijving: 'Zwart-witte pup zit in het droge gras en kijkt opzij'
+  - foto: /img/carousel-mobiel-08.jpg
+    beschrijving: 'Jonge herdershond staat op een grindpad en kijkt in de camera'
 blok1:
   foto1: /img/spaniel-mos-1920.jpg
   foto1_alt: Zwarte spaniel ligt met zijn kop op het mos en kijkt recht in de camera
@@ -58,8 +56,10 @@ blok2:
     mooi vindt, maar waarin je hem direct herkent.
   kopje1: Twee fotografie-ervaringen
   titel1: Welke fotoshoot past bij jou?
-  foto1: /img/hond-poot.jpg
-  foto1_alt: Langharige hond geeft een poot aan de hand van zijn baasje
+  foto1: /img/karakter-liggend-01.jpg
+  foto1_alt: 'Zwart-bruine hond ligt met zijn kop op een boomstam in het bos'
+  foto1_telefoon: /img/karakter-staand-01.jpg
+  foto1_ipad: /img/karakter-staand-01.jpg
   kopje2: Herinneringen voor altijd
   kop1: Karakter fotografie
   tekst1: >-
@@ -67,10 +67,10 @@ blok2:
     connectie.
   knop1: Bekijk karakter
   onder1: Foto's die je jarenlang blijft bekijken.
-  foto2: /img/hond-boomstronk-tegenlicht.jpg
-  foto2_alt: >-
-    Bruine hond zit op een boomstronk in het bos, met de opkomende zon tussen de
-    bomen
+  foto2: /img/fineart-staand-02.jpg
+  foto2_alt: 'Bruine hond zit op een boomstronk in het bos, met de zon tussen de bomen'
+  foto2_telefoon: ''
+  foto2_ipad: ''
   kopje3: Kunst voor aan de muur
   kop2: Fine art fotografie
   tekst2: >-

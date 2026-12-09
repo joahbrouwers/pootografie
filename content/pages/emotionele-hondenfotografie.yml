@@ -2,31 +2,31 @@ seo:
   titel: Karakter fotografie in Limburg | Pootografie
   beschrijving: 'Karakter fotografie: een persoonlijke kijk op jouw hond, met aandacht voor karakter, details en connectie. Foto''s die je jarenlang blijft bekijken. Fotoshoots in Limburg.'
 slideshow_mobiel:
-- foto: /img/hond-poot.jpg
-  beschrijving: Langharige hond geeft een poot aan de hand van zijn baasje
-- foto: /img/baasje-poedel.jpg
-  beschrijving: Krullende hond in een trui kijkt over de schouder van zijn baasje
-- foto: /img/stel-met-berner.jpg
-  beschrijving: Een stel staat samen in het groen met hun Berner Sennenhond
-- foto: /img/hond-donker.jpg
-  beschrijving: Zwart-grijze hond lacht met open bek tegen een donkere achtergrond
-- foto: /img/pup-heide.jpg
-  beschrijving: Zwart-witte pup zit tussen het droge heidegras en kijkt in de camera
-- foto: /img/keeshond-gras.jpg
-  beschrijving: Grijze keeshond staat lachend in het hoge gras
-- foto: /img/aussie-heide-portret.jpg
-  beschrijving: Een Australian Shepherd met één blauw oog en de tong uit de bek zit tussen de paarse heide
-- foto: /img/berner-staand.jpg
-  beschrijving: Berner Sennenhond staat statig in een groen bos
+  - foto: /img/karakter-staand-01.jpg
+    beschrijving: 'Langharige hond geeft een poot aan de hand van zijn baasje'
+  - foto: /img/karakter-staand-03.jpg
+    beschrijving: 'Pluizige grijze keeshond lacht tussen het hoge gras'
+  - foto: /img/karakter-staand-08.jpg
+    beschrijving: 'Zwart-grijze hond lacht met open bek tegen een donkere achtergrond'
+  - foto: /img/karakter-staand-02.jpg
+    beschrijving: 'Zwart-witte pup zit in het droge gras en kijkt opzij'
+  - foto: /img/karakter-staand-09.jpg
+    beschrijving: 'Vrouw houdt een grijze poedel in een trui op haar arm'
+  - foto: /img/karakter-staand-05.jpg
+    beschrijving: 'Stel staat samen in het bos met hun Berner Sennenhond'
+  - foto: /img/karakter-staand-06.jpg
+    beschrijving: 'Jonge herdershond staat op een grindpad en kijkt in de camera'
+  - foto: /img/karakter-staand-10.jpg
+    beschrijving: 'Wit-zwart hondje staat op het mos in het bos'
 blok1:
-  foto1: /img/spaniel-mos-1920.jpg
-  foto1_alt: Zwarte spaniel ligt met zijn kop op het mos en kijkt recht in de camera
-  foto2: /img/bordercollie-donker-1920.jpg
-  foto2_alt: Zwart-witte border collie tegen een donkere achtergrond, met open bek en zachte blik
-  foto3: /img/berner-profiel-1920.jpg
-  foto3_alt: Close-up van een Berner Sennenhond in profiel
-  foto4: /img/hond-kop-boomstam-1920.jpg
-  foto4_alt: Zwart-bruine hond ligt met zijn kop op een boomstam in een zacht verlicht bos
+  foto1: /img/karakter-liggend-01.jpg
+  foto1_alt: 'Zwart-bruine hond ligt met zijn kop op een boomstam in het bos'
+  foto2: /img/karakter-liggend-08.jpg
+  foto2_alt: 'Zwart-witte border collie met open bek tegen een donkere achtergrond'
+  foto3: /img/karakter-liggend-02.jpg
+  foto3_alt: 'Zwarte spaniël ligt met zijn kop op het groene mos'
+  foto4: /img/karakter-liggend-11.jpg
+  foto4_alt: 'Berner Sennenhond in profiel kijkt omhoog'
   titel1: Karakter fotografie
   intro1: Een persoonlijke kijk op jouw hond, met aandacht voor karakter, details en connectie.
   knop1: Vraag deze fotoshoot aan
@@ -34,92 +34,97 @@ blok1:
 blok2:
   kopje1: De ervaring
   titel1: Meer dan hoe je hond eruitziet
-  foto1: /img/bordercollie-donker-1920.jpg
-  foto1_alt: Zwart-witte border collie tegen een donkere achtergrond, met open bek en zachte blik
+  foto1: /img/karakter-staand-08.jpg
+  foto1_alt: 'Zwart-grijze hond lacht met open bek tegen een donkere achtergrond'
+  foto1_telefoon: /img/karakter-liggend-08.jpg
   kop1: Persoonlijkheid
   tekst1: Die blik die jij uit duizenden herkent.
-  foto2: /img/berner-snuit-1920.jpg
-  foto2_alt: Close-up van de snuit en het oog van een Berner Sennenhond in warm licht
+  foto2: /img/karakter-staand-03.jpg
+  foto2_alt: 'Pluizige grijze keeshond lacht tussen het hoge gras'
+  foto2_telefoon: /img/karakter-liggend-06.jpg
   kop2: Details
   tekst2: Close-ups van wat hem bijzonder maakt.
-  foto3: /img/berner-handen.jpg
-  foto3_alt: Berner Sennenhond legt zijn kop in de handen van zijn baasje
+  foto3: /img/karakter-staand-04.jpg
+  foto3_alt: 'Berner Sennenhond legt zijn kop in de handen van zijn baasje'
+  foto3_telefoon: /img/karakter-liggend-04.jpg
   kop3: Jullie band
   tekst3: Je hond en jij samen (optioneel).
 blok3:
-  foto1: /img/side-hondje-stronk-herfst.jpg
-  foto1_alt: Wit-zwart hondje zit op een boomstronk tussen de herfstbladeren
-  foto2: /img/side-berner-profiel.jpg
-  foto2_alt: Close-up van het oog en de snuit van een Berner Sennenhond
-  foto3: /img/side-keeshond-pluis.jpg
-  foto3_alt: Pluizige grijze keeshond lacht tussen het hoge gras
-  foto4: /img/side-hond-kop-boomstam.jpg
-  foto4_alt: Zwart-bruine hond rust met zijn kop op een boomstam
-  foto5: /img/side-aussie-heide.jpg
-  foto5_alt: Australian shepherd met blauwe ogen lacht tussen de paarse heide
-  foto6: /img/side-spaniel-mos.jpg
-  foto6_alt: Zwarte spaniel ligt met zijn kop op het groene mos
-  foto7: /img/side-hondje-stronk-herfst.jpg
-  foto7_alt: Wit-zwart hondje zit op een boomstronk tussen de herfstbladeren
-  foto8: /img/side-berner-profiel.jpg
-  foto8_alt: Close-up van het oog en de snuit van een Berner Sennenhond
-  foto9: /img/side-keeshond-pluis.jpg
-  foto9_alt: Pluizige grijze keeshond lacht tussen het hoge gras
-  foto10: /img/side-hond-kop-boomstam.jpg
-  foto10_alt: Zwart-bruine hond rust met zijn kop op een boomstam
-  foto11: /img/side-aussie-heide.jpg
-  foto11_alt: Australian shepherd met blauwe ogen lacht tussen de paarse heide
-  foto12: /img/side-spaniel-mos.jpg
-  foto12_alt: Zwarte spaniel ligt met zijn kop op het groene mos
-  foto13: /img/side-pup-heide.jpg
-  foto13_alt: Zwart-witte pup zit tussen het droge heidegras
-  foto14: /img/side-hond-profiel-herfst.jpg
-  foto14_alt: Lichte hond met grijze snuit kijkt opzij tegen warme herfstkleuren
-  foto15: /img/side-vier-honden-bos.jpg
-  foto15_alt: Vier honden zitten naast elkaar op een bospad
-  foto16: /img/side-herderpup.jpg
-  foto16_alt: Jonge herdershond staat op grind voor een roestbruine muur
-  foto17: /img/side-spaniel-speeltje.jpg
-  foto17_alt: Bruine spaniel kijkt in de camera met een speeltje in zijn bek
-  foto18: /img/side-bordercollie-donker.jpg
-  foto18_alt: Zwart-witte border collie lacht tegen een donkere achtergrond
-  foto19: /img/side-pup-heide.jpg
-  foto19_alt: Zwart-witte pup zit tussen het droge heidegras
-  foto20: /img/side-hond-profiel-herfst.jpg
-  foto20_alt: Lichte hond met grijze snuit kijkt opzij tegen warme herfstkleuren
-  foto21: /img/side-vier-honden-bos.jpg
-  foto21_alt: Vier honden zitten naast elkaar op een bospad
-  foto22: /img/side-herderpup.jpg
-  foto22_alt: Jonge herdershond staat op grind voor een roestbruine muur
-  foto23: /img/side-spaniel-speeltje.jpg
-  foto23_alt: Bruine spaniel kijkt in de camera met een speeltje in zijn bek
-  foto24: /img/side-bordercollie-donker.jpg
-  foto24_alt: Zwart-witte border collie lacht tegen een donkere achtergrond
+  foto1: /img/karakter-staand-01.jpg
+  foto1_alt: 'Langharige hond geeft een poot aan de hand van zijn baasje'
+  foto2: /img/karakter-staand-03.jpg
+  foto2_alt: 'Pluizige grijze keeshond lacht tussen het hoge gras'
+  foto3: /img/karakter-staand-05.jpg
+  foto3_alt: 'Stel staat samen in het bos met hun Berner Sennenhond'
+  foto4: /img/karakter-staand-11.jpg
+  foto4_alt: 'Australian Shepherd met één blauw oog en de tong uit de bek tussen de paarse heide'
+  foto5: /img/karakter-staand-09.jpg
+  foto5_alt: 'Vrouw houdt een grijze poedel in een trui op haar arm'
+  foto6: /img/karakter-staand-02.jpg
+  foto6_alt: 'Zwart-witte pup zit in het droge gras en kijkt opzij'
+  foto7: /img/karakter-staand-01.jpg
+  foto7_alt: 'Langharige hond geeft een poot aan de hand van zijn baasje'
+  foto8: /img/karakter-staand-03.jpg
+  foto8_alt: 'Pluizige grijze keeshond lacht tussen het hoge gras'
+  foto9: /img/karakter-staand-05.jpg
+  foto9_alt: 'Stel staat samen in het bos met hun Berner Sennenhond'
+  foto10: /img/karakter-staand-11.jpg
+  foto10_alt: 'Australian Shepherd met één blauw oog en de tong uit de bek tussen de paarse heide'
+  foto11: /img/karakter-staand-09.jpg
+  foto11_alt: 'Vrouw houdt een grijze poedel in een trui op haar arm'
+  foto12: /img/karakter-staand-02.jpg
+  foto12_alt: 'Zwart-witte pup zit in het droge gras en kijkt opzij'
+  foto13: /img/karakter-staand-04.jpg
+  foto13_alt: 'Berner Sennenhond legt zijn kop in de handen van zijn baasje'
+  foto14: /img/karakter-staand-06.jpg
+  foto14_alt: 'Jonge herdershond staat op een grindpad en kijkt in de camera'
+  foto15: /img/karakter-staand-08.jpg
+  foto15_alt: 'Zwart-grijze hond lacht met open bek tegen een donkere achtergrond'
+  foto16: /img/karakter-staand-10.jpg
+  foto16_alt: 'Wit-zwart hondje staat op het mos in het bos'
+  foto17: /img/karakter-staand-01.jpg
+  foto17_alt: 'Langharige hond geeft een poot aan de hand van zijn baasje'
+  foto18: /img/karakter-staand-03.jpg
+  foto18_alt: 'Pluizige grijze keeshond lacht tussen het hoge gras'
+  foto19: /img/karakter-staand-04.jpg
+  foto19_alt: 'Berner Sennenhond legt zijn kop in de handen van zijn baasje'
+  foto20: /img/karakter-staand-06.jpg
+  foto20_alt: 'Jonge herdershond staat op een grindpad en kijkt in de camera'
+  foto21: /img/karakter-staand-08.jpg
+  foto21_alt: 'Zwart-grijze hond lacht met open bek tegen een donkere achtergrond'
+  foto22: /img/karakter-staand-10.jpg
+  foto22_alt: 'Wit-zwart hondje staat op het mos in het bos'
+  foto23: /img/karakter-staand-01.jpg
+  foto23_alt: 'Langharige hond geeft een poot aan de hand van zijn baasje'
+  foto24: /img/karakter-staand-03.jpg
+  foto24_alt: 'Pluizige grijze keeshond lacht tussen het hoge gras'
   kopje1: Oog voor detail
   titel1: Karakterportretten
-  foto25: /img/hondenoog.jpg
-  foto25_alt: Close-up van het warme amberkleurige oog van een hond
-  foto26: /img/stel-met-berner.jpg
-  foto26_alt: Een stel staat samen in het groen met hun Berner Sennenhond
-  foto27: /img/hond-donker.jpg
-  foto27_alt: Zwart-grijze hond lacht met open bek tegen een donkere achtergrond
-  foto28: /img/baasje-drie-honden-1920.jpg
-  foto28_alt: Een baasje zit lachend in het bos met haar drie honden om zich heen
-  foto29: /img/hond-in-armen.jpg
-  foto29_alt: Zwart-witte hond wordt liefdevol vastgehouden in de armen van zijn baasje
-  foto30: /img/hond-poot.jpg
-  foto30_alt: Langharige hond geeft een poot aan de hand van zijn baasje
-  foto31: /img/baasje-poedel.jpg
-  foto31_alt: Krullende hond in een trui kijkt over de schouder van zijn baasje
-  foto32: /img/berner-neus.jpg
-  foto32_alt: Close-up van de neus van een Berner Sennenhond met zacht bokehlicht
-  foto33: /img/berner-handen.jpg
-  foto33_alt: Berner Sennenhond legt zijn kop in de handen van zijn baasje
+  foto25: /img/karakter-liggend-04.jpg
+  foto25_alt: 'Vrouw zit lachend in het bos met drie honden om zich heen'
+  foto26: /img/karakter-staand-02.jpg
+  foto26_alt: 'Zwart-witte pup zit in het droge gras en kijkt opzij'
+  foto27: /img/karakter-staand-07.jpg
+  foto27_alt: 'Klein wit-zwart hondje ligt in de armen van zijn baasje'
+  foto28: /img/karakter-liggend-09.jpg
+  foto28_alt: 'Vier honden zitten naast elkaar op een bospad'
+  foto28_telefoon: /img/karakter-staand-10.jpg
+  foto29: /img/karakter-staand-11.jpg
+  foto29_alt: 'Australian Shepherd met één blauw oog en de tong uit de bek tussen de paarse heide'
+  foto30: /img/karakter-staand-06.jpg
+  foto30_alt: 'Jonge herdershond staat op een grindpad en kijkt in de camera'
+  foto31: /img/karakter-liggend-01.jpg
+  foto31_alt: 'Zwart-bruine hond ligt met zijn kop op een boomstam in het bos'
+  foto32: /img/karakter-liggend-10.jpg
+  foto32_alt: 'Spaniël springt met wapperende oren over een boomstam in het bos'
+  foto32_telefoon: /img/karakter-staand-03.jpg
+  foto33: /img/karakter-staand-04.jpg
+  foto33_alt: 'Berner Sennenhond legt zijn kop in de handen van zijn baasje'
   tekst1: <span class="hint-touch">Tik</span><span class="hint-click">Klik</span> op een foto om te vergroten
   knop1: Ik wil ook zulke foto's
 blok4:
-  foto1: /img/pup-heide.jpg
-  foto1_alt: Zwart-witte pup zit tussen het droge heidegras en kijkt in de camera
+  foto1: /img/karakter-staand-09.jpg
+  foto1_alt: 'Vrouw houdt een grijze poedel in een trui op haar arm'
   kopje1: Wat je kunt verwachten
   titel1: Maak er jouw fotoshoot van
   prijs1: Prijs
@@ -179,8 +184,8 @@ blok7:
   antwoord11: 'Er is geen tijdslimiet. We gaan door tot de foto''s goed zijn, en ik let daarbij op de energie van je hond. De meeste fotoshoots duren ongeveer een uur.'
   knop1: Staat je vraag er niet bij? Stel hem hier
 blok8:
-  foto1: /img/hond-boomstronk-tegenlicht.jpg
-  foto1_alt: Bruine hond zit op een boomstronk in het bos, met de opkomende zon tussen de bomen
+  foto1: /img/fineart-staand-02.jpg
+  foto1_alt: 'Bruine hond zit op een boomstronk in het bos, met de zon tussen de bomen'
   kopje1: Twijfel je?
   titel1: Bekijk ook de fine art fotoshoot
   tekst1: Unieke hondenportretten waarin licht, compositie en persoonlijkheid samenkomen. Gemaakt om aan de muur te hangen.

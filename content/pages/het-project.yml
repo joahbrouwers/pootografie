@@ -53,33 +53,40 @@ blok4:
 blok5:
   titel1: Wat ik probeer vast te leggen
   tekst1: Het belangrijkste is dat je je eigen hond herkent in de foto. Daarom kijk ik bij elke hond naar wat hem anders maakt dan andere honden.
-  foto1: /img/hond-donker.jpg
-  foto1_alt: Zwart-grijze hond lacht met open bek tegen een donkere achtergrond
+  foto1: /img/karakter-staand-08.jpg
+  foto1_alt: 'Zwart-grijze hond lacht met open bek tegen een donkere achtergrond'
+  foto1_telefoon: /img/karakter-liggend-08.jpg
   kop1: Karakter
   tekst2: Hoe je hond is, moet je terugzien in de foto.
-  foto2: /img/hondenoog.jpg
-  foto2_alt: Close-up van het warme amberkleurige oog van een hond
+  foto2: /img/karakter-staand-11.jpg
+  foto2_alt: 'Australian Shepherd met één blauw oog en de tong uit de bek tussen de paarse heide'
+  foto2_telefoon: /img/karakter-liggend-03.jpg
   kop2: Ogen
   tekst3: In de ogen zie je veel van wat een hond voelt.
-  foto3: /img/keeshond-gras.jpg
-  foto3_alt: Pluizige keeshond kijkt vrolijk met open bek in het gras
+  foto3: /img/fineart-staand-08.jpg
+  foto3_alt: 'Grijze keeshond staat lachend in het gras'
+  foto3_telefoon: /img/fineart-liggend-08.jpg
   kop3: Uitstraling
   tekst4: Hoe hij staat en hoe hij kijkt.
-  foto4: /img/berner-neus.jpg
-  foto4_alt: Close-up van de neus van een Berner Sennenhond met zacht bokehlicht
+  foto4: /img/karakter-staand-03.jpg
+  foto4_alt: 'Pluizige grijze keeshond lacht tussen het hoge gras'
+  foto4_telefoon: /img/karakter-liggend-06.jpg
   kop4: Details
   tekst5: Een oor dat altijd omklapt of een vlekje op de neus.
-  foto5: /img/berner-handen.jpg
-  foto5_alt: Berner Sennenhond legt zijn kop in de handen van zijn baasje
+  foto5: /img/karakter-staand-04.jpg
+  foto5_alt: 'Berner Sennenhond legt zijn kop in de handen van zijn baasje'
+  foto5_telefoon: /img/karakter-liggend-04.jpg
   kop5: Emotie
   tekst6: De foto moet iets met je doen als je hem ziet.
   foto6: /img/project-hond-sprong.jpg
   foto6_alt: Zwart-bruine hond springt vrolijk over het gras op de camera af
+  foto6_telefoon: /img/karakter-liggend-10.jpg
   kop6: Zichzelf
   tekst7: Ik laat de hond zichzelf zijn en dwing geen pose af.
 blok6:
   foto1: /img/hond-heide-zonsondergang-1920.jpg
   foto1_alt: Hond in de heide bij zonsondergang
+  foto1_telefoon: /img/fineart-staand-04.jpg
   kopje1: De kern van Pootografie
   titel1: Iedere hond verdient een herinnering. En iedere eigenaar verdient de kans om die herinnering voor altijd te bewaren.
 blok7:

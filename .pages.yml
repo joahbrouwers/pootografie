@@ -421,6 +421,9 @@ content:
     - name: foto1_alt
       label: 'Foto 1: korte beschrijving (voor Google en blinden)'
       type: string
+    - name: foto1_telefoon
+      label: 'Foto 1 op de telefoon (liggend). Leeg = de laptopfoto'
+      type: image
     - name: kop1
       label: Kop 1
       type: string
@@ -433,6 +436,9 @@ content:
     - name: foto2_alt
       label: 'Foto 2: korte beschrijving (voor Google en blinden)'
       type: string
+    - name: foto2_telefoon
+      label: 'Foto 2 op de telefoon (liggend). Leeg = de laptopfoto'
+      type: image
     - name: kop2
       label: Kop 2
       type: string
@@ -445,6 +451,9 @@ content:
     - name: foto3_alt
       label: 'Foto 3: korte beschrijving (voor Google en blinden)'
       type: string
+    - name: foto3_telefoon
+      label: 'Foto 3 op de telefoon (liggend). Leeg = de laptopfoto'
+      type: image
     - name: kop3
       label: Kop 3
       type: string
@@ -629,6 +638,9 @@ content:
     - name: foto28_alt
       label: 'Foto 28: korte beschrijving (voor Google en blinden)'
       type: string
+    - name: foto28_telefoon
+      label: 'Foto 28 op de telefoon (staand). Leeg = de laptopfoto'
+      type: image
     - name: foto29
       label: Foto 29
       type: image
@@ -653,6 +665,9 @@ content:
     - name: foto32_alt
       label: 'Foto 32: korte beschrijving (voor Google en blinden)'
       type: string
+    - name: foto32_telefoon
+      label: 'Foto 32 op de telefoon (staand). Leeg = de laptopfoto'
+      type: image
     - name: foto33
       label: Foto 33
       type: image
@@ -965,6 +980,9 @@ content:
     - name: foto1_alt
       label: 'Foto 1: korte beschrijving (voor Google en blinden)'
       type: string
+    - name: foto1_telefoon
+      label: 'Foto 1 op de telefoon (liggend). Leeg = de laptopfoto'
+      type: image
     - name: kop1
       label: Kop 1
       type: string
@@ -977,6 +995,9 @@ content:
     - name: foto2_alt
       label: 'Foto 2: korte beschrijving (voor Google en blinden)'
       type: string
+    - name: foto2_telefoon
+      label: 'Foto 2 op de telefoon (liggend). Leeg = de laptopfoto'
+      type: image
     - name: kop2
       label: Kop 2
       type: string
@@ -989,6 +1010,9 @@ content:
     - name: foto3_alt
       label: 'Foto 3: korte beschrijving (voor Google en blinden)'
       type: string
+    - name: foto3_telefoon
+      label: 'Foto 3 op de telefoon (liggend). Leeg = de laptopfoto'
+      type: image
     - name: kop3
       label: Kop 3
       type: string
@@ -1173,6 +1197,9 @@ content:
     - name: foto28_alt
       label: 'Foto 28: korte beschrijving (voor Google en blinden)'
       type: string
+    - name: foto28_telefoon
+      label: 'Foto 28 op de telefoon (staand). Leeg = de laptopfoto'
+      type: image
     - name: foto29
       label: Foto 29
       type: image
@@ -1197,6 +1224,9 @@ content:
     - name: foto32_alt
       label: 'Foto 32: korte beschrijving (voor Google en blinden)'
       type: string
+    - name: foto32_telefoon
+      label: 'Foto 32 op de telefoon (staand). Leeg = de laptopfoto'
+      type: image
     - name: foto33
       label: Foto 33
       type: image
@@ -1518,6 +1548,9 @@ content:
     - name: foto1_alt
       label: 'Foto 1: korte beschrijving (voor Google en blinden)'
       type: string
+    - name: foto1_telefoon
+      label: 'Foto 1 op de telefoon (liggend). Leeg = de laptopfoto'
+      type: image
     - name: kop1
       label: Kop 1
       type: string
@@ -1530,6 +1563,9 @@ content:
     - name: foto2_alt
       label: 'Foto 2: korte beschrijving (voor Google en blinden)'
       type: string
+    - name: foto2_telefoon
+      label: 'Foto 2 op de telefoon (liggend). Leeg = de laptopfoto'
+      type: image
     - name: kop2
       label: Kop 2
       type: string
@@ -1542,6 +1578,9 @@ content:
     - name: foto3_alt
       label: 'Foto 3: korte beschrijving (voor Google en blinden)'
       type: string
+    - name: foto3_telefoon
+      label: 'Foto 3 op de telefoon (liggend). Leeg = de laptopfoto'
+      type: image
     - name: kop3
       label: Kop 3
       type: string
@@ -1726,6 +1765,9 @@ content:
     - name: foto28_alt
       label: 'Foto 28: korte beschrijving (voor Google en blinden)'
       type: string
+    - name: foto28_telefoon
+      label: 'Foto 28 op de telefoon (staand). Leeg = de laptopfoto'
+      type: image
     - name: foto29
       label: Foto 29
       type: image
@@ -1750,6 +1792,9 @@ content:
     - name: foto32_alt
       label: 'Foto 32: korte beschrijving (voor Google en blinden)'
       type: string
+    - name: foto32_telefoon
+      label: 'Foto 32 op de telefoon (staand). Leeg = de laptopfoto'
+      type: image
     - name: foto33
       label: Foto 33
       type: image
@@ -2181,6 +2226,9 @@ content:
     - name: foto1_alt
       label: 'Foto 1: korte beschrijving (voor Google en blinden)'
       type: string
+    - name: foto1_telefoon
+      label: 'Foto 1 op de telefoon (liggend). Leeg = de laptopfoto'
+      type: image
     - name: kop1
       label: Kop 1
       type: string
@@ -2193,6 +2241,9 @@ content:
     - name: foto2_alt
       label: 'Foto 2: korte beschrijving (voor Google en blinden)'
       type: string
+    - name: foto2_telefoon
+      label: 'Foto 2 op de telefoon (liggend). Leeg = de laptopfoto'
+      type: image
     - name: kop2
       label: Kop 2
       type: string
@@ -2205,6 +2256,9 @@ content:
     - name: foto3_alt
       label: 'Foto 3: korte beschrijving (voor Google en blinden)'
       type: string
+    - name: foto3_telefoon
+      label: 'Foto 3 op de telefoon (liggend). Leeg = de laptopfoto'
+      type: image
     - name: kop3
       label: Kop 3
       type: string
@@ -2217,6 +2271,9 @@ content:
     - name: foto4_alt
       label: 'Foto 4: korte beschrijving (voor Google en blinden)'
       type: string
+    - name: foto4_telefoon
+      label: 'Foto 4 op de telefoon (liggend). Leeg = de laptopfoto'
+      type: image
     - name: kop4
       label: Kop 4
       type: string
@@ -2229,6 +2286,9 @@ content:
     - name: foto5_alt
       label: 'Foto 5: korte beschrijving (voor Google en blinden)'
       type: string
+    - name: foto5_telefoon
+      label: 'Foto 5 op de telefoon (liggend). Leeg = de laptopfoto'
+      type: image
     - name: kop5
       label: Kop 5
       type: string
@@ -2241,6 +2301,9 @@ content:
     - name: foto6_alt
       label: 'Foto 6: korte beschrijving (voor Google en blinden)'
       type: string
+    - name: foto6_telefoon
+      label: 'Foto 6 op de telefoon (liggend). Leeg = de laptopfoto'
+      type: image
     - name: kop6
       label: Kop 6
       type: string
@@ -2257,6 +2320,9 @@ content:
     - name: foto1_alt
       label: 'Foto 1: korte beschrijving (voor Google en blinden)'
       type: string
+    - name: foto1_telefoon
+      label: 'Foto 1 op de telefoon (staand). Leeg = de laptopfoto'
+      type: image
     - name: kopje1
       label: Klein kopje 1
       type: string
