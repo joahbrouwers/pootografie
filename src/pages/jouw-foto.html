@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+
+<html lang="nl">
+<head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0" name="viewport">
+<title>Jouw foto | Pootografie</title>
+<meta content="Bekijk jouw persoonlijke foto van Pootografie." name="description">
+<link href="https://pootografie.nl/jouw-foto.html" rel="canonical">
+<meta content="Jouw foto | Pootografie" property="og:title">
+<meta content="Bekijk jouw persoonlijke foto van Pootografie." property="og:description">
+<meta content="website" property="og:type">
+<meta content="nl_NL" property="og:locale">
+<link href="img/logo-pootografie-embleem.png" rel="icon" type="image/png">
+<link as="font" crossorigin href="fonts/gfs-didot.woff2" rel="preload" type="font/woff2">
+<link href="css/style.css?v={{ v }}" rel="stylesheet">
+<meta content="noindex, nofollow" name="robots">
+<style>
+  .foto-page { padding: clamp(3rem, 7vw, 5rem) 0 0; }
+  .foto-page .eyebrow { margin-bottom: 0.5rem; }
+  .foto-page h1 { margin-bottom: 0.4em; }
+  .foto-page .lead { margin-bottom: 2.5rem; max-width: 600px; margin-inline: auto; }
+
+  .foto-grid {
+    display: grid;
+    gap: 2rem;
+    max-width: 900px;
+    margin-inline: auto;
+  }
+  .foto-grid.multi { grid-template-columns: 1fr 1fr; }
+  @media (max-width: 760px) { .foto-grid.multi { grid-template-columns: 1fr; } }
+
+  .foto-card {
+    border-radius: var(--radius);
+    overflow: hidden;
+    box-shadow: 0 4px 24px rgba(0,0,0,0.10);
+    background: var(--cream-alt);
+  }
+  .foto-card img {
+    width: 100%;
+    height: auto;
+    display: block;
+  }
+  .foto-card-actions {
+    padding: 1rem 1.2rem;
+    display: flex;
+    justify-content: center;
+  }
+  .foto-card-actions .btn { font-size: 0.95rem; padding: 0.6rem 1.4rem; }
+
+  .foto-error {
+    text-align: center;
+    padding: 6rem 1.5rem;
+    color: var(--taupe);
+  }
+  .foto-error h1 { color: var(--text); }
+
+  .foto-next {
+    padding: clamp(3rem, 7vw, 5rem) 0;
+  }
+  .foto-next h2 { margin-bottom: 0.3em; }
+  .foto-next p { max-width: 560px; }
+  .foto-next.center p { margin-inline: auto; }
+
+  .next-options {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1.5rem;
+    max-width: 740px;
+    margin: 2rem auto 0;
+  }
+  .next-option {
+    background: var(--warm-white);
+    border-radius: var(--radius);
+    padding: 2rem 1.5rem;
+    text-align: center;
+    box-shadow: var(--shadow);
+  }
+  .next-option h3 { font-size: clamp(1.2rem, 2vw, 1.45rem); margin-bottom: 0.4em; }
+  .next-option p { font-size: 0.95rem; color: var(--taupe); margin-bottom: 1.2rem; }
+  .next-option .btn { font-size: 0.95rem; }
+  @media (max-width: 760px) {
+    .next-options { grid-template-columns: 1fr; }
+  }
+
+  .foto-cta {
+    padding: clamp(2.5rem, 6vw, 4rem) 0;
+    text-align: center;
+  }
+  .foto-cta h2 { color: var(--warm-white); }
+  .foto-cta p { color: var(--warm-white); max-width: 520px; margin-inline: auto; }
+</style>
+</head>
+<body>
+<a class="skip-link" href="#inhoud">Naar de inhoud</a>
+<header class="site-header">
+<div class="container header-inner">
+<a class="brand" href="index.html"><img alt="Pootografie logo" height="66" src="img/logo-pootografie-embleem.png" width="63"><span>Pootografie</span></a>
+<nav aria-label="Hoofdmenu" class="main-nav" id="hoofdmenu">
+<ul>
+<li><a href="index.html">Home</a></li>
+<li class="has-sub">
+<button aria-controls="submenu-fotografie" aria-expanded="false" class="sub-toggle" type="button">Fotoshoot</button>
+<ul class="sub" id="submenu-fotografie">
+<li><a href="emotionele-hondenfotografie.html">Karakter fotografie</a></li>
+<li><a href="artistieke-hondenfotografie.html">Fine art fotografie</a></li>
+<li><a href="minishoot.html">Minishoot</a></li>
+</ul>
+</li>
+<li><a href="het-project.html">Het project</a></li>
+<li><a href="verhalen.html">Verhalen</a></li>
+<li><a href="shop.html">Shop</a></li>
+<li><a href="over-mij.html">Over mij</a></li>
+<li><a href="contact.html">Contact</a></li>
+<li class="nav-cta"><a class="btn" href="contact.html">Vraag een fotoshoot aan</a></li>
+</ul>
+</nav>
+<a class="btn btn-small header-cta" href="contact.html">Vraag een fotoshoot aan</a>
+<button aria-controls="hoofdmenu" aria-expanded="false" class="nav-toggle" type="button">Menu</button>
+</div>
+</header>
+<main id="inhoud">
+
+<!-- Error state -->
+<section class="foto-error" id="foto-error" style="display:none">
+  <div class="container narrow center">
+    <h1>Pagina niet gevonden</h1>
+    <p>Deze link is niet geldig of de foto is niet meer beschikbaar.</p>
+    <p>Heb je een vraag? <a href="contact.html">Neem contact op</a>.</p>
+  </div>
+</section>
+
+<!-- Photo content (hidden until data loads) -->
+<section class="foto-page" id="foto-content" style="display:none">
+  <div class="container narrow center">
+    <p class="eyebrow">Speciaal voor jou</p>
+    <h1 id="foto-title"></h1>
+    <p class="lead" id="foto-lead"></p>
+  </div>
+  <div class="container">
+    <div class="foto-grid" id="foto-grid"></div>
+  </div>
+</section>
+
+<!-- What you can do next (hidden until data loads) -->
+<section class="foto-next center" id="foto-next" style="display:none">
+  <div class="container narrow">
+    <h2>Geef de foto een mooie plek</h2>
+    <p>Een digitale foto is mooi, maar een afdruk maakt de herinnering nog tastbaarder. Of ben je benieuwd wat Pootografie nog meer kan doen?</p>
+  </div>
+  <div class="container">
+    <div class="next-options">
+      <div class="next-option">
+        <h3>Laat je foto afdrukken</h3>
+        <p>Een professionele print aan de muur of op een mooie plek in huis.</p>
+        <a class="btn" href="prints.html">Bekijk de prints</a>
+      </div>
+      <div class="next-option">
+        <h3>Boek een fotoshoot</h3>
+        <p>Wil je meer foto's van je hond? Bekijk de fotoshoots en kies wat bij jullie past.</p>
+        <a class="btn" href="emotionele-hondenfotografie.html">Bekijk de fotoshoots</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Green closing CTA (hidden until data loads) -->
+<section class="foto-cta section-green" id="foto-cta" style="display:none">
+  <div class="container narrow">
+    <h2>Wil je meer van je hond laten vastleggen?</h2>
+    <p>Boek een fotoshoot en krijg professionele foto's vol karakter en emotie.</p>
+    <div class="actions" style="justify-content:center; margin-top:1.5rem">
+      <a class="btn btn-light" href="contact.html">Vraag een fotoshoot aan</a>
+    </div>
+  </div>
+</section>
+
+</main>
+<footer class="site-footer">
+<div class="container footer-simple">
+<a class="footer-brand" href="index.html"><img alt="Pootografie logo" height="42" loading="lazy" src="img/logo-pootografie-embleem.png" width="40"><span>Pootografie</span></a>
+<ul class="footer-contact">
+<li><a href="mailto:{{ site.email }}">{{ site.email }}</a></li>
+<li><a href="https://www.instagram.com/dogs.across.borders/" rel="noopener"><svg aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" viewBox="0 0 24 24"><rect height="17" rx="5" width="17" x="3.5" y="3.5"></rect><circle cx="12" cy="12" r="4"></circle><circle cx="17.2" cy="6.8" fill="currentColor" r=".6"></circle></svg><span>@dogs.across.borders</span></a></li>
+</ul>
+<p class="footer-legal">&copy; Pootografie &middot; <a href="emotionele-hondenfotografie.html#faq">Veelgestelde vragen</a> &middot; <a href="algemene-voorwaarden.html">Algemene voorwaarden</a> &middot; <a href="privacy.html">Privacy</a></p>
+</div>
+</footer>
+<script defer src="js/main.js?v={{ v }}"></script>
+<script>
+(function () {
+  "use strict";
+
+  var DRIVE_VIEW = "https://drive.google.com/uc?export=view&id=";
+  var DRIVE_DL = "https://drive.google.com/uc?export=download&id=";
+
+  var errorEl = document.getElementById("foto-error");
+  var contentEl = document.getElementById("foto-content");
+  var nextEl = document.getElementById("foto-next");
+  var ctaEl = document.getElementById("foto-cta");
+  var titleEl = document.getElementById("foto-title");
+  var leadEl = document.getElementById("foto-lead");
+  var gridEl = document.getElementById("foto-grid");
+
+  function showError() {
+    errorEl.style.display = "";
+    contentEl.style.display = "none";
+    nextEl.style.display = "none";
+    ctaEl.style.display = "none";
+  }
+
+  function showContent(data) {
+    errorEl.style.display = "none";
+    contentEl.style.display = "";
+    nextEl.style.display = "";
+    ctaEl.style.display = "";
+
+    var naam = data.n || "";
+    var hondNaam = data.h || "";
+    var fotoIds = data.f || "";
+    var ids = (typeof fotoIds === "string" ? fotoIds : String(fotoIds))
+      .split(",").map(function (s) { return s.trim(); }).filter(Boolean);
+
+    if (ids.length === 0) {
+      showError();
+      return;
+    }
+
+    var multi = ids.length > 1;
+    var voornaam = naam.split(" ")[0];
+
+    titleEl.textContent = multi
+      ? "De foto's van " + hondNaam
+      : "De foto van " + hondNaam;
+
+    leadEl.textContent = "Hoi " + voornaam + ", hier " +
+      (multi ? "zijn de foto's" : "is de foto") +
+      " van " + hondNaam + " in de originele kwaliteit. " +
+      "Download " + (multi ? "ze" : "hem") + " gerust, " +
+      (multi ? "ze zijn" : "hij is") + " helemaal voor jou.";
+
+    document.title = (multi ? "De foto's van " : "De foto van ") + hondNaam + " | Pootografie";
+
+    if (multi) {
+      gridEl.classList.add("multi");
+    }
+
+    ids.forEach(function (id, i) {
+      var card = document.createElement("div");
+      card.className = "foto-card";
+
+      var img = document.createElement("img");
+      img.src = DRIVE_VIEW + encodeURIComponent(id);
+      img.alt = "Foto " + (i + 1) + " van " + hondNaam + " door Pootografie";
+      img.loading = i === 0 ? "eager" : "lazy";
+      card.appendChild(img);
+
+      var actions = document.createElement("div");
+      actions.className = "foto-card-actions";
+      var dl = document.createElement("a");
+      dl.className = "btn";
+      dl.href = DRIVE_DL + encodeURIComponent(id);
+      dl.setAttribute("download", "");
+      dl.setAttribute("target", "_blank");
+      dl.setAttribute("rel", "noopener");
+      dl.textContent = multi ? "Download foto " + (i + 1) : "Download jouw foto";
+      actions.appendChild(dl);
+      card.appendChild(actions);
+
+      gridEl.appendChild(card);
+    });
+  }
+
+  function init() {
+    var params = new URLSearchParams(window.location.search);
+    var encoded = params.get("d");
+
+    if (!encoded) {
+      showError();
+      return;
+    }
+
+    try {
+      var json = atob(encoded);
+      var data = JSON.parse(json);
+      if (!data.f) {
+        showError();
+        return;
+      }
+      showContent(data);
+    } catch (e) {
+      showError();
+    }
+  }
+
+  if (document.readyState === "loading") {
+    document.addEventListener("DOMContentLoaded", init);
+  } else {
+    init();
+  }
+})();
+</script>
+</body>
+</html>
