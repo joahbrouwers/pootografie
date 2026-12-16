@@ -1,130 +1,143 @@
 seo:
   titel: Fine art fotografie in Limburg | Pootografie
-  beschrijving: 'Fine art fotografie: unieke hondenportretten waarin licht, compositie en persoonlijkheid samenkomen. Gemaakt om aan de muur te hangen. Fotoshoots in Limburg.'
+  beschrijving: >-
+    Fine art fotografie: unieke hondenportretten waarin licht, compositie en
+    persoonlijkheid samenkomen. Gemaakt om aan de muur te hangen. Fotoshoots in
+    Limburg.
 slideshow_mobiel:
   - foto: /img/fineart-staand-02.jpg
-    beschrijving: 'Bruine hond zit op een boomstronk in het bos, met de zon tussen de bomen'
+    beschrijving: Bruine hond zit op een boomstronk in het bos, met de zon tussen de bomen
   - foto: /img/fineart-staand-01.jpg
-    beschrijving: 'Zwart-bruine hond zit rechtop op zijn achterpoten op een mosheuvel in het bos'
+    beschrijving: >-
+      Zwart-bruine hond zit rechtop op zijn achterpoten op een mosheuvel in het
+      bos
   - foto: /img/fineart-staand-04.jpg
-    beschrijving: 'Bruin-witte hond zit tussen de paarse heide'
+    beschrijving: Bruin-witte hond zit tussen de paarse heide
   - foto: /img/fineart-staand-03.jpg
-    beschrijving: 'Wit-zwarte hond staat in een dennenbos met zacht licht'
+    beschrijving: Wit-zwarte hond staat in een dennenbos met zacht licht
   - foto: /img/fineart-staand-05.jpg
-    beschrijving: 'Berner Sennenhond staat in een groen bos'
+    beschrijving: Berner Sennenhond staat in een groen bos
   - foto: /img/fineart-staand-08.jpg
-    beschrijving: 'Grijze keeshond staat lachend in het gras'
+    beschrijving: Grijze keeshond staat lachend in het gras
   - foto: /img/fineart-staand-06.jpg
-    beschrijving: 'Wit-bruine hond kijkt omhoog in het avondgras'
+    beschrijving: Wit-bruine hond kijkt omhoog in het avondgras
   - foto: /img/fineart-staand-10.jpg
-    beschrijving: 'Lichte golden retriever pup staat op een pad vol herfstbladeren'
+    beschrijving: Lichte golden retriever pup staat op een pad vol herfstbladeren
 blok1:
   foto1: /img/fineart-liggend-01.jpg
-  foto1_alt: 'Zwarte spaniël ligt met zijn kop op het groene mos'
+  foto1_alt: Zwarte spaniël ligt met zijn kop op het groene mos
   foto2: /img/fineart-liggend-07.jpg
-  foto2_alt: 'Berner Sennenhond ligt in de roze heide bij zonsondergang'
+  foto2_alt: Berner Sennenhond ligt in de roze heide bij zonsondergang
   foto3: /img/fineart-liggend-03.jpg
-  foto3_alt: 'Wit-bruine hond ligt in het bos met warm tegenlicht'
+  foto3_alt: Wit-bruine hond ligt in het bos met warm tegenlicht
   foto4: /img/fineart-liggend-06.jpg
-  foto4_alt: 'Grijze hond met een halsband kijkt boven de paarse heide uit'
+  foto4_alt: Grijze hond met een halsband kijkt boven de paarse heide uit
   titel1: Fine art fotografie
-  intro1: Unieke hondenportretten waarin licht, compositie en persoonlijkheid samenkomen.
+  intro1: >-
+    Unieke hondenportretten waarin licht, compositie en persoonlijkheid
+    samenkomen.
   knop1: Vraag deze fotoshoot aan
   knop2: Bekijk het portfolio
 blok2:
   kopje1: De ervaring
   titel1: Kunst met karakter
   foto1: /img/fineart-staand-06.jpg
-  foto1_alt: 'Wit-bruine hond kijkt omhoog in het avondgras'
+  foto1_alt: Wit-bruine hond kijkt omhoog in het avondgras
   foto1_telefoon: /img/fineart-liggend-03.jpg
   kop1: Licht en sfeer
   tekst1: Beelden om in weg te dromen.
   foto2: /img/fineart-staand-02.jpg
-  foto2_alt: 'Bruine hond zit op een boomstronk in het bos, met de zon tussen de bomen'
-  foto2_telefoon: /img/fineart-liggend-04.jpg
+  foto2_alt: Bruine hond zit op een boomstronk in het bos, met de zon tussen de bomen
+  foto2_telefoon: /img/6-1.jpg
   kop2: Compositie
   tekst2: Elk detail op zijn plek.
-  foto3: /img/fineart-staand-08.jpg
-  foto3_alt: 'Grijze keeshond staat lachend in het gras'
+  foto3: /img/fineart-staand-07.jpg
+  foto3_alt: Grijze keeshond staat lachend in het gras
   foto3_telefoon: /img/fineart-liggend-10.jpg
   kop3: Altijd jouw hond
   tekst3: Kunst waarin je hem herkent.
 blok3:
   foto1: /img/fineart-staand-01.jpg
-  foto1_alt: 'Zwart-bruine hond zit rechtop op zijn achterpoten op een mosheuvel in het bos'
+  foto1_alt: >-
+    Zwart-bruine hond zit rechtop op zijn achterpoten op een mosheuvel in het
+    bos
   foto2: /img/fineart-staand-03.jpg
-  foto2_alt: 'Wit-zwarte hond staat in een dennenbos met zacht licht'
+  foto2_alt: Wit-zwarte hond staat in een dennenbos met zacht licht
   foto3: /img/fineart-staand-05.jpg
-  foto3_alt: 'Berner Sennenhond staat in een groen bos'
+  foto3_alt: Berner Sennenhond staat in een groen bos
   foto4: /img/fineart-staand-07.jpg
-  foto4_alt: 'Bruine spaniël staat onder roze bloesembomen'
+  foto4_alt: Bruine spaniël staat onder roze bloesembomen
   foto5: /img/fineart-staand-09.jpg
-  foto5_alt: 'Sheltie ligt op een boomstam in het bos'
+  foto5_alt: Sheltie ligt op een boomstam in het bos
   foto6: /img/fineart-staand-11.jpg
-  foto6_alt: 'Zwart-bruine hond staat in het gras in een mistig bos'
+  foto6_alt: Zwart-bruine hond staat in het gras in een mistig bos
   foto7: /img/fineart-staand-01.jpg
-  foto7_alt: 'Zwart-bruine hond zit rechtop op zijn achterpoten op een mosheuvel in het bos'
+  foto7_alt: >-
+    Zwart-bruine hond zit rechtop op zijn achterpoten op een mosheuvel in het
+    bos
   foto8: /img/fineart-staand-03.jpg
-  foto8_alt: 'Wit-zwarte hond staat in een dennenbos met zacht licht'
+  foto8_alt: Wit-zwarte hond staat in een dennenbos met zacht licht
   foto9: /img/fineart-staand-05.jpg
-  foto9_alt: 'Berner Sennenhond staat in een groen bos'
+  foto9_alt: Berner Sennenhond staat in een groen bos
   foto10: /img/fineart-staand-07.jpg
-  foto10_alt: 'Bruine spaniël staat onder roze bloesembomen'
+  foto10_alt: Bruine spaniël staat onder roze bloesembomen
   foto11: /img/fineart-staand-09.jpg
-  foto11_alt: 'Sheltie ligt op een boomstam in het bos'
+  foto11_alt: Sheltie ligt op een boomstam in het bos
   foto12: /img/fineart-staand-11.jpg
-  foto12_alt: 'Zwart-bruine hond staat in het gras in een mistig bos'
+  foto12_alt: Zwart-bruine hond staat in het gras in een mistig bos
   foto13: /img/fineart-staand-02.jpg
-  foto13_alt: 'Bruine hond zit op een boomstronk in het bos, met de zon tussen de bomen'
+  foto13_alt: Bruine hond zit op een boomstronk in het bos, met de zon tussen de bomen
   foto14: /img/fineart-staand-04.jpg
-  foto14_alt: 'Bruin-witte hond zit tussen de paarse heide'
+  foto14_alt: Bruin-witte hond zit tussen de paarse heide
   foto15: /img/fineart-staand-06.jpg
-  foto15_alt: 'Wit-bruine hond kijkt omhoog in het avondgras'
+  foto15_alt: Wit-bruine hond kijkt omhoog in het avondgras
   foto16: /img/fineart-staand-08.jpg
-  foto16_alt: 'Grijze keeshond staat lachend in het gras'
+  foto16_alt: Grijze keeshond staat lachend in het gras
   foto17: /img/fineart-staand-10.jpg
-  foto17_alt: 'Lichte golden retriever pup staat op een pad vol herfstbladeren'
+  foto17_alt: Lichte golden retriever pup staat op een pad vol herfstbladeren
   foto18: /img/fineart-staand-12.jpg
-  foto18_alt: 'Wit-zwart hondje zit op een bemoste boomstronk'
+  foto18_alt: Wit-zwart hondje zit op een bemoste boomstronk
   foto19: /img/fineart-staand-02.jpg
-  foto19_alt: 'Bruine hond zit op een boomstronk in het bos, met de zon tussen de bomen'
+  foto19_alt: Bruine hond zit op een boomstronk in het bos, met de zon tussen de bomen
   foto20: /img/fineart-staand-04.jpg
-  foto20_alt: 'Bruin-witte hond zit tussen de paarse heide'
+  foto20_alt: Bruin-witte hond zit tussen de paarse heide
   foto21: /img/fineart-staand-06.jpg
-  foto21_alt: 'Wit-bruine hond kijkt omhoog in het avondgras'
+  foto21_alt: Wit-bruine hond kijkt omhoog in het avondgras
   foto22: /img/fineart-staand-08.jpg
-  foto22_alt: 'Grijze keeshond staat lachend in het gras'
+  foto22_alt: Grijze keeshond staat lachend in het gras
   foto23: /img/fineart-staand-10.jpg
-  foto23_alt: 'Lichte golden retriever pup staat op een pad vol herfstbladeren'
+  foto23_alt: Lichte golden retriever pup staat op een pad vol herfstbladeren
   foto24: /img/fineart-staand-12.jpg
-  foto24_alt: 'Wit-zwart hondje zit op een bemoste boomstronk'
+  foto24_alt: Wit-zwart hondje zit op een bemoste boomstronk
   kopje1: Oog voor detail
   titel1: Fine art portretten
   foto25: /img/fineart-liggend-04.jpg
-  foto25_alt: 'Border collie zit op een zandpad tussen de bloeiende heide'
+  foto25_alt: Border collie zit op een zandpad tussen de bloeiende heide
   foto26: /img/fineart-staand-10.jpg
-  foto26_alt: 'Lichte golden retriever pup staat op een pad vol herfstbladeren'
+  foto26_alt: Lichte golden retriever pup staat op een pad vol herfstbladeren
   foto27: /img/fineart-liggend-11.jpg
-  foto27_alt: 'Rood-witte hond ligt op een boomstam in een licht bos'
-  foto28: /img/fineart-liggend-08.jpg
-  foto28_alt: 'Berner Sennenhond staat in het gras met bomen op de achtergrond'
+  foto27_alt: Rood-witte hond ligt op een boomstam in een licht bos
+  foto28: /img/1.jpg
+  foto28_alt: Berner Sennenhond staat in het gras met bomen op de achtergrond
   foto28_telefoon: /img/fineart-staand-03.jpg
   foto29: /img/fineart-staand-08.jpg
-  foto29_alt: 'Grijze keeshond staat lachend in het gras'
+  foto29_alt: Grijze keeshond staat lachend in het gras
   foto30: /img/fineart-staand-05.jpg
-  foto30_alt: 'Berner Sennenhond staat in een groen bos'
+  foto30_alt: Berner Sennenhond staat in een groen bos
   foto31: /img/fineart-liggend-06.jpg
-  foto31_alt: 'Grijze hond met een halsband kijkt boven de paarse heide uit'
+  foto31_alt: Grijze hond met een halsband kijkt boven de paarse heide uit
   foto32: /img/fineart-liggend-09.jpg
-  foto32_alt: 'Sheltie zit op een bemoste boomstronk in het bos'
+  foto32_alt: Sheltie zit op een bemoste boomstronk in het bos
   foto32_telefoon: /img/fineart-staand-11.jpg
   foto33: /img/fineart-liggend-05.jpg
-  foto33_alt: 'Langharige hond zit in het hoge gras met de ondergaande zon achter zich'
-  tekst1: <span class="hint-touch">Tik</span><span class="hint-click">Klik</span> op een foto om te vergroten
+  foto33_alt: Langharige hond zit in het hoge gras met de ondergaande zon achter zich
+  tekst1: >-
+    <span class="hint-touch">Tik</span><span class="hint-click">Klik</span> op
+    een foto om te vergroten
   knop1: Ik wil ook zo'n portret
 blok4:
   foto1: /img/fineart-staand-09.jpg
-  foto1_alt: 'Sheltie ligt op een boomstam in het bos'
+  foto1_alt: Sheltie ligt op een boomstam in het bos
   kopje1: Wat je kunt verwachten
   titel1: Maak er jouw fotoshoot van
   prijs1: Prijs
@@ -162,41 +175,73 @@ blok7:
   titel1: Veelgestelde vragen
   knop_meer: Bekijk alle vragen
   knop_minder: Minder vragen
-  vraag1: 'Is mijn aanvraag bindend?'
-  antwoord1: 'Nee. Na je aanvraag neem ik contact met je op via WhatsApp. Pas na de betaling staat je fotoshoot vast.'
-  vraag2: 'Wat als mijn hond niet kan poseren of stilzitten?'
-  antwoord2: 'Dat hoeft ook niet. Ook zonder poses maak ik mooie portretten van je hond. Je hond bepaalt het tempo en we nemen de tijd die nodig is.'
-  vraag3: 'Herken ik mijn hond er nog in?'
-  antwoord3: 'Ja. Licht en compositie maken er een kunstwerk van, maar het blijft jouw hond, met zijn eigen karakter.'
-  vraag4: 'Is mijn hond welkom, ook als hij onzeker, lastig, oud of ziek is?'
-  antwoord4: 'Ja, bijna altijd. Oude honden zijn extra welkom, zieke honden krijgen voorrang en je mag zoveel honden meenemen als je wilt. Is je hond onzeker of wat lastiger, dan forceer ik niets en kies ik een plek waar hij zich veilig voelt; alleen bij extreme agressie of angst, als het voor mensen of je hond niet veilig is, doe ik het niet.'
-  vraag5: 'Moet ik zelf ook op de foto?'
-  antwoord5: 'Nee. Bij fine art staat meestal alleen je hond op de foto, maar samen kan altijd. Wil je erop, dan bespreken we vooraf wat je aantrekt.'
-  vraag6: 'Moet mijn hond los kunnen lopen of commando''s kennen?'
-  antwoord6: 'Nee, allebei niet. De lijn haal ik uit de foto''s, en commando''s als zit en lig helpen wel, maar zijn geen must.'
-  vraag7: 'Wat is het verschil met de karakter fotoshoot?'
-  antwoord7: 'Bij karakter fotografie gaat het om een persoonlijke kijk op je hond en jullie band, vaak samen op de foto. Fine art draait om licht en compositie: een portret van je hond, gemaakt om aan de muur te hangen.'
-  vraag8: 'Kan ik de foto''s laten afdrukken voor aan de muur?'
-  antwoord8: 'Ja, daar kiezen de meeste mensen fine art voor. Ik help je bij het hele proces en laat je zien wat er mogelijk is en wat bij je huis past. De meeste klanten besteden 500 euro of meer aan hun wanddecoratie, naast de prijs van de fotoshoot.'
-  vraag9: 'Kan ik de kleuren laten aansluiten op mijn huis?'
-  antwoord9: 'Ja. We kiezen samen kleuren die passen bij je interieur. Dit bespreken we van tevoren.'
-  vraag10: 'Waar vindt de fotoshoot plaats?'
-  antwoord10: 'In Nederlands Limburg. Ik heb een paar plekken waar ik vaak fotografeer, maar een eigen idee is altijd welkom.'
-  vraag11: 'Wat als het slecht weer is of mijn hond ziek is?'
-  antwoord11: 'Dan plannen we de fotoshoot opnieuw, op een moment dat het wel goed uitkomt.'
-  vraag12: 'Wat kost een fotoshoot en hoe lang duurt hij?'
-  antwoord12: 'De prijs hoor je van mij via WhatsApp, en je aanvraag is niet bindend. Er is geen tijdslimiet; de meeste fotoshoots duren ongeveer een uur.'
+  vraag1: Is mijn aanvraag bindend?
+  antwoord1: >-
+    Nee. Na je aanvraag neem ik contact met je op via WhatsApp. Pas na de
+    betaling staat je fotoshoot vast.
+  vraag2: Wat als mijn hond niet kan poseren of stilzitten?
+  antwoord2: >-
+    Dat hoeft ook niet. Ook zonder poses maak ik mooie portretten van je hond.
+    Je hond bepaalt het tempo en we nemen de tijd die nodig is.
+  vraag3: Herken ik mijn hond er nog in?
+  antwoord3: >-
+    Ja. Licht en compositie maken er een kunstwerk van, maar het blijft jouw
+    hond, met zijn eigen karakter.
+  vraag4: Is mijn hond welkom, ook als hij onzeker, lastig, oud of ziek is?
+  antwoord4: >-
+    Ja, bijna altijd. Oude honden zijn extra welkom, zieke honden krijgen
+    voorrang en je mag zoveel honden meenemen als je wilt. Is je hond onzeker of
+    wat lastiger, dan forceer ik niets en kies ik een plek waar hij zich veilig
+    voelt; alleen bij extreme agressie of angst, als het voor mensen of je hond
+    niet veilig is, doe ik het niet.
+  vraag5: Moet ik zelf ook op de foto?
+  antwoord5: >-
+    Nee. Bij fine art staat meestal alleen je hond op de foto, maar samen kan
+    altijd. Wil je erop, dan bespreken we vooraf wat je aantrekt.
+  vraag6: Moet mijn hond los kunnen lopen of commando's kennen?
+  antwoord6: >-
+    Nee, allebei niet. De lijn haal ik uit de foto's, en commando's als zit en
+    lig helpen wel, maar zijn geen must.
+  vraag7: Wat is het verschil met de karakter fotoshoot?
+  antwoord7: >-
+    Bij karakter fotografie gaat het om een persoonlijke kijk op je hond en
+    jullie band, vaak samen op de foto. Fine art draait om licht en compositie:
+    een portret van je hond, gemaakt om aan de muur te hangen.
+  vraag8: Kan ik de foto's laten afdrukken voor aan de muur?
+  antwoord8: >-
+    Ja, daar kiezen de meeste mensen fine art voor. Ik help je bij het hele
+    proces en laat je zien wat er mogelijk is en wat bij je huis past. De meeste
+    klanten besteden 500 euro of meer aan hun wanddecoratie, naast de prijs van
+    de fotoshoot.
+  vraag9: Kan ik de kleuren laten aansluiten op mijn huis?
+  antwoord9: >-
+    Ja. We kiezen samen kleuren die passen bij je interieur. Dit bespreken we
+    van tevoren.
+  vraag10: Waar vindt de fotoshoot plaats?
+  antwoord10: >-
+    In Nederlands Limburg. Ik heb een paar plekken waar ik vaak fotografeer,
+    maar een eigen idee is altijd welkom.
+  vraag11: Wat als het slecht weer is of mijn hond ziek is?
+  antwoord11: Dan plannen we de fotoshoot opnieuw, op een moment dat het wel goed uitkomt.
+  vraag12: Wat kost een fotoshoot en hoe lang duurt hij?
+  antwoord12: >-
+    De prijs hoor je van mij via WhatsApp, en je aanvraag is niet bindend. Er is
+    geen tijdslimiet; de meeste fotoshoots duren ongeveer een uur.
   knop1: Staat je vraag er niet bij? Stel hem hier
 blok8:
   foto1: /img/karakter-liggend-01.jpg
-  foto1_alt: 'Zwart-bruine hond ligt met zijn kop op een boomstam in het bos'
+  foto1_alt: Zwart-bruine hond ligt met zijn kop op een boomstam in het bos
   kopje1: Twijfel je?
   titel1: Bekijk ook de karakter fotoshoot
-  tekst1: Een persoonlijke kijk op jouw hond, met aandacht voor karakter, details en connectie. Foto's die je jarenlang blijft bekijken.
+  tekst1: >-
+    Een persoonlijke kijk op jouw hond, met aandacht voor karakter, details en
+    connectie. Foto's die je jarenlang blijft bekijken.
   tekst2: Bekijk karakter
 blok9:
   kopje1: Klaar voor jullie fotoshoot?
   titel1: Laten we het karakter van jouw hond vastleggen
-  tekst1: Een aanvraag is nog geen verplichting. Ik neem persoonlijk contact met je op via WhatsApp.
+  tekst1: >-
+    Een aanvraag is nog geen verplichting. Ik neem persoonlijk contact met je op
+    via WhatsApp.
   knop1: Vraag een fotoshoot aan
   knop2: Stel eerst een vraag
