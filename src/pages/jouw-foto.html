@@ -16,29 +16,45 @@
 <link href="css/style.css?v={{ v }}" rel="stylesheet">
 <meta content="noindex, nofollow" name="robots">
 <style>
-  .foto-page { padding: clamp(3rem, 7vw, 5rem) 0 0; }
+  .foto-page { padding: clamp(3rem, 7vw, 5rem) 0 2.5rem; }
   .foto-page .eyebrow { margin-bottom: 0.5rem; }
   .foto-page h1 { margin-bottom: 0.4em; }
-  .foto-page .lead { margin-bottom: 2.5rem; max-width: 600px; margin-inline: auto; }
 
   .foto-grid {
+    --foto: clamp(280px, calc(100svh - 310px), 760px);
     display: grid;
-    gap: 2rem;
-    max-width: 900px;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 1.5rem;
+    max-width: calc(var(--foto) * 2.35 + 3rem);
     margin-inline: auto;
   }
-  .foto-grid.multi { grid-template-columns: 1fr 1fr; }
-  @media (max-width: 760px) { .foto-grid.multi { grid-template-columns: 1fr; } }
+  .foto-grid.count-1 { grid-template-columns: minmax(0, 1fr); max-width: var(--foto); }
+  .foto-grid.count-2 { grid-template-columns: repeat(2, minmax(0, 1fr)); max-width: calc(var(--foto) * 1.8 + 1.5rem); }
+  @media (min-width: 761px) {
+    .foto-page { padding-top: 1.6rem; }
+    .foto-page .narrow { max-width: 1100px; }
+    .foto-page .eyebrow { margin-bottom: 0.2rem; }
+    .foto-page h1 { font-size: clamp(1.6rem, 2.5vw, 2.2rem); margin-bottom: 0.6em; }
+  }
+  @media (max-width: 760px) {
+    .foto-grid, .foto-grid.count-1, .foto-grid.count-2 { grid-template-columns: minmax(0, 1fr); max-width: 520px; }
+  }
 
   .foto-card {
+    min-width: 0;
     border-radius: var(--radius);
     overflow: hidden;
     box-shadow: 0 4px 24px rgba(0,0,0,0.10);
     background: var(--cream-alt);
   }
-  .foto-card img {
+  .foto-photo {
+    aspect-ratio: 1 / 1;
+    background: var(--cream-alt);
+  }
+  .foto-photo img {
     width: 100%;
-    height: auto;
+    height: 100%;
+    object-fit: cover;
     display: block;
   }
   .foto-card-actions {
@@ -190,8 +206,6 @@
 (function () {
   "use strict";
 
-  var DRIVE_VIEW = "https://lh3.googleusercontent.com/d/";
-  var DRIVE_DL = "https://drive.google.com/uc?export=download&id=";
   var CLOUD = "https://res.cloudinary.com/dppwdohxd/image/upload/";
 
   var errorEl = document.getElementById("foto-error");
@@ -208,27 +222,17 @@
     ctaEl.style.display = "none";
   }
 
-  // Nieuwe links: e = ontmoeting, c = aantal foto's (Cloudinary). Oude links: f = Google Drive-id's.
   function getFotos(data) {
     var fotos = [];
-    if (data.e) {
-      if (!/^[0-9a-f-]{36}$/.test(data.e)) return fotos;
-      for (var n = 1; n <= Math.min(Number(data.c) || 0, 50); n++) {
-        var pad = "pootografie/" + data.e + "/pootografie-" + n;
-        fotos.push({
-          view: CLOUD + "w_1600,c_limit,q_auto,f_auto/" + pad,
-          download: CLOUD + "fl_attachment/" + pad
-        });
-      }
-      return fotos;
-    }
-    return String(data.f || "").split(",").map(function (s) { return s.trim(); }).filter(Boolean)
-      .map(function (id) {
-        return {
-          view: DRIVE_VIEW + encodeURIComponent(id),
-          download: DRIVE_DL + encodeURIComponent(id)
-        };
+    if (!/^[0-9a-f-]{36}$/.test(data.e)) return fotos;
+    for (var n = 1; n <= Math.min(parseInt(data.c, 10) || 0, 50); n++) {
+      var pad = "pootografie/" + data.e + "/pootografie-" + n;
+      fotos.push({
+        view: CLOUD + "w_1600,c_limit,q_auto,f_auto/" + pad,
+        download: CLOUD + "fl_attachment/" + pad
       });
+    }
+    return fotos;
   }
 
   function joinNames(list) {
@@ -269,19 +273,20 @@
 
     document.title = "Jouw foto | Pootografie";
 
-    if (multi) {
-      gridEl.classList.add("multi");
-    }
+    gridEl.classList.add("count-" + Math.min(fotos.length, 3));
 
     fotos.forEach(function (foto, i) {
       var card = document.createElement("div");
       card.className = "foto-card";
 
+      var frame = document.createElement("div");
+      frame.className = "foto-photo";
       var img = document.createElement("img");
       img.src = foto.view;
       img.alt = "Foto " + (i + 1) + " van Pootografie";
       img.loading = i === 0 ? "eager" : "lazy";
-      card.appendChild(img);
+      frame.appendChild(img);
+      card.appendChild(frame);
 
       var actions = document.createElement("div");
       actions.className = "foto-card-actions";
@@ -311,7 +316,7 @@
     try {
       var json = decode(encoded);
       var data = JSON.parse(json);
-      if (!data.f && !data.e) {
+      if (!data.e) {
         showError();
         return;
       }
