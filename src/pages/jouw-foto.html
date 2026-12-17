@@ -377,8 +377,6 @@
       dl.className = "btn";
       dl.href = foto.download;
       dl.setAttribute("download", "");
-      dl.setAttribute("target", "_blank");
-      dl.setAttribute("rel", "noopener");
       dl.addEventListener("click", function () { naDownload(card, i); });
       dl.textContent = multi ? "Download foto " + (i + 1) : "Download jouw foto";
       actions.appendChild(dl);
