@@ -135,7 +135,6 @@
   <div class="container narrow center">
     <p class="eyebrow">Speciaal voor jou</p>
     <h1 id="foto-title"></h1>
-    <p class="lead" id="foto-lead"></p>
   </div>
   <div class="container">
     <div class="foto-grid" id="foto-grid"></div>
@@ -193,13 +192,13 @@
 
   var DRIVE_VIEW = "https://lh3.googleusercontent.com/d/";
   var DRIVE_DL = "https://drive.google.com/uc?export=download&id=";
+  var CLOUD = "https://res.cloudinary.com/dppwdohxd/image/upload/";
 
   var errorEl = document.getElementById("foto-error");
   var contentEl = document.getElementById("foto-content");
   var nextEl = document.getElementById("foto-next");
   var ctaEl = document.getElementById("foto-cta");
   var titleEl = document.getElementById("foto-title");
-  var leadEl = document.getElementById("foto-lead");
   var gridEl = document.getElementById("foto-grid");
 
   function showError() {
@@ -209,6 +208,44 @@
     ctaEl.style.display = "none";
   }
 
+  // Nieuwe links: e = ontmoeting, c = aantal foto's (Cloudinary). Oude links: f = Google Drive-id's.
+  function getFotos(data) {
+    var fotos = [];
+    if (data.e) {
+      if (!/^[0-9a-f-]{36}$/.test(data.e)) return fotos;
+      for (var n = 1; n <= Math.min(Number(data.c) || 0, 50); n++) {
+        var pad = "pootografie/" + data.e + "/pootografie-" + n;
+        fotos.push({
+          view: CLOUD + "w_1600,c_limit,q_auto,f_auto/" + pad,
+          download: CLOUD + "fl_attachment/" + pad
+        });
+      }
+      return fotos;
+    }
+    return String(data.f || "").split(",").map(function (s) { return s.trim(); }).filter(Boolean)
+      .map(function (id) {
+        return {
+          view: DRIVE_VIEW + encodeURIComponent(id),
+          download: DRIVE_DL + encodeURIComponent(id)
+        };
+      });
+  }
+
+  function joinNames(list) {
+    var names = list.filter(Boolean).map(String);
+    if (names.length <= 1) return names.join("");
+    return names.slice(0, -1).join(", ") + " & " + names[names.length - 1];
+  }
+
+  function decode(encoded) {
+    var bin = atob(encoded.replace(/-/g, "+").replace(/_/g, "/").replace(/ /g, "+"));
+    try {
+      return decodeURIComponent(escape(bin)); // UTF-8, zodat namen als Zoë kloppen
+    } catch (e) {
+      return bin;
+    }
+  }
+
   function showContent(data) {
     errorEl.style.display = "none";
     contentEl.style.display = "";
@@ -216,42 +253,33 @@
     ctaEl.style.display = "";
 
     var naam = data.n || "";
-    var hondNaam = data.h || "";
-    var fotoIds = data.f || "";
-    var ids = (typeof fotoIds === "string" ? fotoIds : String(fotoIds))
-      .split(",").map(function (s) { return s.trim(); }).filter(Boolean);
+    var namen = joinNames(Array.isArray(data.h) ? data.h : [data.h]);
+    var fotos = getFotos(data);
 
-    if (ids.length === 0) {
+    if (fotos.length === 0) {
       showError();
       return;
     }
 
-    var multi = ids.length > 1;
-    var voornaam = naam.split(" ")[0];
+    var multi = fotos.length > 1;
+    var fotoTekst = multi ? "de foto's" : "de foto";
 
-    titleEl.textContent = multi
-      ? "De foto's van " + hondNaam
-      : "De foto van " + hondNaam;
+    titleEl.textContent = "Hoi " + naam + ", hier kun je " + fotoTekst +
+      (namen ? " van " + namen : "") + " downloaden.";
 
-    leadEl.textContent = "Hoi " + voornaam + ", hier " +
-      (multi ? "zijn de foto's" : "is de foto") +
-      " van " + hondNaam + " in de originele kwaliteit. " +
-      "Download " + (multi ? "ze" : "hem") + " gerust, " +
-      (multi ? "ze zijn" : "hij is") + " helemaal voor jou.";
-
-    document.title = (multi ? "De foto's van " : "De foto van ") + hondNaam + " | Pootografie";
+    document.title = "Jouw foto | Pootografie";
 
     if (multi) {
       gridEl.classList.add("multi");
     }
 
-    ids.forEach(function (id, i) {
+    fotos.forEach(function (foto, i) {
       var card = document.createElement("div");
       card.className = "foto-card";
 
       var img = document.createElement("img");
-      img.src = DRIVE_VIEW + encodeURIComponent(id);
-      img.alt = "Foto " + (i + 1) + " van " + hondNaam + " door Pootografie";
+      img.src = foto.view;
+      img.alt = "Foto " + (i + 1) + " van Pootografie";
       img.loading = i === 0 ? "eager" : "lazy";
       card.appendChild(img);
 
@@ -259,7 +287,7 @@
       actions.className = "foto-card-actions";
       var dl = document.createElement("a");
       dl.className = "btn";
-      dl.href = DRIVE_DL + encodeURIComponent(id);
+      dl.href = foto.download;
       dl.setAttribute("download", "");
       dl.setAttribute("target", "_blank");
       dl.setAttribute("rel", "noopener");
@@ -281,9 +309,9 @@
     }
 
     try {
-      var json = atob(encoded);
+      var json = decode(encoded);
       var data = JSON.parse(json);
-      if (!data.f) {
+      if (!data.f && !data.e) {
         showError();
         return;
       }
