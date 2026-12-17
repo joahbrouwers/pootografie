@@ -1,3 +1,58 @@
 seo:
   titel: Jouw foto | Pootografie
   beschrijving: Bekijk jouw persoonlijke foto van Pootografie.
+download:
+  kopje: Speciaal voor jou
+  foto_joah: /img/joah-hurkt-met-hond.jpg
+  groet: Leuk dat ik {namen} op de foto mocht zetten!
+  zin_een: Deze foto is van jou, zonder voorwaarden. Groetjes, Joah
+  zin_meer: Deze foto's zijn van jou, zonder voorwaarden. Groetjes, Joah
+  na_download: Gelukt? Dan staat de foto in je downloads.
+  link_print: Zie hoe hij aan de muur staat
+print:
+  kopje: Als print
+  titel: '{namen} aan de muur'
+  tekst: Op je telefoon raakt een foto al snel kwijt tussen de rest. Aan de muur zie je hem elke dag.
+  kies_foto: Kies een foto
+  kies_maat: Kies een maat
+  maten: []
+  uitleg_zonder_prijs: Stuur me een appje, dan kijken we samen welke maat bij je past. Je weet de prijs voordat je iets betaalt.
+  knop_zonder_prijs: Vraag naar een print
+  uitleg_met_prijs: Stuur me je keuze, dan regelen we samen de rest.
+  knop_met_prijs: Bestel deze print via WhatsApp
+  mail: Liever mailen?
+minishoot:
+  kopje: Winterse minishoot
+  titel: Boek een winterse minishoot met {namen}
+  tekst: Veel mensen denken dat je in de winter geen mooie foto's kunt maken. Juist wel! In het naaldbos is het mos dan nog steeds groen.
+  knop: Boek een winterse minishoot
+  link: Bekijk de minishoot
+  fotos_laptop:
+  - foto: /img/mini-sheltie-mosstronk-1920.jpg
+    beschrijving: Driekleurige sheltie zit op een bemoste boomstronk in het bos
+  - foto: /img/mini-cocker-sprong-1920.jpg
+    beschrijving: Bruine cocker spaniel springt over een boomstam in een dennenbos
+  - foto: /img/mini-sheltie-boomstam-1920.jpg
+    beschrijving: Sheltie leunt met zijn voorpoten op een boomstam tussen de naaldbomen
+  fotos_mobiel:
+  - foto: /img/mini-hond-mos-staand.jpg
+    beschrijving: Zwart-bruine hond staat op zijn achterpoten op een mosheuveltje in het bos
+  - foto: /img/mini-chihuahua-mosstronk.jpg
+    beschrijving: Wit-zwart hondje zit op een bemoste boomstronk in het bos
+  - foto: /img/mini-hond-boomstam-dennen.jpg
+    beschrijving: Sheltie leunt op een boomstam tussen de dennen
+  - foto: /img/mini-hond-mist-mos.jpg
+    beschrijving: Zwart-bruine hond staat op het mos in een mistig bos
+  kop1: € 88
+  punt1: Je betaalt pas als we alles hebben besproken.
+  kop2: 3 digitale foto's
+  punt2: Die krijg je als bestand.
+  kop3: Ongeveer een uur
+  punt3: Er is geen tijdslimiet.
+  kop4: Nederlands Limburg
+  punt4: In een naaldbos met veel mos.
+  review: Ben enorm blij met het resultaat en heb inmiddels al foto's laten uitvergroten.
+  review_naam: Miriam, na een fotoshoot met haar vier honden
+  review_foto: /img/review-miriam.jpg
+  review_foto_alt: Twee Australian Shepherds liggen tegen elkaar aan, met herfstkleuren op de achtergrond
+  andere: Liever een andere fotoshoot?

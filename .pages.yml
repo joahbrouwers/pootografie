@@ -3266,6 +3266,171 @@ content:
     - name: inhoud1
       label: Inhoud
       type: rich-text
+- name: jouw-foto
+  label: 'Jouw foto (persoonlijke klantpagina)'
+  type: file
+  path: content/pages/jouw-foto.yml
+  fields:
+  - name: seo
+    label: 'Google'
+    type: object
+    fields:
+    - name: titel
+      label: 'Titel'
+      type: string
+    - name: beschrijving
+      label: 'Beschrijving'
+      type: string
+  - name: download
+    label: 'Blok 1: Foto en download'
+    type: object
+    fields:
+    - name: kopje
+      label: 'Klein kopje'
+      type: string
+    - name: foto_joah
+      label: 'Foto van Joah'
+      type: image
+    - name: groet
+      label: 'Persoonlijke zin ({namen} wordt de naam van de hond)'
+      type: string
+    - name: zin_een
+      label: 'Zin onder de foto (1 foto)'
+      type: string
+    - name: zin_meer
+      label: 'Zin onder de foto''s (meer foto''s)'
+      type: string
+    - name: na_download
+      label: 'Zin na het downloaden'
+      type: string
+    - name: link_print
+      label: 'Link naar de print, na het downloaden'
+      type: string
+  - name: print
+    label: 'Blok 2: Print'
+    type: object
+    fields:
+    - name: kopje
+      label: 'Klein kopje'
+      type: string
+    - name: titel
+      label: 'Titel ({namen} wordt de naam van de hond)'
+      type: string
+    - name: tekst
+      label: 'Tekst'
+      type: text
+    - name: kies_foto
+      label: 'Kopje: kies een foto'
+      type: string
+    - name: kies_maat
+      label: 'Kopje: kies een maat'
+      type: string
+    - name: maten
+      label: 'Maten en prijzen (leeg = klanten vragen de prijs)'
+      type: object
+      list: true
+      fields:
+      - name: maat
+        label: 'Maat, bijvoorbeeld 30 x 45 cm'
+        type: string
+      - name: prijs
+        label: 'Prijs, bijvoorbeeld € 40'
+        type: string
+    - name: uitleg_zonder_prijs
+      label: 'Uitleg zolang er geen maten zijn'
+      type: text
+    - name: knop_zonder_prijs
+      label: 'Knop zolang er geen maten zijn'
+      type: string
+    - name: uitleg_met_prijs
+      label: 'Uitleg als er maten zijn'
+      type: text
+    - name: knop_met_prijs
+      label: 'Knop als er maten zijn'
+      type: string
+    - name: mail
+      label: 'Link om te mailen'
+      type: string
+  - name: minishoot
+    label: 'Blok 3: Minishoot'
+    type: object
+    fields:
+    - name: kopje
+      label: 'Klein kopje'
+      type: string
+    - name: titel
+      label: 'Titel ({namen} wordt de naam van de hond)'
+      type: string
+    - name: tekst
+      label: 'Tekst'
+      type: text
+    - name: knop
+      label: 'Knop'
+      type: string
+    - name: link
+      label: 'Link'
+      type: string
+    - name: fotos_laptop
+      label: 'Slideshow op de computer'
+      type: object
+      list: true
+      fields:
+      - name: foto
+        label: Foto
+        type: image
+      - name: beschrijving
+        label: Beschrijving
+        type: string
+    - name: fotos_mobiel
+      label: 'Slideshow op telefoon en iPad'
+      type: object
+      list: true
+      fields:
+      - name: foto
+        label: Foto
+        type: image
+      - name: beschrijving
+        label: Beschrijving
+        type: string
+    - name: kop1
+      label: 'Punt 1: kop'
+      type: string
+    - name: punt1
+      label: 'Punt 1: tekst'
+      type: string
+    - name: kop2
+      label: 'Punt 2: kop'
+      type: string
+    - name: punt2
+      label: 'Punt 2: tekst'
+      type: string
+    - name: kop3
+      label: 'Punt 3: kop'
+      type: string
+    - name: punt3
+      label: 'Punt 3: tekst'
+      type: string
+    - name: kop4
+      label: 'Punt 4: kop'
+      type: string
+    - name: punt4
+      label: 'Punt 4: tekst'
+      type: string
+    - name: review
+      label: 'Review (letterlijk)'
+      type: text
+    - name: review_naam
+      label: 'Naam bij de review'
+      type: string
+    - name: review_foto
+      label: 'Foto bij de review'
+      type: image
+    - name: review_foto_alt
+      label: 'Beschrijving van die foto'
+      type: string
+    - name: andere
+      label: 'Zin voor de andere fotoshoots'
+      type: string
 - name: site
   label: Algemeen (e-mailadres)
   type: file
