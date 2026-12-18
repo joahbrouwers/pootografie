@@ -274,7 +274,7 @@
       <p>{{ c.print.uitleg_zonder_prijs|e }}</p>
 {% endif %}
       <div class="actions">
-        <a class="btn" href="contact.html" id="print-app" rel="noopener" target="_blank">{% if c.print.maten %}{{ c.print.knop_met_prijs|e }}{% else %}{{ c.print.knop_zonder_prijs|e }}{% endif %}</a>
+        <a class="btn" href="contact.html" id="print-app">{% if c.print.maten %}{{ c.print.knop_met_prijs|e }}{% else %}{{ c.print.knop_zonder_prijs|e }}{% endif %}</a>
         <a class="text-link" href="mailto:{{ site.email }}" id="print-mail">{{ c.print.mail|e }}</a>
       </div>
     </div>
@@ -299,7 +299,7 @@
 <h2 data-namen>{{ c.minishoot.titel|e }}</h2>
 <p class="lead" data-namen>{{ c.minishoot.tekst|e }}</p>
 <div class="actions">
-<a class="btn" href="contact.html?onderwerp=minishoot" id="mini-app" rel="noopener" target="_blank">{{ c.minishoot.knop|e }}</a>
+<a class="btn" href="contact.html?onderwerp=minishoot" id="mini-app">{{ c.minishoot.knop|e }}</a>
 <a class="text-link" href="minishoot.html">{{ c.minishoot.link|e }}</a>
 </div>
 </div>
@@ -312,7 +312,7 @@
       <li class="beweeg" style="--i:2"><span class="plan-icon"><svg aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"></circle><path d="M12 7.5V12l3 2"></path></svg></span><div><h3>{{ c.minishoot.kop3|e }}</h3><p>{{ c.minishoot.punt3|e }}</p></div></li>
       <li class="beweeg" style="--i:3"><span class="plan-icon"><svg aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" viewBox="0 0 24 24"><path d="M12 21s-6.5-6-6.5-11a6.5 6.5 0 0 1 13 0c0 5-6.5 11-6.5 11z"></path><circle cx="12" cy="10" r="2.3"></circle></svg></span><div><h3>{{ c.minishoot.kop4|e }}</h3><p>{{ c.minishoot.punt4|e }}</p></div></li>
     </ul>
-    <div class="actions mini-actie"><a class="btn" href="contact.html?onderwerp=minishoot" id="mini-app2" rel="noopener" target="_blank">{{ c.minishoot.knop|e }}</a></div>
+    <div class="actions mini-actie"><a class="btn" href="contact.html?onderwerp=minishoot" id="mini-app2">{{ c.minishoot.knop|e }}</a></div>
   </div>
 </section>
 </div>
@@ -411,7 +411,6 @@
 
   var errorEl = document.getElementById("foto-error");
   var contentEl = document.getElementById("foto-content");
-  var WHATSAPP = "https://wa.me/31643293809?text=";
   var MAIL = "mailto:{{ site.email }}?subject=";
   var printEl = document.getElementById("print");
   var miniEl = document.getElementById("minishoot");
@@ -568,14 +567,9 @@
       var kenmerk = "\n\n(foto " + (gekozen + 1) + ", kenmerk " + data.e + ")";
       var print = "Hoi Joah! Ik wil graag een print van de foto" + vanWie +
         (maat ? ", in de maat " + maat.value : "") + "." + groet + kenmerk;
-      var mini = "Hoi Joah! Ik wil graag een winterse minishoot boeken" + (namen ? " met " + namen : "") + "." +
-        groet + "\n\n(via mijn fotopagina, kenmerk " + data.e + ")";
       if (printEl) {
-        document.getElementById("print-app").href = WHATSAPP + encodeURIComponent(print);
         document.getElementById("print-mail").href = MAIL + encodeURIComponent("Print" + vanWie) + "&body=" + encodeURIComponent(print);
       }
-      document.getElementById("mini-app").href = WHATSAPP + encodeURIComponent(mini);
-      document.getElementById("mini-app2").href = WHATSAPP + encodeURIComponent(mini);
     }
 
     if (!printEl) {
