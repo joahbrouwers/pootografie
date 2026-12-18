@@ -33,4 +33,4 @@ blok3:
   bezig: Je aanvraag wordt verstuurd...
   mislukt: Het versturen is niet gelukt. Probeer het nog een keer, of stuur me een appje.
   klaar_titel: Bedankt {voornaam}, je aanvraag is binnen!
-  klaar_tekst: Je krijgt zo een bevestiging per e-mail. Ik neem binnen 24 uur contact met je op via WhatsApp.
+  klaar_tekst: Je krijgt zo een bevestiging per e-mail. Zie je hem niet? Kijk dan even in je spam. Ik neem binnen 24 uur contact met je op via WhatsApp.
