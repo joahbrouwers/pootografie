@@ -507,7 +507,7 @@
   var form = document.getElementById("aanvraagformulier");
   if (!form) return;
 
-  var EMAIL = "info@pootografie.nl";
+  var EMAIL = "contact@pootografie.nl";
   var status = document.getElementById("form-status");
 
   function setStatus(text, type) {
