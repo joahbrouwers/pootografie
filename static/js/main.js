@@ -509,7 +509,8 @@
         navigator.share({ title: "Het project | Pootografie", text: text, url: url }).catch(function () {});
         return;
       }
-      var done = function () { if (status) status.textContent = "De link is gekopieerd. Plak hem waar je maar wilt. Dank je wel!"; };
+      var msg = btn.getAttribute("data-share-msg") || "De link is gekopieerd. Plak hem waar je maar wilt. Dank je wel!";
+      var done = function () { if (status) status.textContent = msg; };
       if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(url).then(done, function () { if (status) status.textContent = url; });
       else if (status) status.textContent = url;
     });

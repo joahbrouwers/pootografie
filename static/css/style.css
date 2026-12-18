@@ -2359,3 +2359,10 @@ input.is-filled { background-color: rgba(80, 122, 74, 0.07); transition: backgro
   .packages { grid-template-columns: 1fr; gap: 2.2rem; }
   .package--featured .package-price { font-size: 2.8rem; }
 }
+
+/* ===== 18 dec 2026: nieuwe projectfoto's zijn staand; op de telefoon blijven de zes tegels bij
+   "Wat ik probeer vast te leggen" daarom staand (4:5) in plaats van liggend ===== */
+@media (max-width: 760px) {
+  .capture-grid .feel-card { aspect-ratio: 4 / 5; }
+}
+

@@ -2412,10 +2412,10 @@ content:
       label: Tekst 4
       type: rich-text
     - name: knop3
-      label: Knoptekst 3
+      label: 'Knop: delen op Instagram (telefoon: deelmenu, computer: link kopiëren)'
       type: string
     - name: knop4
-      label: Knoptekst 4
+      label: 'Knop: delen op Facebook'
       type: string
   - name: blok8
     label: 'Blok 8: Volg het project'
