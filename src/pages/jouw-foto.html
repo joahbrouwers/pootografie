@@ -71,14 +71,21 @@
   }
   .foto-error h1 { color: var(--text); }
 
-  .foto-na { padding: 0 1.2rem 1.1rem; margin: 0; text-align: center; font-size: 0.95rem; }
-  .foto-na p { margin: 0 0 .7rem; }
 
-  main > section.foto-page { position: relative; overflow: hidden; overflow: clip; isolation: isolate; background: #1d2119; color: var(--white); padding-bottom: clamp(2rem, 4vw, 3rem); }
-  .foto-bg { position: absolute; inset: -60px; z-index: -1; width: calc(100% + 120px); height: calc(100% + 120px); max-width: none; object-fit: cover; filter: blur(28px) brightness(.42) saturate(1.1); }
-  .foto-page .eyebrow { color: var(--warm-white); }
-  .foto-page h1 { color: var(--white); text-shadow: 0 2px 18px rgba(0, 0, 0, .35); }
-  .foto-page .foto-card { background: var(--warm-white); color: var(--text); box-shadow: 0 14px 40px rgba(0, 0, 0, .35); }
+  main > section.foto-page {
+    position: relative; overflow: hidden; overflow: clip; isolation: isolate;
+    color: var(--text); padding-bottom: clamp(2rem, 4vw, 3rem);
+    background:
+      radial-gradient(ellipse 60% 55% at 50% 0%, rgba(80, 122, 74, .16), rgba(80, 122, 74, 0) 70%),
+      radial-gradient(ellipse 45% 40% at 100% 100%, rgba(127, 102, 79, .12), rgba(127, 102, 79, 0) 70%),
+      linear-gradient(var(--warm-white), var(--cream));
+  }
+  .foto-page .eyebrow { display: inline-flex; align-items: center; gap: .8rem; color: var(--sage); }
+  .foto-page .eyebrow::before, .foto-page .eyebrow::after { content: ""; width: 2.2rem; height: 1px; background: currentColor; opacity: .6; }
+  .foto-page h1 { color: var(--text); text-wrap: balance; }
+  .foto-page .foto-card { background: var(--white); color: var(--text); padding: clamp(8px, 1vw, 12px) clamp(8px, 1vw, 12px) 0; box-shadow: 0 2px 4px rgba(0, 0, 0, .06), 0 18px 44px rgba(10, 10, 10, .14); }
+  .foto-page .foto-photo { border-radius: calc(var(--radius) - 2px); }
+  .foto-page .groet-foto { border-color: var(--white); box-shadow: 0 6px 18px rgba(0, 0, 0, .12); }
   .foto-photo { overflow: hidden; }
   .foto-photo img { transition: transform .9s var(--ease-out); }
   @media (hover: hover) { .foto-card:hover .foto-photo img { transform: scale(1.04); } }
@@ -94,9 +101,11 @@
   .honden .marquee img { height: clamp(150px, 15vw, 210px); }
   @media (prefers-reduced-motion: reduce) { .honden .marquee-track span[aria-hidden="true"] { display: none; } }
 
-  .na-muur { display: flex; align-items: center; gap: 1rem; text-align: left; padding: .7rem; border-radius: var(--radius); background: linear-gradient(#CFC7B5, #B9AF9B); color: var(--text); text-decoration: none; }
-  .na-muur img { flex: none; width: auto; height: auto; max-width: 110px; max-height: 92px; padding: 4px; background: var(--white); border: 4px solid #2B241D; box-shadow: 0 8px 14px rgba(0, 0, 0, .3); }
-  .na-muur span { font-family: var(--font-display); font-size: 1.15rem; line-height: 1.3; text-decoration: underline; text-underline-offset: 3px; }
+  .na-download { padding: clamp(1.8rem, 4vw, 2.6rem) 0; text-align: center; scroll-margin-top: var(--header-h); }
+  .na-download .na-kop { font-family: var(--font-display); font-size: clamp(1.4rem, 2.6vw, 1.9rem); line-height: 1.25; margin: 0 0 .35rem; }
+  .na-download p { margin: 0; }
+  .na-download[hidden] { display: none; }
+  .na-download p + p { color: var(--taupe); }
 
   #print { scroll-margin-top: calc(var(--header-h) - 1px); }
   .print-sectie { padding: clamp(3rem, 6vw, 5rem) 0; --muur: 440px; }
@@ -140,7 +149,6 @@
   #minishoot { scroll-margin-top: calc(var(--header-h) - 1px); }
   .mini-actie { justify-content: center; margin-top: 2rem; }
   .offer-prijs { font-family: var(--font-display); font-size: 1.2rem; margin: -.2rem 0 1rem; }
-  .na-shoot img { border: 0; padding: 0; width: 72px; height: 72px; max-width: none; max-height: none; object-fit: cover; border-radius: var(--radius); box-shadow: none; }
 
   @media (min-width: 761px) {
     .print-sectie { padding: 1.8rem 0; --muur: clamp(340px, calc(100svh - var(--header-h) - 5rem), 480px); }
@@ -152,7 +160,6 @@
     .print-rij h2 { font-size: clamp(1.6rem, 2.5vw, 2.1rem); }
     .print-rij .keuze img { width: 56px; height: 56px; }
     .foto-grid { align-items: start; }
-    .count-3 .na-muur { flex-direction: column; text-align: center; gap: .6rem; }
   }
 
   .project-blok .project-collage img { aspect-ratio: 4 / 5; }
@@ -176,9 +183,9 @@
     .beweeg.in { opacity: 1; transform: none; }
     .lijst { opacity: 0; }
     .lijst.in { opacity: 1; animation: ophangen 1.5s var(--ease-out) both; }
-    .foto-bg { animation: zweef 24s ease-in-out infinite alternate; }
     @keyframes ophangen { 0% { opacity: 0; transform: translateY(-34px) rotate(-5deg); } 45% { opacity: 1; transform: rotate(2.4deg); } 70% { transform: rotate(-1.1deg); } 100% { transform: none; } }
-    @keyframes zweef { from { transform: scale(1); } to { transform: scale(1.14); } }
+    .na-download.toon { animation: verschijn .8s var(--ease-out) both; }
+    @keyframes verschijn { from { opacity: 0; transform: translateY(14px); } to { opacity: 1; transform: none; } }
   }
 </style>
 </head>
@@ -223,7 +230,6 @@
 
 <!-- Photo content (hidden until data loads) -->
 <section class="foto-page" id="foto-content" style="display:none">
-  <img alt="" class="foto-bg" id="foto-bg">
   <div class="container narrow center">
     <p class="eyebrow">{{ c.download.kopje|e }}</p>
     <h1 id="foto-title"></h1>
@@ -231,7 +237,7 @@
   <div class="container">
     <div class="foto-grid" id="foto-grid"></div>
   </div>
-{% if c.download.honden %}
+{% if c.toon_honden and c.download.honden %}
   <div class="honden">
     <p class="honden-kop">{{ c.download.honden_kop|e }}</p>
     <div class="marquee"><div class="marquee-track">
@@ -277,6 +283,10 @@
 {% endif %}
 
 <div id="minishoot" style="display:none">
+<div class="container narrow na-download" hidden id="na-download" role="status">
+  <p class="na-kop">{{ c.download.na_download|e }}</p>
+  <p>{{ c.download.na_download_shoot|e }}</p>
+</div>
 <section class="shoot-hero mini-hero">
 <div aria-label="Foto's uit het naaldbos" aria-roledescription="slideshow" class="shoot-slides slides-desktop">
 {% for f in c.minishoot.fotos_laptop %}<figure aria-label="{{ loop.index }} van {{ c.minishoot.fotos_laptop|length }}" aria-roledescription="dia" class="slide{% if loop.first %} is-active{% endif %}"{% if not loop.first %} aria-hidden="true"{% endif %} style="--pos:50% 55%"><img {{ img(f.foto) }} sizes="100vw" alt="{{ f.beschrijving|e }}" loading="lazy"></figure>
@@ -493,7 +503,7 @@
       dl.className = "btn";
       dl.href = foto.download;
       dl.setAttribute("download", "");
-      dl.addEventListener("click", function () { naDownload(card, i, foto, namen); });
+      dl.addEventListener("click", function () { naDownload(i); });
       dl.textContent = multi ? "Download foto " + (i + 1) : "Download jouw foto";
       actions.appendChild(dl);
       card.appendChild(actions);
@@ -503,7 +513,6 @@
 
     var eigen = document.getElementById("foto-eigen");
     eigen.textContent = eigen.getAttribute(multi ? "data-meer" : "data-een");
-    document.getElementById("foto-bg").src = fotos[0].view;
     var projectEigen = document.getElementById("project-eigen");
     if (projectEigen) {
       projectEigen.src = fotos[0].view;
@@ -528,35 +537,18 @@
   var gekozen = 0;
   var kiesFoto = function () {};
 
-  function naDownload(card, i, foto, namen) {
+  function naDownload(i) {
     kiesFoto(i);
-    if (card.querySelector(".foto-na")) return;
-    var blok = document.createElement("div");
-    blok.className = "foto-na";
-    blok.setAttribute("role", "status");
-    var p = document.createElement("p");
-    p.textContent = {{ (c.download.na_download or "")|tojson }};
-    var a = document.createElement("a");
-    var klein = document.createElement("img");
-    klein.alt = "";
-    var tekst = document.createElement("span");
-    if (printEl) {
-      a.className = "na-muur";
-      a.href = "#print";
-      a.addEventListener("click", function () { kiesFoto(i); });
-      klein.src = foto.view;
-      tekst.textContent = {{ (c.download.link_print or "")|tojson }}.split("{namen}").join(namen || "je hond");
-    } else {
-      a.className = "na-muur na-shoot";
-      a.href = "#minishoot";
-      klein.src = {{ ((c.minishoot.fotos_mobiel or [{}])[0].foto or "")|tojson }};
-      tekst.textContent = {{ (c.download.link_shoot or "")|tojson }}.split("{namen}").join(namen || "je hond");
+    var blok = document.getElementById("na-download");
+    if (!blok) return;
+    if (blok.hidden) {
+      blok.hidden = false;
+      blok.classList.add("toon");
     }
-    a.appendChild(klein);
-    a.appendChild(tekst);
-    blok.appendChild(p);
-    blok.appendChild(a);
-    card.appendChild(blok);
+    var rustig = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    setTimeout(function () {
+      blok.scrollIntoView({ behavior: rustig ? "auto" : "smooth", block: "start" });
+    }, 150);
   }
 
   function vulVerkoop(data, naam, namen, fotos) {

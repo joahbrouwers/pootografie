@@ -3357,7 +3357,10 @@ content:
     label: 'Print-blok tonen (aanvinken = het print-blok staat weer op de pagina)'
     type: boolean
   - name: toon_project
-    label: 'Project-blok tonen (aanvinken = het project-blok staat weer op de pagina)'
+      label: 'Project-blok tonen (aanvinken = het project-blok staat weer op de pagina)'
+    type: boolean
+  - name: toon_honden
+    label: 'Strook "Deze honden heb ik ook gefotografeerd" tonen (aanvinken = de strook staat weer op de pagina)'
     type: boolean
   - name: seo
     label: 'Google'
@@ -3389,19 +3392,16 @@ content:
       label: 'Zin onder de foto''s (meer foto''s)'
       type: string
     - name: na_download
-      label: 'Zin na het downloaden'
+      label: 'Na het downloaden, boven de minishoot: grote zin'
       type: string
-    - name: link_print
-      label: 'Tekst bij het lijstje na het downloaden, alleen als het print-blok aan staat ({namen} wordt de naam van de hond)'
-      type: string
-    - name: link_shoot
-      label: 'Link naar de minishoot na het downloaden ({namen} wordt de naam van de hond)'
+    - name: na_download_shoot
+      label: 'Na het downloaden, boven de minishoot: zin eronder'
       type: string
     - name: honden_kop
-      label: 'Zin boven de strook met andere honden'
+      label: 'Zin boven de strook met andere honden (uit, zie vinkje bovenaan)'
       type: string
     - name: honden
-      label: 'Strook met andere honden'
+      label: 'Strook met andere honden (uit, zie vinkje bovenaan)'
       type: object
       list: true
       fields:

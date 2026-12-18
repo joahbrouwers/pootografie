@@ -3,6 +3,7 @@ seo:
   beschrijving: Bekijk jouw persoonlijke foto van Pootografie.
 toon_print: false
 toon_project: false
+toon_honden: false
 download:
   kopje: Speciaal voor jou
   foto_joah: /img/joah-portret.jpg
@@ -10,8 +11,7 @@ download:
   zin_een: Deze foto is van jou, zonder voorwaarden. Groetjes, Joah
   zin_meer: Deze foto's zijn van jou, zonder voorwaarden. Groetjes, Joah
   na_download: Gelukt? Dan staat de foto in je downloads.
-  link_print: Zo staat {namen} aan de muur
-  link_shoot: Ook een fotoshoot met {namen}? Bekijk de minishoot
+  na_download_shoot: Veel mensen boeken daarna een fotoshoot met hun hond.
   honden_kop: Deze honden heb ik ook gefotografeerd
   honden:
   - foto: /img/project-keeshonden.jpg
