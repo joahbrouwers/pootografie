@@ -3128,6 +3128,55 @@ content:
     - name: tekst1
       label: Tekst 1
       type: rich-text
+  - name: blok3
+    label: 'Formulier: knoppen, meldingen en bedankt'
+    type: object
+    fields:
+    - name: pijl
+      label: 'Pijltje naar beneden (voorgelezen tekst)'
+      type: string
+    - name: foto_knop
+      label: 'Knop: foto kiezen'
+      type: string
+    - name: foto_geen
+      label: 'Nog geen foto gekozen'
+      type: string
+    - name: foto_een
+      label: '1 foto gekozen'
+      type: string
+    - name: foto_meer
+      label: 'Meer foto''s gekozen ({n} wordt het aantal)'
+      type: string
+    - name: fout_samen
+      label: 'Melding bij de verstuurknop als er iets mist'
+      type: string
+    - name: fout_veld
+      label: 'Melding: veld nog niet ingevuld'
+      type: string
+    - name: fout_email
+      label: 'Melding: e-mailadres klopt niet'
+      type: string
+    - name: fout_keuze
+      label: 'Melding: geen keuze gemaakt'
+      type: string
+    - name: fout_akkoord
+      label: 'Melding: voorwaarden niet aangevinkt'
+      type: string
+    - name: fout_fotos
+      label: 'Melding: te veel foto''s'
+      type: string
+    - name: bezig
+      label: 'Tijdens het versturen'
+      type: string
+    - name: mislukt
+      label: 'Als het versturen mislukt'
+      type: string
+    - name: klaar_titel
+      label: 'Bedankt: titel ({voornaam} wordt de voornaam)'
+      type: string
+    - name: klaar_tekst
+      label: 'Bedankt: tekst'
+      type: text
 - name: pagina-bedankt
   label: 'Pagina: Bedankt (na versturen formulier)'
   type: file
@@ -3304,8 +3353,22 @@ content:
       label: 'Zin na het downloaden'
       type: string
     - name: link_print
-      label: 'Link naar de print, na het downloaden'
+      label: 'Tekst bij het lijstje na het downloaden ({namen} wordt de naam van de hond)'
       type: string
+    - name: honden_kop
+      label: 'Zin boven de strook met andere honden'
+      type: string
+    - name: honden
+      label: 'Strook met andere honden'
+      type: object
+      list: true
+      fields:
+      - name: foto
+        label: 'Foto'
+        type: image
+      - name: beschrijving
+        label: 'Beschrijving'
+        type: string
   - name: print
     label: 'Blok 2: Print'
     type: object
@@ -3351,8 +3414,52 @@ content:
     - name: mail
       label: 'Link om te mailen'
       type: string
+  - name: project
+    label: 'Blok 3: Het project'
+    type: object
+    fields:
+    - name: kopje
+      label: 'Klein kopje'
+      type: string
+    - name: titel
+      label: 'Titel ({namen} wordt de naam van de hond)'
+      type: string
+    - name: tekst
+      label: 'Tekst'
+      type: text
+    - name: knop
+      label: 'Knop'
+      type: string
+    - name: link_verhalen
+      label: 'Link naar Verhalen (verschijnt zodra er een verhaal online staat)'
+      type: string
+    - name: link_instagram
+      label: 'Link naar Instagram'
+      type: string
+    - name: foto1
+      label: 'Foto links'
+      type: image
+    - name: foto1_alt
+      label: 'Beschrijving foto links'
+      type: string
+    - name: foto2
+      label: 'Foto rechts'
+      type: image
+    - name: foto2_alt
+      label: 'Beschrijving foto rechts'
+      type: string
+  - name: reviews
+    label: 'Blok 4: Reviews (de reviews zelf pas je aan bij Reviews)'
+    type: object
+    fields:
+    - name: kopje
+      label: 'Klein kopje'
+      type: string
+    - name: titel
+      label: 'Titel'
+      type: string
   - name: minishoot
-    label: 'Blok 3: Minishoot'
+    label: 'Blok 5: Minishoot'
     type: object
     fields:
     - name: kopje
@@ -3415,18 +3522,6 @@ content:
       type: string
     - name: punt4
       label: 'Punt 4: tekst'
-      type: string
-    - name: review
-      label: 'Review (letterlijk)'
-      type: text
-    - name: review_naam
-      label: 'Naam bij de review'
-      type: string
-    - name: review_foto
-      label: 'Foto bij de review'
-      type: image
-    - name: review_foto_alt
-      label: 'Beschrijving van die foto'
       type: string
     - name: andere
       label: 'Zin voor de andere fotoshoots'

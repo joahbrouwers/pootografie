@@ -3,12 +3,34 @@ seo:
   beschrijving: Bekijk jouw persoonlijke foto van Pootografie.
 download:
   kopje: Speciaal voor jou
-  foto_joah: /img/joah-hurkt-met-hond.jpg
+  foto_joah: /img/joah-portret.jpg
   groet: Leuk dat ik {namen} op de foto mocht zetten!
   zin_een: Deze foto is van jou, zonder voorwaarden. Groetjes, Joah
   zin_meer: Deze foto's zijn van jou, zonder voorwaarden. Groetjes, Joah
   na_download: Gelukt? Dan staat de foto in je downloads.
-  link_print: Zie hoe hij aan de muur staat
+  link_print: Zo staat {namen} aan de muur
+  honden_kop: Deze honden heb ik ook gefotografeerd
+  honden:
+  - foto: /img/project-keeshonden.jpg
+    beschrijving: Vijf keeshonden zitten naast elkaar in het gras aan de bosrand
+  - foto: /img/project-beagle-spiegeling.jpg
+    beschrijving: Beagle zit aan de rand van een plas en wordt gespiegeld in het water
+  - foto: /img/project-pup-madeliefjes.jpg
+    beschrijving: Zwart-witte pup ligt tussen de madeliefjes
+  - foto: /img/project-bordercollie-herfst.jpg
+    beschrijving: Bruin-witte border collie kijkt vrolijk opzij tussen de herfstkleuren
+  - foto: /img/project-collies-bloesem.jpg
+    beschrijving: Vijf honden zitten op een rij onder roze bloesembomen
+  - foto: /img/project-hond-sprong.jpg
+    beschrijving: Zwart-bruine hond springt vrolijk over het gras op de camera af
+  - foto: /img/project-spaniel-boomstam.jpg
+    beschrijving: Bruin gespikkelde spaniel ligt op een boomstam in het bos
+  - foto: /img/project-collie-roest.jpg
+    beschrijving: Gemêleerde border collie staat voor een roestbruine muur
+  - foto: /img/project-sheltie-mos.jpg
+    beschrijving: Driekleurige sheltie zit op een bemoste boomstronk in een mistig bos
+  - foto: /img/project-pup-heide.jpg
+    beschrijving: Zwarte pup met witte bef loopt door het droge heidegras
 print:
   kopje: Als print
   titel: '{namen} aan de muur'
@@ -21,6 +43,20 @@ print:
   uitleg_met_prijs: Stuur me je keuze, dan regelen we samen de rest.
   knop_met_prijs: Bestel deze print via WhatsApp
   mail: Liever mailen?
+project:
+  kopje: Het project
+  titel: Het verhaal achter de foto van {namen}
+  tekst: Ieder weekend ga ik met mijn camera de straat op en geef ik mensen een foto van hun hond. Het begon op een willekeurige dag in Amsterdam, toen ik een mevrouw met haar boxer aansprak.
+  knop: Lees hoe het begon
+  link_verhalen: Verhalen van andere honden
+  link_instagram: Meer honden op Instagram
+  foto1: /img/project-roest-collie-800.jpg
+  foto1_alt: Zwart-witte border collie staat op grind voor een roestbruine muur
+  foto2: /img/project-roest-herder-800.jpg
+  foto2_alt: Jonge herdershond staat op grind voor een roestbruine muur
+reviews:
+  kopje: Ervaringen
+  titel: Wat baasjes zeggen
 minishoot:
   kopje: Winterse minishoot
   titel: Boek een winterse minishoot met {namen}
@@ -51,8 +87,4 @@ minishoot:
   punt3: Er is geen tijdslimiet.
   kop4: Nederlands Limburg
   punt4: In een naaldbos met veel mos.
-  review: Ben enorm blij met het resultaat en heb inmiddels al foto's laten uitvergroten.
-  review_naam: Miriam, na een fotoshoot met haar vier honden
-  review_foto: /img/review-miriam.jpg
-  review_foto_alt: Twee Australian Shepherds liggen tegen elkaar aan, met herfstkleuren op de achtergrond
   andere: Liever een andere fotoshoot?
