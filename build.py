@@ -38,8 +38,21 @@ SITEMAP_SKIP = {"404", "bedankt", "privacy", "algemene-voorwaarden"}
 SITEMAP_ORDER = ["index", "emotionele-hondenfotografie", "artistieke-hondenfotografie", "minishoot",
                  "het-project", "verhalen", "shop", "prints", "cadeaubon", "over-mij", "contact"]
 
+# Pages that can be switched off in Pages CMS (Algemeen). A switch that is
+# missing counts as off, so a page only goes online when it is turned on.
+SWITCHABLE = {"shop": "toon_shop", "verhalen": "toon_verhalen"}
+
 problems = []
 notes = []  # warnings that do not stop the build
+
+
+def strip_links(html, hidden):
+    """Remove menu items and links that point to pages that are switched off."""
+    for name in hidden:
+        target = rf'href="/?{re.escape(name)}\.html(?:[#?][^"]*)?"'
+        html = re.sub(rf'[ \t]*<li>\s*<a[^>]*{target}[^>]*>.*?</a>\s*</li>[ \t]*\n?', "", html, flags=re.S)
+        html = re.sub(rf'[ \t]*<a[^>]*{target}[^>]*>.*?</a>[ \t]*\n?', "", html, flags=re.S)
+    return html
 
 
 def _norm(text):
@@ -240,20 +253,23 @@ def main():
         elif hl:
             notes.append(f"Uitgelichte zin van {r.get('naam')} staat niet letterlijk in de review; "
                          "de site toont daarom het begin van de review.")
-    stories = load_stories()
+    hidden = {name for name, key in SWITCHABLE.items() if site.get(key) is not True}
+    stories = load_stories() if "verhalen" not in hidden else []
     env.globals.update(img=img, big=big, pic=pic, site=site, reviews=reviews, verhalen=stories, v=version)
 
     pages = []
     for tpl in sorted(glob.glob(os.path.join(SRC, "pages", "*.html"))):
         name = os.path.splitext(os.path.basename(tpl))[0]
+        if name in hidden:
+            continue
         c = load_yaml(os.path.join(CONTENT, "pages", name + ".yml"))
-        html = env.get_template("pages/" + name + ".html").render(c=c)
+        html = strip_links(env.get_template("pages/" + name + ".html").render(c=c), hidden)
         open(os.path.join(OUT, name + ".html"), "w", encoding="utf-8", newline="\n").write(html)
         pages.append(name)
 
     story_tpl = env.get_template("verhaal.html")
     for s in stories:
-        html = story_tpl.render(s=s)
+        html = strip_links(story_tpl.render(s=s), hidden)
         open(os.path.join(OUT, f"verhaal-{s['slug']}.html"), "w", encoding="utf-8", newline="\n").write(html)
 
     urls = [n for n in SITEMAP_ORDER if n in pages] + [n for n in pages if n not in SITEMAP_ORDER and n not in SITEMAP_SKIP]

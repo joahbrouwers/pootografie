@@ -3560,10 +3560,16 @@ content:
       label: 'Zin voor de andere fotoshoots'
       type: string
 - name: site
-  label: Algemeen (e-mailadres)
+  label: Algemeen (e-mailadres, pagina's aan en uit)
   type: file
   path: content/site.yml
   fields:
   - name: email
     label: E-mailadres op de website
     type: string
+  - name: toon_shop
+    label: 'Shop-pagina online (aanvinken = de shop staat weer op de site en in het menu)'
+    type: boolean
+  - name: toon_verhalen
+    label: 'Verhalen-pagina online (aanvinken = de verhalen staan weer op de site en in het menu)'
+    type: boolean
