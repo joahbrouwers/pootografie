@@ -3573,3 +3573,9 @@ content:
   - name: toon_verhalen
     label: 'Verhalen-pagina online (aanvinken = de verhalen staan weer op de site en in het menu)'
     type: boolean
+  - name: toon_prints
+    label: 'Prints-pagina online (aanvinken = de prints-pagina en de knop op Het project staan er weer)'
+    type: boolean
+  - name: toon_cadeaubon
+    label: 'Cadeaubon-pagina online (aanvinken = de cadeaubon-pagina en de link op Het project staan er weer)'
+    type: boolean

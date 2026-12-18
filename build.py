@@ -40,7 +40,8 @@ SITEMAP_ORDER = ["index", "emotionele-hondenfotografie", "artistieke-hondenfotog
 
 # Pages that can be switched off in Pages CMS (Algemeen). A switch that is
 # missing counts as off, so a page only goes online when it is turned on.
-SWITCHABLE = {"shop": "toon_shop", "verhalen": "toon_verhalen"}
+SWITCHABLE = {"shop": "toon_shop", "verhalen": "toon_verhalen",
+              "prints": "toon_prints", "cadeaubon": "toon_cadeaubon"}
 
 problems = []
 notes = []  # warnings that do not stop the build
