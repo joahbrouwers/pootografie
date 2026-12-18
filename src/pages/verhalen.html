@@ -45,7 +45,7 @@
 </div>
 </header>
 <main id="inhoud">
-<!-- TODO-JOAH: elk verhaal krijgt een eigen pagina (bijv. verhalen/nola.html). Lever per hond: naam, titel, foto's en het verhaal. -->
+<!-- TODO-JOAH: elk verhaal krijgt een eigen pagina (bijv. verhaal-nola.html). Lever per hond: naam, titel, foto's en het verhaal. -->
 <section class="page-hero">
 <div class="container narrow">
 {{ c.blok1.kopje1|para('<p class="eyebrow">') }}
@@ -56,7 +56,7 @@
 <section class="section section-white">
 <div class="container">
 {% if verhalen %}<div class="story-grid">
-        {% for s in verhalen %}<a class="story-card" href="verhalen/{{ s.slug }}.html">
+        {% for s in verhalen %}<a class="story-card" href="verhaal-{{ s.slug }}.html">
           {% if s.foto %}<img {{ img(s.foto) }} sizes="(max-width: 760px) 100vw, 33vw" alt="{{ s.fotobeschrijving|e }}" loading="lazy">{% endif %}
           <div class="story-card-body"><p class="eyebrow">{{ s.hond }}</p><h2>{{ s.titel }}</h2>{% if s.samenvatting %}<p>{{ s.samenvatting }}</p>{% endif %}<span class="text-link">Lees het verhaal</span></div>
         </a>{% endfor %}

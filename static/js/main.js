@@ -97,7 +97,7 @@
       "main .section-head, main .statement, main .offer, main .triptych img, main .grid-9 figure, " +
       "main .review-slider, main .split > *, main .steps:not(.journey) li, main .feel-card, main .chips, main .package, main .product, " +
       "main .compare > div, main .faq, main .cta-block, main .hero-inner > *, main .page-hero .container > *, " +
-      "main .slot-grid > *, main .form-wrap, main .contact-aside > *"
+      "main .slot-grid > *"
     );
     if (targets.length) {
       document.documentElement.classList.add("js-reveal");
@@ -216,6 +216,7 @@
     var phone = window.matchMedia("(max-width: 760px)");
     var labels = [];
     var measures = [];
+    var closers = [];
     items.forEach(function (item) {
       var quote = item.querySelector("blockquote");
       if (!quote) return;
@@ -245,11 +246,33 @@
         item.classList.toggle("is-reading", open);
         label();
         reading = slider.querySelector("blockquote.is-open") !== null;
-        track.classList.toggle("is-locked", reading); /* niet swipen tijdens het lezen */
+        /* zolang je een hele review leest, loopt de slider niet automatisch door */
         if (reading) stopAuto(); else startAuto();
       });
       quote.insertAdjacentElement("afterend", more);
+      closers.push(function () {
+        if (!quote.classList.contains("is-open")) return false;
+        quote.classList.remove("is-open");
+        item.classList.remove("is-reading");
+        label();
+        return true;
+      });
     });
+
+    /* Naar een andere review geswipet: de open review gaat weer dicht (korte versie)
+       en de slider loopt weer automatisch door. */
+    var settle = null;
+    track.addEventListener("scroll", function () {
+      window.clearTimeout(settle);
+      settle = window.setTimeout(function () {
+        var now = index();
+        var closed = false;
+        closers.forEach(function (close, j) { if (j !== now && close()) closed = true; });
+        if (!closed) return;
+        reading = slider.querySelector("blockquote.is-open") !== null;
+        if (!reading) startAuto();
+      }, 180);
+    }, { passive: true });
     var relabel = function () { labels.forEach(function (f) { f(); }); };
     if (phone.addEventListener) phone.addEventListener("change", relabel);
     else if (phone.addListener) phone.addListener(relabel);
@@ -676,59 +699,140 @@
     updateCountry();
   })();
 
+  /* Foto's kiezen: eigen Nederlandse knop in plaats van de knop van de browser */
+  var fileInput = document.getElementById("fotos");
+  var fileName = document.getElementById("fotos_naam");
+  function t(key) { return form.getAttribute("data-t-" + key) || ""; }
+  if (fileInput && fileName) {
+    fileInput.addEventListener("change", function () {
+      var n = fileInput.files.length;
+      fileName.textContent = n === 0 ? t("geen") : n === 1 ? fileInput.files[0].name : t("meer").replace("{n}", n);
+      if (n <= 3) clearError(fileInput);
+      else showError(fileInput, t("fotos"));
+    });
+  }
+
+  /* Meldingen bij velden */
+  function holder(field) {
+    return field.closest("fieldset, .full, .form-grid > div") || field.parentElement;
+  }
+  function showError(field, text) {
+    var box = holder(field);
+    box.classList.add("is-invalid");
+    var msg = box.querySelector(".veld-fout");
+    if (!msg) {
+      msg = document.createElement("p");
+      msg.className = "veld-fout";
+      msg.id = (field.id || field.name) + "_fout";
+      box.appendChild(msg);
+    }
+    msg.textContent = text;
+    box.querySelectorAll("input, select, textarea").forEach(function (f) {
+      f.setAttribute("aria-invalid", "true");
+      f.setAttribute("aria-describedby", msg.id);
+    });
+  }
+  function clearError(field) {
+    var box = holder(field);
+    box.classList.remove("is-invalid");
+    var msg = box.querySelector(".veld-fout");
+    if (msg) msg.remove();
+    box.querySelectorAll("[aria-invalid]").forEach(function (f) {
+      f.removeAttribute("aria-invalid");
+      f.removeAttribute("aria-describedby");
+    });
+  }
+  function messageFor(field) {
+    if (field.type === "radio") return t("keuze");
+    if (field.type === "checkbox") return t("akkoord");
+    if (field.type === "email" && field.validity.typeMismatch) return t("email");
+    return t("veld");
+  }
+  form.addEventListener("input", function (e) { if (e.target.validity && e.target.validity.valid && e.target !== fileInput) clearError(e.target); });
+  form.addEventListener("change", function (e) { if (e.target.validity && e.target.validity.valid && e.target !== fileInput) clearError(e.target); });
+
+  function check() {
+    var bad = [];
+    Array.prototype.forEach.call(form.elements, function (f) {
+      if (f.disabled || !f.willValidate || f.validity.valid) return;
+      if (f.type === "radio" && bad.some(function (b) { return b.name === f.name; })) return;
+      bad.push(f);
+      showError(f, messageFor(f));
+    });
+    if (fileInput && !fileInput.disabled && fileInput.files.length > 3) {
+      bad.push(fileInput);
+      showError(fileInput, t("fotos"));
+    }
+    return bad;
+  }
+
+  function goTo(el) {
+    var calm = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    holder(el).scrollIntoView({ block: "center", behavior: calm ? "auto" : "smooth" });
+    try { el.focus({ preventScroll: true }); } catch (err) { el.focus(); }
+  }
+
   /* Zonder formulierdienst: vooraf ingevulde e-mail */
   function openMail(data) {
     var lines = [];
     data.forEach(function (value, key) {
-      if (["access_key", "from_name", "subject", "botcheck"].indexOf(key) !== -1) return;
+      if (["subject", "botcheck", "onderwerp_naam"].indexOf(key) !== -1) return;
       if (value instanceof File) return;
       var field = form.querySelector('[name="' + key + '"]');
       var label = field && field.labels && field.labels[0] ? field.labels[0].textContent.replace(/\s+/g, " ").trim() : key;
       if (key === "onderwerp") value = labelFor(value);
       lines.push(label + ": " + value);
     });
-    var hasFiles = form.querySelector('input[type="file"]') && form.querySelector('input[type="file"]').files.length > 0;
+    var hasFiles = fileInput && !fileInput.disabled && fileInput.files.length > 0;
     if (hasFiles) lines.push("\n(Ik voeg de foto's van mijn hond als bijlage toe aan deze e-mail.)");
     var subject = "Aanvraag via de website: " + labelFor(chosen());
     window.location.href = "mailto:" + EMAIL + "?subject=" + encodeURIComponent(subject) + "&body=" + encodeURIComponent(lines.join("\n"));
     setStatus("Je mailprogramma wordt geopend met je aanvraag. " + (hasFiles ? "Voeg je foto's als bijlage toe en verstuur" : "Verstuur") + " de e-mail om je aanvraag af te ronden. Lukt dat niet? Mail dan naar " + EMAIL + ".", "ok");
   }
 
+  function done() {
+    var klaar = document.getElementById("form-klaar");
+    var titel = document.getElementById("form-klaar-titel");
+    var naam = (document.getElementById("voornaam").value || "").trim();
+    var tekst = titel.getAttribute("data-titel");
+    titel.textContent = naam ? tekst.replace("{voornaam}", naam) : tekst.replace(" {voornaam}", "").replace("{voornaam}", "");
+    form.hidden = true;
+    klaar.hidden = false;
+    goTo(klaar);
+  }
+
   form.addEventListener("submit", function (event) {
     event.preventDefault();
-    if (!form.checkValidity()) {
-      form.reportValidity();
+    var bad = check();
+    if (bad.length) {
+      setStatus(t("samen"), "error");
+      goTo(bad[0]);
       return;
     }
-    var fileInput = form.querySelector('input[type="file"]');
-    if (fileInput && !fileInput.disabled && fileInput.files.length > 3) {
-      setStatus("Je kunt maximaal 3 foto's meesturen.", "error");
-      fileInput.focus();
-      return;
-    }
+    setStatus("");
     var data = new FormData(form);
     if (data.get("botcheck")) return;
-
+    data.set("onderwerp_naam", labelFor(chosen()));
     data.set("subject", "Nieuwe aanvraag: " + labelFor(chosen()));
-    var key = String(data.get("access_key") || "");
-    if (!key || key.indexOf("VUL-HIER") === 0) {
+
+    var endpoint = form.getAttribute("data-endpoint");
+    if (!endpoint) {
       openMail(data);
       return;
     }
 
     var button = form.querySelector('button[type="submit"]');
     button.disabled = true;
-    setStatus("Bezig met versturen…");
+    setStatus(t("bezig"));
 
-    fetch(form.action, { method: "POST", body: data, headers: { Accept: "application/json" } })
-      .then(function (res) { return res.json(); })
-      .then(function (json) {
-        if (json && json.success) window.location.href = "bedankt.html";
-        else throw new Error("Versturen mislukt");
+    fetch(endpoint, { method: "POST", body: data, headers: { Accept: "application/json" } })
+      .then(function (res) {
+        if (!res.ok) throw new Error("Versturen mislukt");
+        done();
       })
       .catch(function () {
         button.disabled = false;
-        openMail(data);
+        setStatus(t("mislukt"), "error");
       });
   });
 })();

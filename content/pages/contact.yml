@@ -18,3 +18,19 @@ blok2:
   punt6: Je betaalt altijd voor digitale foto's.
   titel3: Liever direct contact?
   tekst1: 'Mail naar <a href="mailto:info@pootografie.nl">info@pootografie.nl</a> of stuur een bericht via Instagram: <a href="https://www.instagram.com/dogs.across.borders/" rel="noopener">@dogs.across.borders</a>'
+blok3:
+  pijl: Naar het formulier
+  foto_knop: Kies foto's
+  foto_geen: Nog geen foto gekozen
+  foto_een: 1 foto gekozen
+  foto_meer: '{n} foto''s gekozen'
+  fout_samen: Je bent nog iets vergeten. Ik heb het in het rood voor je aangegeven.
+  fout_veld: Vul dit nog in.
+  fout_email: Dit e-mailadres klopt nog niet. Kijk even of er een @ in staat.
+  fout_keuze: Kies waar je aanvraag over gaat.
+  fout_akkoord: Vink dit aan om je aanvraag te versturen.
+  fout_fotos: Je kunt maximaal 3 foto's meesturen.
+  bezig: Je aanvraag wordt verstuurd...
+  mislukt: Het versturen is niet gelukt. Probeer het nog een keer, of stuur me een appje.
+  klaar_titel: Bedankt {voornaam}, je aanvraag is binnen!
+  klaar_tekst: Je krijgt zo een bevestiging per e-mail. Ik neem binnen 24 uur contact met je op via WhatsApp.

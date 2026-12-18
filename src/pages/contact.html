@@ -50,15 +50,16 @@
 {{ c.blok1.kopje1|para('<p class="eyebrow">') }}
 <h1>{{ c.blok1.titel1|inline }}</h1>
 {{ c.blok1.intro1|para('<p class="lead">') }}
+<a aria-label="{{ c.blok3.pijl|e }}" class="naar-form" href="#formulier"><svg aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6" viewBox="0 0 24 24"><path d="M12 5v14M6 13l6 6 6-6"></path></svg></a>
 </div>
 </section>
-<section class="section section-white" style="padding-top:2.5rem">
+<section class="section section-white" id="formulier" style="padding-top:2.5rem">
 <div class="container contact-layout">
 <div class="form-wrap">
-<!-- TODO-JOAH: kies een formulierdienst die bestanden (foto-uploads) ondersteunt, bijvoorbeeld een betaald Web3Forms-plan of een Make.com-webhook, en zet de sleutel/URL hieronder. Zonder sleutel opent het formulier een vooraf ingevulde e-mail. -->
-<form action="https://api.web3forms.com/submit" enctype="multipart/form-data" id="aanvraagformulier" method="POST" novalidate>
-<input name="access_key" type="hidden" value="VUL-HIER-JE-WEB3FORMS-SLEUTEL-IN">
-<input name="from_name" type="hidden" value="Website Pootografie">
+<!-- data-endpoint: de webadres van de n8n-webhook die de aanvraag ontvangt. Leeg = het formulier opent een vooraf ingevulde e-mail. -->
+<form data-endpoint="" enctype="multipart/form-data" id="aanvraagformulier" method="POST" novalidate
+ data-t-veld="{{ c.blok3.fout_veld|e }}" data-t-email="{{ c.blok3.fout_email|e }}" data-t-keuze="{{ c.blok3.fout_keuze|e }}" data-t-akkoord="{{ c.blok3.fout_akkoord|e }}" data-t-fotos="{{ c.blok3.fout_fotos|e }}" data-t-samen="{{ c.blok3.fout_samen|e }}"
+ data-t-bezig="{{ c.blok3.bezig|e }}" data-t-mislukt="{{ c.blok3.mislukt|e }}" data-t-geen="{{ c.blok3.foto_geen|e }}" data-t-een="{{ c.blok3.foto_een|e }}" data-t-meer="{{ c.blok3.foto_meer|e }}">
 <div aria-hidden="true" class="hp-field">
 <label for="botcheck">Laat dit veld leeg</label>
 <input id="botcheck" name="botcheck" tabindex="-1" type="checkbox">
@@ -120,7 +121,11 @@
 <div class="full"><label for="hond_bijzonderheden">Bijzonderheden <span class="optional">(optioneel: bijvoorbeeld gezondheid, angsten of hoe je hond reageert op vreemden)</span></label><textarea id="hond_bijzonderheden" name="hond_bijzonderheden" style="min-height:90px"></textarea></div>
 <div class="full">
 <label for="fotos">Foto's van je hond <span class="optional">(optioneel, maximaal 3)</span></label>
-<input accept="image/jpeg,image/png,image/heic,image/webp" id="fotos" multiple name="fotos" type="file">
+<div class="file-pick">
+<input accept="image/jpeg,image/png,image/heic,image/webp" class="file-input" id="fotos" multiple name="fotos" type="file">
+<label class="btn btn-outline file-knop" for="fotos">{{ c.blok3.foto_knop|e }}</label>
+<span class="file-naam" id="fotos_naam">{{ c.blok3.foto_geen|e }}</span>
+</div>
 <p class="small mb-0" style="margin-top:.4rem">Zo zie ik je hond alvast en kan ik idee&euml;n voorbereiden.</p>
 </div>
 </div>
@@ -143,6 +148,11 @@
 </div>
 </div>
 </form>
+<div class="form-klaar" hidden id="form-klaar" tabindex="-1">
+<span aria-hidden="true" class="form-klaar-icoon"><svg fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"></path></svg></span>
+<h2 data-titel="{{ c.blok3.klaar_titel|e }}" id="form-klaar-titel"></h2>
+{{ c.blok3.klaar_tekst|para('<p>') }}
+</div>
 </div>
 <aside class="contact-aside">
 <figure class="contact-photo"><img alt="{{ c.blok2.foto1_alt|e }}" loading="lazy" sizes="440px" {{ img(c.blok2.foto1) }}></figure>

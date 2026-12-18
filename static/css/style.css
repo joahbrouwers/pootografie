@@ -2273,3 +2273,42 @@ input.is-filled { background-color: rgba(80, 122, 74, 0.07); transition: backgro
 }
 /* Focusrand goed zichtbaar op de donkere foto bovenaan */
 .slideshow-text :focus-visible, .shoot-hero :focus-visible { outline-color: var(--warm-white); }
+
+/* ===== Contact (18 dec 2026): pijltje, Nederlandse fotoknop, duidelijke meldingen, bedankt ===== */
+.naar-form {
+  display: inline-flex; align-items: center; justify-content: center; margin-top: 1.4rem;
+  width: 52px; height: 52px; border-radius: 50%; border: 1px solid var(--taupe); color: var(--text);
+  transition: background var(--t-fast), color var(--t-fast), border-color var(--t-fast);
+}
+.naar-form svg { width: 24px; height: 24px; }
+@media (hover: hover) { .naar-form:hover { background: var(--sage); border-color: var(--sage); color: var(--white); } }
+.file-pick { position: relative; display: flex; flex-wrap: wrap; align-items: center; gap: .5rem 1rem; }
+.file-input { position: absolute; width: 1px; height: 1px; opacity: 0; overflow: hidden; }
+.file-pick .file-knop { margin: 0; font-family: var(--font-body); font-size: .95rem; cursor: pointer; }
+.file-input:focus-visible + .file-knop { outline: 2px solid var(--taupe); outline-offset: 3px; }
+.file-naam { font-size: .92rem; color: var(--taupe); overflow-wrap: anywhere; }
+.veld-fout { margin: .4rem 0 0; color: #A3412B; font-size: .92rem; font-weight: 600; }
+.is-invalid :is(input:not([type="radio"]):not([type="checkbox"]), select, textarea) { border-color: #A3412B; box-shadow: 0 0 0 1px #A3412B; }
+.is-invalid .choice, .is-invalid.consent, .is-invalid .consent { border-color: #A3412B; }
+.is-invalid .consent span { color: #A3412B; }
+.form-status.error { color: #A3412B; font-weight: 600; }
+.form-klaar { text-align: center; padding: clamp(1rem, 4vw, 2.5rem) .5rem; }
+.form-klaar:focus { outline: none; }
+.form-klaar-icoon { display: inline-flex; align-items: center; justify-content: center; width: 64px; height: 64px; border-radius: 50%; background: var(--sage); color: var(--white); margin-bottom: 1rem; }
+.form-klaar-icoon svg { width: 32px; height: 32px; }
+.form-klaar p { max-width: 34em; margin-inline: auto; }
+
+/* Contact: pijltje in het midden, formulier al zichtbaar zonder scrollen (18 dec 2026) */
+.naar-form { display: flex; margin: 1rem auto 0; width: 46px; height: 46px; }
+.page-contact .page-hero { padding: clamp(1.4rem, 3vw, 2.2rem) 0 .4rem; }
+.page-contact .page-hero h1 { margin-bottom: .3em; }
+.page-contact .page-hero .lead { margin-bottom: 0; }
+.page-contact #formulier { padding-top: 1.2rem !important; }
+@media (max-width: 760px) {
+  .page-contact .page-hero { padding-top: 1rem; }
+  .page-contact .page-hero .eyebrow { margin-bottom: .2rem; }
+  .page-contact .page-hero h1 { font-size: 2rem; }
+  .page-contact .page-hero .lead { font-size: 1rem; line-height: 1.55; }
+  .page-contact .naar-form { margin-top: .7rem; }
+  .page-contact #formulier { padding-top: .8rem !important; }
+}
