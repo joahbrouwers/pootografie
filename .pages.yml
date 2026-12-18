@@ -678,56 +678,68 @@ content:
       label: Knoptekst 1
       type: string
   - name: blok4
-    label: 'Blok 4: Maak er jouw fotoshoot van'
+    label: 'Blok 4: Pakketten en prijzen'
     type: object
     fields:
-    - name: foto1
-      label: Foto 1
-      type: image
-    - name: foto1_alt
-      label: 'Foto 1: korte beschrijving (voor Google en blinden)'
-      type: string
     - name: kopje1
-      label: Klein kopje 1
+      label: 'Klein kopje boven de titel'
       type: string
     - name: titel1
-      label: Titel 1
+      label: 'Titel'
       type: string
-    - name: prijs1
-      label: Prijs 1
-      type: string
-    - name: prijs2
-      label: Prijs 2
-      type: string
-    - name: kop1
-      label: Kop 1
-      type: string
-    - name: tekst1
-      label: Tekst 1
+    - name: intro1
+      label: 'Korte uitleg onder de titel'
       type: text
-    - name: kop2
-      label: Kop 2
+    - name: label1
+      label: 'Label boven het grote pakket (bijv. Meest gekozen)'
       type: string
-    - name: tekst2
-      label: Tekst 2
+    - name: pakket1_titel
+      label: 'Groot pakket (links op de computer, bovenaan op de telefoon): naam'
+      type: string
+    - name: pakket1_prijs
+      label: 'Groot pakket: prijs'
+      type: string
+    - name: pakket1_fotos
+      label: 'Groot pakket: aantal digitale foto''s'
+      type: string
+    - name: pakket2_titel
+      label: 'Klein pakket (rechts op de computer, onderaan op de telefoon): naam'
+      type: string
+    - name: pakket2_prijs
+      label: 'Klein pakket: prijs'
+      type: string
+    - name: pakket2_fotos
+      label: 'Klein pakket: aantal digitale foto''s'
+      type: string
+    - name: voordeel1
+      label: 'Wat je krijgt, in beide pakketten: regel 1 (leeg laten = niet tonen)'
       type: text
-    - name: kop3
-      label: Kop 3
-      type: string
-    - name: tekst3
-      label: Tekst 3
+    - name: voordeel2
+      label: 'Wat je krijgt, in beide pakketten: regel 2 (leeg laten = niet tonen)'
       type: text
-    - name: kop4
-      label: Kop 4
-      type: string
-    - name: tekst4
-      label: Tekst 4
+    - name: voordeel3
+      label: 'Wat je krijgt, in beide pakketten: regel 3 (leeg laten = niet tonen)'
+      type: text
+    - name: voordeel4
+      label: 'Wat je krijgt, in beide pakketten: regel 4 (leeg laten = niet tonen)'
+      type: text
+    - name: voordeel5
+      label: 'Wat je krijgt, in beide pakketten: regel 5 (leeg laten = niet tonen)'
+      type: text
+    - name: voordeel6
+      label: 'Wat je krijgt, in beide pakketten: regel 6 (leeg laten = niet tonen)'
+      type: text
+    - name: extra1
+      label: 'Tekst onder de pakketten (extra foto''s, afdrukken)'
       type: text
     - name: knop1
-      label: Knoptekst 1
+      label: 'Knop in het grote pakket'
       type: string
     - name: knop2
-      label: Knoptekst 2
+      label: 'Link in het kleine pakket'
+      type: string
+    - name: knop3
+      label: 'Link onder de pakketten (vraag stellen)'
       type: string
   - name: blok5
     label: 'Blok 5: Van aanvraag tot jouw foto''s'
@@ -1246,56 +1258,68 @@ content:
       label: Knoptekst 1
       type: string
   - name: blok4
-    label: 'Blok 4: Maak er jouw fotoshoot van'
+    label: 'Blok 4: Pakketten en prijzen'
     type: object
     fields:
-    - name: foto1
-      label: Foto 1
-      type: image
-    - name: foto1_alt
-      label: 'Foto 1: korte beschrijving (voor Google en blinden)'
-      type: string
     - name: kopje1
-      label: Klein kopje 1
+      label: 'Klein kopje boven de titel'
       type: string
     - name: titel1
-      label: Titel 1
+      label: 'Titel'
       type: string
-    - name: prijs1
-      label: Prijs 1
-      type: string
-    - name: prijs2
-      label: Prijs 2
-      type: string
-    - name: kop1
-      label: Kop 1
-      type: string
-    - name: tekst1
-      label: Tekst 1
+    - name: intro1
+      label: 'Korte uitleg onder de titel'
       type: text
-    - name: kop2
-      label: Kop 2
+    - name: label1
+      label: 'Label boven het grote pakket (bijv. Meest gekozen)'
       type: string
-    - name: tekst2
-      label: Tekst 2
+    - name: pakket1_titel
+      label: 'Groot pakket (links op de computer, bovenaan op de telefoon): naam'
+      type: string
+    - name: pakket1_prijs
+      label: 'Groot pakket: prijs'
+      type: string
+    - name: pakket1_fotos
+      label: 'Groot pakket: aantal digitale foto''s'
+      type: string
+    - name: pakket2_titel
+      label: 'Klein pakket (rechts op de computer, onderaan op de telefoon): naam'
+      type: string
+    - name: pakket2_prijs
+      label: 'Klein pakket: prijs'
+      type: string
+    - name: pakket2_fotos
+      label: 'Klein pakket: aantal digitale foto''s'
+      type: string
+    - name: voordeel1
+      label: 'Wat je krijgt, in beide pakketten: regel 1 (leeg laten = niet tonen)'
       type: text
-    - name: kop3
-      label: Kop 3
-      type: string
-    - name: tekst3
-      label: Tekst 3
+    - name: voordeel2
+      label: 'Wat je krijgt, in beide pakketten: regel 2 (leeg laten = niet tonen)'
       type: text
-    - name: kop4
-      label: Kop 4
-      type: string
-    - name: tekst4
-      label: Tekst 4
+    - name: voordeel3
+      label: 'Wat je krijgt, in beide pakketten: regel 3 (leeg laten = niet tonen)'
+      type: text
+    - name: voordeel4
+      label: 'Wat je krijgt, in beide pakketten: regel 4 (leeg laten = niet tonen)'
+      type: text
+    - name: voordeel5
+      label: 'Wat je krijgt, in beide pakketten: regel 5 (leeg laten = niet tonen)'
+      type: text
+    - name: voordeel6
+      label: 'Wat je krijgt, in beide pakketten: regel 6 (leeg laten = niet tonen)'
+      type: text
+    - name: extra1
+      label: 'Tekst onder de pakketten (extra foto''s, afdrukken)'
       type: text
     - name: knop1
-      label: Knoptekst 1
+      label: 'Knop in het grote pakket'
       type: string
     - name: knop2
-      label: Knoptekst 2
+      label: 'Link in het kleine pakket'
+      type: string
+    - name: knop3
+      label: 'Link onder de pakketten (vraag stellen)'
       type: string
   - name: blok5
     label: 'Blok 5: Van aanvraag tot kunstwerk'

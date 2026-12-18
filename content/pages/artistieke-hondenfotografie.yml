@@ -135,22 +135,31 @@ blok3:
     een foto om te vergroten
   knop1: Ik wil ook zo'n portret
 blok4:
-  foto1: /img/fineart-staand-09.jpg
-  foto1_alt: Sheltie ligt op een boomstam in het bos
   kopje1: Wat je kunt verwachten
-  titel1: Maak er jouw fotoshoot van
-  prijs1: Prijs
-  prijs2: € —
-  kop1: Duur
-  tekst1: Ongeveer een uur, zonder tijdslimiet.
-  kop2: Digitale foto's
-  tekst2: Zelf gekozen uit een online galerij, als bestand bij jou.
-  kop3: Professionele bewerking
-  tekst3: Voor elke foto die je kiest.
-  kop4: Locatie in Limburg
-  tekst4: Reiskosten vanaf 20 km van Heerlen.
+  titel1: Kies jouw fotoshoot
+  intro1: >-
+    Twee pakketten, dezelfde fine art fotoshoot. Jij kiest hoeveel portretten
+    je wilt.
+  label1: Meest gekozen
+  pakket1_titel: 10 foto's
+  pakket1_prijs: € 350
+  pakket1_fotos: 10 digitale foto's, door jou gekozen
+  pakket2_titel: 5 foto's
+  pakket2_prijs: € 225
+  pakket2_fotos: 5 digitale foto's, door jou gekozen
+  voordeel1: Een fotoshoot van ongeveer een uur, zonder tijdslimiet.
+  voordeel2: Na 3 dagen een online preview, waaruit je zelf je favorieten kiest.
+  voordeel3: >-
+    Elke gekozen foto bewerkt met aandacht voor licht en compositie. Als je
+    wilt, stemmen we de kleuren af op je interieur.
+  voordeel4: Binnen 7 dagen na je keuze als digitaal bestand bij jou.
+  voordeel5: Een locatie in Limburg. Reiskosten vanaf 20 km van Heerlen.
+  extra1: >-
+    Wil je meer foto's? Elke extra foto kost € 25. Een afdruk voor aan de muur
+    kiezen we na de fotoshoot samen uit.
   knop1: Vraag deze fotoshoot aan
-  knop2: Stel eerst een vraag
+  knop2: Kies dit pakket
+  knop3: Stel eerst een vraag
 blok5:
   kopje1: Zo werkt het
   titel1: Van aanvraag tot kunstwerk
@@ -224,8 +233,9 @@ blok7:
   antwoord11: Dan plannen we de fotoshoot opnieuw, op een moment dat het wel goed uitkomt.
   vraag12: Wat kost een fotoshoot en hoe lang duurt hij?
   antwoord12: >-
-    De prijs hoor je van mij via WhatsApp, en je aanvraag is niet bindend. Er is
-    geen tijdslimiet; de meeste fotoshoots duren ongeveer een uur.
+    Je kiest uit 5 digitale foto's voor € 225 of 10 digitale foto's voor € 350.
+    Elke extra foto kost € 25, en een afdruk komt daar los bij. Er is geen
+    tijdslimiet. De meeste fotoshoots duren ongeveer een uur.
   knop1: Staat je vraag er niet bij? Stel hem hier
 blok8:
   foto1: /img/karakter-liggend-01.jpg

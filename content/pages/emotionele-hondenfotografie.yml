@@ -135,22 +135,29 @@ blok3:
     een foto om te vergroten
   knop1: Ik wil ook zulke foto's
 blok4:
-  foto1: /img/karakter-staand-09.jpg
-  foto1_alt: Vrouw houdt een grijze poedel in een trui op haar arm
   kopje1: Wat je kunt verwachten
-  titel1: Maak er jouw fotoshoot van
-  prijs1: Prijs
-  prijs2: € —
-  kop1: Duur
-  tekst1: Ongeveer een uur, zonder tijdslimiet.
-  kop2: Digitale foto's
-  tekst2: Zelf gekozen uit een online galerij.
-  kop3: Professionele bewerking
-  tekst3: Voor elke foto die je kiest.
-  kop4: Locatie in Limburg
-  tekst4: Reiskosten vanaf 20 km van Heerlen.
+  titel1: Kies jouw fotoshoot
+  intro1: >-
+    Twee pakketten, dezelfde fotoshoot. Het verschil zit in het aantal foto's
+    dat je krijgt.
+  label1: Meest gekozen
+  pakket1_titel: 10 foto's
+  pakket1_prijs: € 350
+  pakket1_fotos: 10 digitale foto's, door jou gekozen
+  pakket2_titel: 5 foto's
+  pakket2_prijs: € 225
+  pakket2_fotos: 5 digitale foto's, door jou gekozen
+  voordeel1: Een fotoshoot van ongeveer een uur, zonder tijdslimiet. Je hond bepaalt het tempo.
+  voordeel2: Na 3 dagen een online preview, waaruit je zelf je favorieten kiest.
+  voordeel3: Elke gekozen foto professioneel bewerkt.
+  voordeel4: Binnen 7 dagen na je keuze als digitaal bestand bij jou.
+  voordeel5: Een locatie in Limburg. Reiskosten vanaf 20 km van Heerlen.
+  extra1: >-
+    Wil je meer foto's? Elke extra foto kost € 25. Een afdruk kun je na de
+    fotoshoot los bestellen.
   knop1: Vraag deze fotoshoot aan
-  knop2: Stel eerst een vraag
+  knop2: Kies dit pakket
+  knop3: Stel eerst een vraag
 blok5:
   kopje1: Zo werkt het
   titel1: Van aanvraag tot jouw foto's
@@ -213,8 +220,9 @@ blok7:
   antwoord9: Dan plannen we de fotoshoot opnieuw, op een moment dat het wel goed uitkomt.
   vraag10: Wat kost een fotoshoot?
   antwoord10: >-
-    De prijs hoor je van mij via WhatsApp. Je aanvraag is niet bindend, dus je
-    weet de prijs voordat je iets vastlegt.
+    Je kiest uit twee pakketten: 5 digitale foto's voor € 225 of 10 digitale
+    foto's voor € 350. Elke extra foto kost € 25. Je aanvraag is niet bindend.
+    Pas na de betaling staat je fotoshoot vast.
   vraag11: Hoe lang duurt een fotoshoot?
   antwoord11: >-
     Er is geen tijdslimiet. We gaan door tot de foto's goed zijn, en ik let

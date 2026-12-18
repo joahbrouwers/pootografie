@@ -2312,3 +2312,50 @@ input.is-filled { background-color: rgba(80, 122, 74, 0.07); transition: backgro
   .page-contact .naar-form { margin-top: .7rem; }
   .page-contact #formulier { padding-top: .8rem !important; }
 }
+
+
+/* ===== 18 dec 2026: twee pakketten op de karakter- en fine art pagina.
+   Groot pakket (10 foto's) links op de computer en bovenaan op de telefoon, groter en met label. ===== */
+.packages-section .section-head { margin-bottom: 2.4rem; }
+.packages-intro { margin-top: .7rem; color: var(--taupe); }
+.packages {
+  display: grid; grid-template-columns: 1.15fr 1fr; gap: clamp(1rem, 2.5vw, 1.8rem);
+  align-items: center; max-width: 980px; margin-inline: auto;
+}
+.package {
+  position: relative; display: flex; flex-direction: column;
+  background: var(--white); border-radius: var(--radius); box-shadow: var(--shadow);
+  border: 1px solid rgba(127, 102, 79, .2); padding: clamp(1.4rem, 3vw, 2rem);
+}
+.package--featured {
+  border: 2px solid var(--sage); box-shadow: 0 18px 48px rgba(0, 0, 0, .12);
+  padding: clamp(2rem, 3.6vw, 2.7rem) clamp(1.5rem, 3.4vw, 2.5rem);
+}
+.package-badge {
+  position: absolute; top: 0; left: 50%; transform: translate(-50%, -50%); margin: 0;
+  background: var(--sage); color: var(--white); font-family: var(--font-display);
+  font-size: .95rem; line-height: 1.2; letter-spacing: .04em; white-space: nowrap;
+  padding: .4rem 1.1rem; border-radius: 999px;
+}
+.package-title { text-align: center; font-size: 1.45rem; margin: 0 0 .35rem; }
+.package--featured .package-title { font-size: 1.8rem; }
+.package-price {
+  text-align: center; font-family: var(--font-display); font-size: 2.4rem; line-height: 1;
+  margin: 0 0 1.5rem;
+}
+.package--featured .package-price { font-size: 3.1rem; color: var(--sage-dark); }
+.package-list { list-style: none; padding: 0; margin: 0 0 1.7rem; display: grid; gap: .7rem; }
+.package-list li {
+  display: grid; grid-template-columns: 22px 1fr; gap: .65rem; align-items: start;
+  font-size: .95rem; line-height: 1.5;
+}
+.package-check { display: block; width: 22px; height: 22px; margin-top: .05rem; color: var(--sage); }
+.package-check svg { display: block; width: 22px; height: 22px; }
+.package-main { font-weight: 700; font-size: 1.02rem; }
+.package-btn, .package-link { align-self: center; margin-top: auto; text-align: center; }
+.packages-note { max-width: 640px; margin: 2rem auto 0; text-align: center; font-size: .95rem; color: var(--taupe); }
+.packages-actions { justify-content: center; margin-top: 1rem; }
+@media (max-width: 760px) {
+  .packages { grid-template-columns: 1fr; gap: 2.2rem; }
+  .package--featured .package-price { font-size: 2.8rem; }
+}
