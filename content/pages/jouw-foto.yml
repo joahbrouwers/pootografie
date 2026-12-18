@@ -1,6 +1,8 @@
 seo:
   titel: Jouw foto | Pootografie
   beschrijving: Bekijk jouw persoonlijke foto van Pootografie.
+toon_print: false
+toon_project: false
 download:
   kopje: Speciaal voor jou
   foto_joah: /img/joah-portret.jpg
@@ -9,6 +11,7 @@ download:
   zin_meer: Deze foto's zijn van jou, zonder voorwaarden. Groetjes, Joah
   na_download: Gelukt? Dan staat de foto in je downloads.
   link_print: Zo staat {namen} aan de muur
+  link_shoot: Ook een fotoshoot met {namen}? Bekijk de minishoot
   honden_kop: Deze honden heb ik ook gefotografeerd
   honden:
   - foto: /img/project-keeshonden.jpg
@@ -87,4 +90,20 @@ minishoot:
   punt3: Er is geen tijdslimiet.
   kop4: Nederlands Limburg
   punt4: In een naaldbos met veel mos.
-  andere: Liever een andere fotoshoot?
+shoots:
+  kopje: Liever een grotere fotoshoot?
+  titel: Karakter of fine art
+  foto1: /img/karakter-liggend-01.jpg
+  foto1_telefoon: /img/karakter-staand-01.jpg
+  foto1_alt: Zwart-bruine hond ligt met zijn kop op een boomstam in het bos
+  kop1: Karakter fotografie
+  tekst1: Een persoonlijke kijk op jouw hond, met aandacht voor karakter, details en connectie.
+  prijs1: 5 foto's € 225 of 10 foto's € 350
+  knop1: Bekijk karakter
+  foto2: /img/fineart-liggend-04.jpg
+  foto2_telefoon: /img/fineart-staand-02.jpg
+  foto2_alt: Border collie zit op een zandpad tussen de bloeiende heide
+  kop2: Fine art fotografie
+  tekst2: Hondenportretten waarin licht, compositie en persoonlijkheid samenkomen. Gemaakt om aan de muur te hangen.
+  prijs2: 5 foto's € 225 of 10 foto's € 350
+  knop2: Bekijk fine art

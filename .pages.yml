@@ -3353,6 +3353,12 @@ content:
   type: file
   path: content/pages/jouw-foto.yml
   fields:
+  - name: toon_print
+    label: 'Print-blok tonen (aanvinken = het print-blok staat weer op de pagina)'
+    type: boolean
+  - name: toon_project
+    label: 'Project-blok tonen (aanvinken = het project-blok staat weer op de pagina)'
+    type: boolean
   - name: seo
     label: 'Google'
     type: object
@@ -3386,7 +3392,10 @@ content:
       label: 'Zin na het downloaden'
       type: string
     - name: link_print
-      label: 'Tekst bij het lijstje na het downloaden ({namen} wordt de naam van de hond)'
+      label: 'Tekst bij het lijstje na het downloaden, alleen als het print-blok aan staat ({namen} wordt de naam van de hond)'
+      type: string
+    - name: link_shoot
+      label: 'Link naar de minishoot na het downloaden ({namen} wordt de naam van de hond)'
       type: string
     - name: honden_kop
       label: 'Zin boven de strook met andere honden'
@@ -3403,7 +3412,7 @@ content:
         label: 'Beschrijving'
         type: string
   - name: print
-    label: 'Blok 2: Print'
+    label: 'Print (uit, zie vinkje bovenaan)'
     type: object
     fields:
     - name: kopje
@@ -3448,7 +3457,7 @@ content:
       label: 'Link om te mailen'
       type: string
   - name: project
-    label: 'Blok 3: Het project'
+    label: 'Het project (uit, zie vinkje bovenaan)'
     type: object
     fields:
     - name: kopje
@@ -3482,7 +3491,7 @@ content:
       label: 'Beschrijving foto rechts'
       type: string
   - name: reviews
-    label: 'Blok 4: Reviews (de reviews zelf pas je aan bij Reviews)'
+    label: 'Blok 3: Reviews (de reviews zelf pas je aan bij Reviews)'
     type: object
     fields:
     - name: kopje
@@ -3492,7 +3501,7 @@ content:
       label: 'Titel'
       type: string
   - name: minishoot
-    label: 'Blok 5: Minishoot'
+    label: 'Blok 2: Minishoot (direct onder de foto''s)'
     type: object
     fields:
     - name: kopje
@@ -3556,8 +3565,57 @@ content:
     - name: punt4
       label: 'Punt 4: tekst'
       type: string
-    - name: andere
-      label: 'Zin voor de andere fotoshoots'
+  - name: shoots
+    label: 'Blok 4: Karakter en fine art (onderaan)'
+    type: object
+    fields:
+    - name: kopje
+      label: 'Klein kopje'
+      type: string
+    - name: titel
+      label: 'Titel'
+      type: string
+    - name: foto1
+      label: 'Karakter: foto (computer en iPad)'
+      type: image
+    - name: foto1_telefoon
+      label: 'Karakter: foto (alleen telefoon)'
+      type: image
+    - name: foto1_alt
+      label: 'Karakter: beschrijving foto'
+      type: string
+    - name: kop1
+      label: 'Karakter: kop'
+      type: string
+    - name: tekst1
+      label: 'Karakter: tekst'
+      type: text
+    - name: prijs1
+      label: 'Karakter: prijs'
+      type: string
+    - name: knop1
+      label: 'Karakter: knop'
+      type: string
+    - name: foto2
+      label: 'Fine art: foto (computer en iPad)'
+      type: image
+    - name: foto2_telefoon
+      label: 'Fine art: foto (alleen telefoon)'
+      type: image
+    - name: foto2_alt
+      label: 'Fine art: beschrijving foto'
+      type: string
+    - name: kop2
+      label: 'Fine art: kop'
+      type: string
+    - name: tekst2
+      label: 'Fine art: tekst'
+      type: text
+    - name: prijs2
+      label: 'Fine art: prijs'
+      type: string
+    - name: knop2
+      label: 'Fine art: knop'
       type: string
 - name: site
   label: Algemeen (e-mailadres, pagina's aan en uit)
