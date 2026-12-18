@@ -614,6 +614,9 @@ content:
     - name: foto25_alt
       label: 'Foto 25: korte beschrijving (voor Google en blinden)'
       type: string
+    - name: foto25_telefoon
+      label: 'Foto 25 alleen op de telefoon. Leeg = dan komt foto 25 er ook op de telefoon. Verander je foto 25? Maak deze dan leeg of kies hier ook de nieuwe foto.'
+      type: image
     - name: foto26
       label: 'Foto 26 (portfolio, boven)'
       type: image
@@ -1179,6 +1182,9 @@ content:
     - name: foto25_alt
       label: 'Foto 25: korte beschrijving (voor Google en blinden)'
       type: string
+    - name: foto25_telefoon
+      label: 'Foto 25 alleen op de telefoon. Leeg = dan komt foto 25 er ook op de telefoon. Verander je foto 25? Maak deze dan leeg of kies hier ook de nieuwe foto.'
+      type: image
     - name: foto26
       label: 'Foto 26 (portfolio, boven)'
       type: image
@@ -1753,6 +1759,9 @@ content:
     - name: foto25_alt
       label: 'Foto 25: korte beschrijving (voor Google en blinden)'
       type: string
+    - name: foto25_telefoon
+      label: 'Foto 25 alleen op de telefoon. Leeg = dan komt foto 25 er ook op de telefoon. Verander je foto 25? Maak deze dan leeg of kies hier ook de nieuwe foto.'
+      type: image
     - name: foto26
       label: 'Foto 26 (portfolio, boven)'
       type: image

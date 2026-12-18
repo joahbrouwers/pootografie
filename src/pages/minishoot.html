@@ -84,7 +84,7 @@
 <div class="container">
 <div class="section-head center">{{ c.blok3.kopje1|para('<p class="eyebrow">') }}<h2>{{ c.blok3.titel1|inline }}</h2></div>
 <div aria-label="Portfolio: 9 foto's, klik om te vergroten" class="eye" role="group">
-<a aria-label="Bekijk groot: {{ c.blok3.foto25_alt|e }}" class="eye-item eye-c" href="{{ big(c.blok3.foto25) }}" style="--i:0"><img alt="{{ c.blok3.foto25_alt|e }}" loading="lazy" sizes="(max-width: 760px) 50vw, 30vw" {{ img(c.blok3.foto25) }}></a>
+<a aria-label="Bekijk groot: {{ c.blok3.foto25_alt|e }}" class="eye-item eye-c" href="{{ big(c.blok3.foto25) }}" style="--i:0">{{ pic(c.blok3.foto25, c.blok3.foto25_telefoon, None, c.blok3.foto25_alt, "(max-width: 760px) 50vw, 30vw") }}</a>
 <a aria-label="Bekijk groot: {{ c.blok3.foto26_alt|e }}" class="eye-item eye-t" href="{{ big(c.blok3.foto26) }}" style="--i:1"><img alt="{{ c.blok3.foto26_alt|e }}" loading="lazy" sizes="(max-width: 760px) 50vw, 30vw" {{ img(c.blok3.foto26) }}></a>
 <a aria-label="Bekijk groot: {{ c.blok3.foto27_alt|e }}" class="eye-item eye-tr" href="{{ big(c.blok3.foto27) }}" style="--i:2"><img alt="{{ c.blok3.foto27_alt|e }}" loading="lazy" sizes="(max-width: 760px) 50vw, 30vw" {{ img(c.blok3.foto27) }}></a>
 <a aria-label="Bekijk groot: {{ c.blok3.foto28_alt|e }}" class="eye-item eye-r" href="{{ big(c.blok3.foto28) }}" style="--i:3">{{ pic(c.blok3.foto28, c.blok3.foto28_telefoon, None, c.blok3.foto28_alt, "(max-width: 760px) 50vw, 30vw") }}</a>
