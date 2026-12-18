@@ -401,7 +401,19 @@
       at = (i + galleryLinks.length) % galleryLinks.length;
       var link = galleryLinks[at], thumb = link.querySelector("img");
       lbImg.style.animation = "none"; void lbImg.offsetWidth; lbImg.style.animation = "";
-      lbImg.src = link.getAttribute("href");
+      /* Groot de foto tonen die er nu echt staat: op de telefoon of iPad kan dat een eigen foto zijn (<source>). */
+      var big = link.getAttribute("href");
+      var srcs = link.querySelectorAll("picture source");
+      for (var s = 0; s < srcs.length; s++) {
+        var media = srcs[s].getAttribute("media");
+        if (!media || window.matchMedia(media).matches) {
+          var set = (srcs[s].getAttribute("srcset") || "").split(",");
+          var last = set[set.length - 1].trim().split(/\s+/)[0];
+          if (last) big = last;
+          break;
+        }
+      }
+      lbImg.src = big;
       lbImg.alt = thumb ? thumb.alt : "";
       lbCount.textContent = "Foto " + (at + 1) + " van " + galleryLinks.length;
     };

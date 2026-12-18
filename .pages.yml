@@ -459,145 +459,145 @@ content:
     type: object
     fields:
     - name: foto1
-      label: Foto 1
+      label: 'Foto 1 (strook links, alleen op een groot scherm)'
       type: image
     - name: foto1_alt
       label: 'Foto 1: korte beschrijving (voor Google en blinden)'
       type: string
     - name: foto2
-      label: Foto 2
+      label: 'Foto 2 (strook links, alleen op een groot scherm)'
       type: image
     - name: foto2_alt
       label: 'Foto 2: korte beschrijving (voor Google en blinden)'
       type: string
     - name: foto3
-      label: Foto 3
+      label: 'Foto 3 (strook links, alleen op een groot scherm)'
       type: image
     - name: foto3_alt
       label: 'Foto 3: korte beschrijving (voor Google en blinden)'
       type: string
     - name: foto4
-      label: Foto 4
+      label: 'Foto 4 (strook links, alleen op een groot scherm)'
       type: image
     - name: foto4_alt
       label: 'Foto 4: korte beschrijving (voor Google en blinden)'
       type: string
     - name: foto5
-      label: Foto 5
+      label: 'Foto 5 (strook links, alleen op een groot scherm)'
       type: image
     - name: foto5_alt
       label: 'Foto 5: korte beschrijving (voor Google en blinden)'
       type: string
     - name: foto6
-      label: Foto 6
+      label: 'Foto 6 (strook links, alleen op een groot scherm)'
       type: image
     - name: foto6_alt
       label: 'Foto 6: korte beschrijving (voor Google en blinden)'
       type: string
     - name: foto7
-      label: Foto 7
+      label: 'Foto 7 (strook links, alleen op een groot scherm)'
       type: image
     - name: foto7_alt
       label: 'Foto 7: korte beschrijving (voor Google en blinden)'
       type: string
     - name: foto8
-      label: Foto 8
+      label: 'Foto 8 (strook links, alleen op een groot scherm)'
       type: image
     - name: foto8_alt
       label: 'Foto 8: korte beschrijving (voor Google en blinden)'
       type: string
     - name: foto9
-      label: Foto 9
+      label: 'Foto 9 (strook links, alleen op een groot scherm)'
       type: image
     - name: foto9_alt
       label: 'Foto 9: korte beschrijving (voor Google en blinden)'
       type: string
     - name: foto10
-      label: Foto 10
+      label: 'Foto 10 (strook links, alleen op een groot scherm)'
       type: image
     - name: foto10_alt
       label: 'Foto 10: korte beschrijving (voor Google en blinden)'
       type: string
     - name: foto11
-      label: Foto 11
+      label: 'Foto 11 (strook links, alleen op een groot scherm)'
       type: image
     - name: foto11_alt
       label: 'Foto 11: korte beschrijving (voor Google en blinden)'
       type: string
     - name: foto12
-      label: Foto 12
+      label: 'Foto 12 (strook links, alleen op een groot scherm)'
       type: image
     - name: foto12_alt
       label: 'Foto 12: korte beschrijving (voor Google en blinden)'
       type: string
     - name: foto13
-      label: Foto 13
+      label: 'Foto 13 (strook rechts, alleen op een groot scherm)'
       type: image
     - name: foto13_alt
       label: 'Foto 13: korte beschrijving (voor Google en blinden)'
       type: string
     - name: foto14
-      label: Foto 14
+      label: 'Foto 14 (strook rechts, alleen op een groot scherm)'
       type: image
     - name: foto14_alt
       label: 'Foto 14: korte beschrijving (voor Google en blinden)'
       type: string
     - name: foto15
-      label: Foto 15
+      label: 'Foto 15 (strook rechts, alleen op een groot scherm)'
       type: image
     - name: foto15_alt
       label: 'Foto 15: korte beschrijving (voor Google en blinden)'
       type: string
     - name: foto16
-      label: Foto 16
+      label: 'Foto 16 (strook rechts, alleen op een groot scherm)'
       type: image
     - name: foto16_alt
       label: 'Foto 16: korte beschrijving (voor Google en blinden)'
       type: string
     - name: foto17
-      label: Foto 17
+      label: 'Foto 17 (strook rechts, alleen op een groot scherm)'
       type: image
     - name: foto17_alt
       label: 'Foto 17: korte beschrijving (voor Google en blinden)'
       type: string
     - name: foto18
-      label: Foto 18
+      label: 'Foto 18 (strook rechts, alleen op een groot scherm)'
       type: image
     - name: foto18_alt
       label: 'Foto 18: korte beschrijving (voor Google en blinden)'
       type: string
     - name: foto19
-      label: Foto 19
+      label: 'Foto 19 (strook rechts, alleen op een groot scherm)'
       type: image
     - name: foto19_alt
       label: 'Foto 19: korte beschrijving (voor Google en blinden)'
       type: string
     - name: foto20
-      label: Foto 20
+      label: 'Foto 20 (strook rechts, alleen op een groot scherm)'
       type: image
     - name: foto20_alt
       label: 'Foto 20: korte beschrijving (voor Google en blinden)'
       type: string
     - name: foto21
-      label: Foto 21
+      label: 'Foto 21 (strook rechts, alleen op een groot scherm)'
       type: image
     - name: foto21_alt
       label: 'Foto 21: korte beschrijving (voor Google en blinden)'
       type: string
     - name: foto22
-      label: Foto 22
+      label: 'Foto 22 (strook rechts, alleen op een groot scherm)'
       type: image
     - name: foto22_alt
       label: 'Foto 22: korte beschrijving (voor Google en blinden)'
       type: string
     - name: foto23
-      label: Foto 23
+      label: 'Foto 23 (strook rechts, alleen op een groot scherm)'
       type: image
     - name: foto23_alt
       label: 'Foto 23: korte beschrijving (voor Google en blinden)'
       type: string
     - name: foto24
-      label: Foto 24
+      label: 'Foto 24 (strook rechts, alleen op een groot scherm)'
       type: image
     - name: foto24_alt
       label: 'Foto 24: korte beschrijving (voor Google en blinden)'
@@ -609,61 +609,61 @@ content:
       label: Titel 1
       type: string
     - name: foto25
-      label: Foto 25
+      label: 'Foto 25 (portfolio, midden)'
       type: image
     - name: foto25_alt
       label: 'Foto 25: korte beschrijving (voor Google en blinden)'
       type: string
     - name: foto26
-      label: Foto 26
+      label: 'Foto 26 (portfolio, boven)'
       type: image
     - name: foto26_alt
       label: 'Foto 26: korte beschrijving (voor Google en blinden)'
       type: string
     - name: foto27
-      label: Foto 27
+      label: 'Foto 27 (portfolio, rechtsboven)'
       type: image
     - name: foto27_alt
       label: 'Foto 27: korte beschrijving (voor Google en blinden)'
       type: string
     - name: foto28
-      label: Foto 28
+      label: 'Foto 28 (portfolio, rechts)'
       type: image
     - name: foto28_alt
       label: 'Foto 28: korte beschrijving (voor Google en blinden)'
       type: string
     - name: foto28_telefoon
-      label: 'Foto 28 op de telefoon (staand). Leeg = de laptopfoto'
+      label: 'Foto 28 alleen op de telefoon. Leeg = dan komt foto 28 er ook op de telefoon. Verander je foto 28? Maak deze dan leeg of kies hier ook de nieuwe foto.'
       type: image
     - name: foto29
-      label: Foto 29
+      label: 'Foto 29 (portfolio, rechtsonder)'
       type: image
     - name: foto29_alt
       label: 'Foto 29: korte beschrijving (voor Google en blinden)'
       type: string
     - name: foto30
-      label: Foto 30
+      label: 'Foto 30 (portfolio, onder)'
       type: image
     - name: foto30_alt
       label: 'Foto 30: korte beschrijving (voor Google en blinden)'
       type: string
     - name: foto31
-      label: Foto 31
+      label: 'Foto 31 (portfolio, linksonder)'
       type: image
     - name: foto31_alt
       label: 'Foto 31: korte beschrijving (voor Google en blinden)'
       type: string
     - name: foto32
-      label: Foto 32
+      label: 'Foto 32 (portfolio, links)'
       type: image
     - name: foto32_alt
       label: 'Foto 32: korte beschrijving (voor Google en blinden)'
       type: string
     - name: foto32_telefoon
-      label: 'Foto 32 op de telefoon (staand). Leeg = de laptopfoto'
+      label: 'Foto 32 alleen op de telefoon. Leeg = dan komt foto 32 er ook op de telefoon. Verander je foto 32? Maak deze dan leeg of kies hier ook de nieuwe foto.'
       type: image
     - name: foto33
-      label: Foto 33
+      label: 'Foto 33 (portfolio, linksboven)'
       type: image
     - name: foto33_alt
       label: 'Foto 33: korte beschrijving (voor Google en blinden)'
@@ -1024,145 +1024,145 @@ content:
     type: object
     fields:
     - name: foto1
-      label: Foto 1
+      label: 'Foto 1 (strook links, alleen op een groot scherm)'
       type: image
     - name: foto1_alt
       label: 'Foto 1: korte beschrijving (voor Google en blinden)'
       type: string
     - name: foto2
-      label: Foto 2
+      label: 'Foto 2 (strook links, alleen op een groot scherm)'
       type: image
     - name: foto2_alt
       label: 'Foto 2: korte beschrijving (voor Google en blinden)'
       type: string
     - name: foto3
-      label: Foto 3
+      label: 'Foto 3 (strook links, alleen op een groot scherm)'
       type: image
     - name: foto3_alt
       label: 'Foto 3: korte beschrijving (voor Google en blinden)'
       type: string
     - name: foto4
-      label: Foto 4
+      label: 'Foto 4 (strook links, alleen op een groot scherm)'
       type: image
     - name: foto4_alt
       label: 'Foto 4: korte beschrijving (voor Google en blinden)'
       type: string
     - name: foto5
-      label: Foto 5
+      label: 'Foto 5 (strook links, alleen op een groot scherm)'
       type: image
     - name: foto5_alt
       label: 'Foto 5: korte beschrijving (voor Google en blinden)'
       type: string
     - name: foto6
-      label: Foto 6
+      label: 'Foto 6 (strook links, alleen op een groot scherm)'
       type: image
     - name: foto6_alt
       label: 'Foto 6: korte beschrijving (voor Google en blinden)'
       type: string
     - name: foto7
-      label: Foto 7
+      label: 'Foto 7 (strook links, alleen op een groot scherm)'
       type: image
     - name: foto7_alt
       label: 'Foto 7: korte beschrijving (voor Google en blinden)'
       type: string
     - name: foto8
-      label: Foto 8
+      label: 'Foto 8 (strook links, alleen op een groot scherm)'
       type: image
     - name: foto8_alt
       label: 'Foto 8: korte beschrijving (voor Google en blinden)'
       type: string
     - name: foto9
-      label: Foto 9
+      label: 'Foto 9 (strook links, alleen op een groot scherm)'
       type: image
     - name: foto9_alt
       label: 'Foto 9: korte beschrijving (voor Google en blinden)'
       type: string
     - name: foto10
-      label: Foto 10
+      label: 'Foto 10 (strook links, alleen op een groot scherm)'
       type: image
     - name: foto10_alt
       label: 'Foto 10: korte beschrijving (voor Google en blinden)'
       type: string
     - name: foto11
-      label: Foto 11
+      label: 'Foto 11 (strook links, alleen op een groot scherm)'
       type: image
     - name: foto11_alt
       label: 'Foto 11: korte beschrijving (voor Google en blinden)'
       type: string
     - name: foto12
-      label: Foto 12
+      label: 'Foto 12 (strook links, alleen op een groot scherm)'
       type: image
     - name: foto12_alt
       label: 'Foto 12: korte beschrijving (voor Google en blinden)'
       type: string
     - name: foto13
-      label: Foto 13
+      label: 'Foto 13 (strook rechts, alleen op een groot scherm)'
       type: image
     - name: foto13_alt
       label: 'Foto 13: korte beschrijving (voor Google en blinden)'
       type: string
     - name: foto14
-      label: Foto 14
+      label: 'Foto 14 (strook rechts, alleen op een groot scherm)'
       type: image
     - name: foto14_alt
       label: 'Foto 14: korte beschrijving (voor Google en blinden)'
       type: string
     - name: foto15
-      label: Foto 15
+      label: 'Foto 15 (strook rechts, alleen op een groot scherm)'
       type: image
     - name: foto15_alt
       label: 'Foto 15: korte beschrijving (voor Google en blinden)'
       type: string
     - name: foto16
-      label: Foto 16
+      label: 'Foto 16 (strook rechts, alleen op een groot scherm)'
       type: image
     - name: foto16_alt
       label: 'Foto 16: korte beschrijving (voor Google en blinden)'
       type: string
     - name: foto17
-      label: Foto 17
+      label: 'Foto 17 (strook rechts, alleen op een groot scherm)'
       type: image
     - name: foto17_alt
       label: 'Foto 17: korte beschrijving (voor Google en blinden)'
       type: string
     - name: foto18
-      label: Foto 18
+      label: 'Foto 18 (strook rechts, alleen op een groot scherm)'
       type: image
     - name: foto18_alt
       label: 'Foto 18: korte beschrijving (voor Google en blinden)'
       type: string
     - name: foto19
-      label: Foto 19
+      label: 'Foto 19 (strook rechts, alleen op een groot scherm)'
       type: image
     - name: foto19_alt
       label: 'Foto 19: korte beschrijving (voor Google en blinden)'
       type: string
     - name: foto20
-      label: Foto 20
+      label: 'Foto 20 (strook rechts, alleen op een groot scherm)'
       type: image
     - name: foto20_alt
       label: 'Foto 20: korte beschrijving (voor Google en blinden)'
       type: string
     - name: foto21
-      label: Foto 21
+      label: 'Foto 21 (strook rechts, alleen op een groot scherm)'
       type: image
     - name: foto21_alt
       label: 'Foto 21: korte beschrijving (voor Google en blinden)'
       type: string
     - name: foto22
-      label: Foto 22
+      label: 'Foto 22 (strook rechts, alleen op een groot scherm)'
       type: image
     - name: foto22_alt
       label: 'Foto 22: korte beschrijving (voor Google en blinden)'
       type: string
     - name: foto23
-      label: Foto 23
+      label: 'Foto 23 (strook rechts, alleen op een groot scherm)'
       type: image
     - name: foto23_alt
       label: 'Foto 23: korte beschrijving (voor Google en blinden)'
       type: string
     - name: foto24
-      label: Foto 24
+      label: 'Foto 24 (strook rechts, alleen op een groot scherm)'
       type: image
     - name: foto24_alt
       label: 'Foto 24: korte beschrijving (voor Google en blinden)'
@@ -1174,61 +1174,61 @@ content:
       label: Titel 1
       type: string
     - name: foto25
-      label: Foto 25
+      label: 'Foto 25 (portfolio, midden)'
       type: image
     - name: foto25_alt
       label: 'Foto 25: korte beschrijving (voor Google en blinden)'
       type: string
     - name: foto26
-      label: Foto 26
+      label: 'Foto 26 (portfolio, boven)'
       type: image
     - name: foto26_alt
       label: 'Foto 26: korte beschrijving (voor Google en blinden)'
       type: string
     - name: foto27
-      label: Foto 27
+      label: 'Foto 27 (portfolio, rechtsboven)'
       type: image
     - name: foto27_alt
       label: 'Foto 27: korte beschrijving (voor Google en blinden)'
       type: string
     - name: foto28
-      label: Foto 28
+      label: 'Foto 28 (portfolio, rechts)'
       type: image
     - name: foto28_alt
       label: 'Foto 28: korte beschrijving (voor Google en blinden)'
       type: string
     - name: foto28_telefoon
-      label: 'Foto 28 op de telefoon (staand). Leeg = de laptopfoto'
+      label: 'Foto 28 alleen op de telefoon. Leeg = dan komt foto 28 er ook op de telefoon. Verander je foto 28? Maak deze dan leeg of kies hier ook de nieuwe foto.'
       type: image
     - name: foto29
-      label: Foto 29
+      label: 'Foto 29 (portfolio, rechtsonder)'
       type: image
     - name: foto29_alt
       label: 'Foto 29: korte beschrijving (voor Google en blinden)'
       type: string
     - name: foto30
-      label: Foto 30
+      label: 'Foto 30 (portfolio, onder)'
       type: image
     - name: foto30_alt
       label: 'Foto 30: korte beschrijving (voor Google en blinden)'
       type: string
     - name: foto31
-      label: Foto 31
+      label: 'Foto 31 (portfolio, linksonder)'
       type: image
     - name: foto31_alt
       label: 'Foto 31: korte beschrijving (voor Google en blinden)'
       type: string
     - name: foto32
-      label: Foto 32
+      label: 'Foto 32 (portfolio, links)'
       type: image
     - name: foto32_alt
       label: 'Foto 32: korte beschrijving (voor Google en blinden)'
       type: string
     - name: foto32_telefoon
-      label: 'Foto 32 op de telefoon (staand). Leeg = de laptopfoto'
+      label: 'Foto 32 alleen op de telefoon. Leeg = dan komt foto 32 er ook op de telefoon. Verander je foto 32? Maak deze dan leeg of kies hier ook de nieuwe foto.'
       type: image
     - name: foto33
-      label: Foto 33
+      label: 'Foto 33 (portfolio, linksboven)'
       type: image
     - name: foto33_alt
       label: 'Foto 33: korte beschrijving (voor Google en blinden)'
@@ -1598,145 +1598,145 @@ content:
     type: object
     fields:
     - name: foto1
-      label: Foto 1
+      label: 'Foto 1 (strook links, alleen op een groot scherm)'
       type: image
     - name: foto1_alt
       label: 'Foto 1: korte beschrijving (voor Google en blinden)'
       type: string
     - name: foto2
-      label: Foto 2
+      label: 'Foto 2 (strook links, alleen op een groot scherm)'
       type: image
     - name: foto2_alt
       label: 'Foto 2: korte beschrijving (voor Google en blinden)'
       type: string
     - name: foto3
-      label: Foto 3
+      label: 'Foto 3 (strook links, alleen op een groot scherm)'
       type: image
     - name: foto3_alt
       label: 'Foto 3: korte beschrijving (voor Google en blinden)'
       type: string
     - name: foto4
-      label: Foto 4
+      label: 'Foto 4 (strook links, alleen op een groot scherm)'
       type: image
     - name: foto4_alt
       label: 'Foto 4: korte beschrijving (voor Google en blinden)'
       type: string
     - name: foto5
-      label: Foto 5
+      label: 'Foto 5 (strook links, alleen op een groot scherm)'
       type: image
     - name: foto5_alt
       label: 'Foto 5: korte beschrijving (voor Google en blinden)'
       type: string
     - name: foto6
-      label: Foto 6
+      label: 'Foto 6 (strook links, alleen op een groot scherm)'
       type: image
     - name: foto6_alt
       label: 'Foto 6: korte beschrijving (voor Google en blinden)'
       type: string
     - name: foto7
-      label: Foto 7
+      label: 'Foto 7 (strook links, alleen op een groot scherm)'
       type: image
     - name: foto7_alt
       label: 'Foto 7: korte beschrijving (voor Google en blinden)'
       type: string
     - name: foto8
-      label: Foto 8
+      label: 'Foto 8 (strook links, alleen op een groot scherm)'
       type: image
     - name: foto8_alt
       label: 'Foto 8: korte beschrijving (voor Google en blinden)'
       type: string
     - name: foto9
-      label: Foto 9
+      label: 'Foto 9 (strook links, alleen op een groot scherm)'
       type: image
     - name: foto9_alt
       label: 'Foto 9: korte beschrijving (voor Google en blinden)'
       type: string
     - name: foto10
-      label: Foto 10
+      label: 'Foto 10 (strook links, alleen op een groot scherm)'
       type: image
     - name: foto10_alt
       label: 'Foto 10: korte beschrijving (voor Google en blinden)'
       type: string
     - name: foto11
-      label: Foto 11
+      label: 'Foto 11 (strook links, alleen op een groot scherm)'
       type: image
     - name: foto11_alt
       label: 'Foto 11: korte beschrijving (voor Google en blinden)'
       type: string
     - name: foto12
-      label: Foto 12
+      label: 'Foto 12 (strook links, alleen op een groot scherm)'
       type: image
     - name: foto12_alt
       label: 'Foto 12: korte beschrijving (voor Google en blinden)'
       type: string
     - name: foto13
-      label: Foto 13
+      label: 'Foto 13 (strook rechts, alleen op een groot scherm)'
       type: image
     - name: foto13_alt
       label: 'Foto 13: korte beschrijving (voor Google en blinden)'
       type: string
     - name: foto14
-      label: Foto 14
+      label: 'Foto 14 (strook rechts, alleen op een groot scherm)'
       type: image
     - name: foto14_alt
       label: 'Foto 14: korte beschrijving (voor Google en blinden)'
       type: string
     - name: foto15
-      label: Foto 15
+      label: 'Foto 15 (strook rechts, alleen op een groot scherm)'
       type: image
     - name: foto15_alt
       label: 'Foto 15: korte beschrijving (voor Google en blinden)'
       type: string
     - name: foto16
-      label: Foto 16
+      label: 'Foto 16 (strook rechts, alleen op een groot scherm)'
       type: image
     - name: foto16_alt
       label: 'Foto 16: korte beschrijving (voor Google en blinden)'
       type: string
     - name: foto17
-      label: Foto 17
+      label: 'Foto 17 (strook rechts, alleen op een groot scherm)'
       type: image
     - name: foto17_alt
       label: 'Foto 17: korte beschrijving (voor Google en blinden)'
       type: string
     - name: foto18
-      label: Foto 18
+      label: 'Foto 18 (strook rechts, alleen op een groot scherm)'
       type: image
     - name: foto18_alt
       label: 'Foto 18: korte beschrijving (voor Google en blinden)'
       type: string
     - name: foto19
-      label: Foto 19
+      label: 'Foto 19 (strook rechts, alleen op een groot scherm)'
       type: image
     - name: foto19_alt
       label: 'Foto 19: korte beschrijving (voor Google en blinden)'
       type: string
     - name: foto20
-      label: Foto 20
+      label: 'Foto 20 (strook rechts, alleen op een groot scherm)'
       type: image
     - name: foto20_alt
       label: 'Foto 20: korte beschrijving (voor Google en blinden)'
       type: string
     - name: foto21
-      label: Foto 21
+      label: 'Foto 21 (strook rechts, alleen op een groot scherm)'
       type: image
     - name: foto21_alt
       label: 'Foto 21: korte beschrijving (voor Google en blinden)'
       type: string
     - name: foto22
-      label: Foto 22
+      label: 'Foto 22 (strook rechts, alleen op een groot scherm)'
       type: image
     - name: foto22_alt
       label: 'Foto 22: korte beschrijving (voor Google en blinden)'
       type: string
     - name: foto23
-      label: Foto 23
+      label: 'Foto 23 (strook rechts, alleen op een groot scherm)'
       type: image
     - name: foto23_alt
       label: 'Foto 23: korte beschrijving (voor Google en blinden)'
       type: string
     - name: foto24
-      label: Foto 24
+      label: 'Foto 24 (strook rechts, alleen op een groot scherm)'
       type: image
     - name: foto24_alt
       label: 'Foto 24: korte beschrijving (voor Google en blinden)'
@@ -1748,61 +1748,61 @@ content:
       label: Titel 1
       type: string
     - name: foto25
-      label: Foto 25
+      label: 'Foto 25 (portfolio, midden)'
       type: image
     - name: foto25_alt
       label: 'Foto 25: korte beschrijving (voor Google en blinden)'
       type: string
     - name: foto26
-      label: Foto 26
+      label: 'Foto 26 (portfolio, boven)'
       type: image
     - name: foto26_alt
       label: 'Foto 26: korte beschrijving (voor Google en blinden)'
       type: string
     - name: foto27
-      label: Foto 27
+      label: 'Foto 27 (portfolio, rechtsboven)'
       type: image
     - name: foto27_alt
       label: 'Foto 27: korte beschrijving (voor Google en blinden)'
       type: string
     - name: foto28
-      label: Foto 28
+      label: 'Foto 28 (portfolio, rechts)'
       type: image
     - name: foto28_alt
       label: 'Foto 28: korte beschrijving (voor Google en blinden)'
       type: string
     - name: foto28_telefoon
-      label: 'Foto 28 op de telefoon (staand). Leeg = de laptopfoto'
+      label: 'Foto 28 alleen op de telefoon. Leeg = dan komt foto 28 er ook op de telefoon. Verander je foto 28? Maak deze dan leeg of kies hier ook de nieuwe foto.'
       type: image
     - name: foto29
-      label: Foto 29
+      label: 'Foto 29 (portfolio, rechtsonder)'
       type: image
     - name: foto29_alt
       label: 'Foto 29: korte beschrijving (voor Google en blinden)'
       type: string
     - name: foto30
-      label: Foto 30
+      label: 'Foto 30 (portfolio, onder)'
       type: image
     - name: foto30_alt
       label: 'Foto 30: korte beschrijving (voor Google en blinden)'
       type: string
     - name: foto31
-      label: Foto 31
+      label: 'Foto 31 (portfolio, linksonder)'
       type: image
     - name: foto31_alt
       label: 'Foto 31: korte beschrijving (voor Google en blinden)'
       type: string
     - name: foto32
-      label: Foto 32
+      label: 'Foto 32 (portfolio, links)'
       type: image
     - name: foto32_alt
       label: 'Foto 32: korte beschrijving (voor Google en blinden)'
       type: string
     - name: foto32_telefoon
-      label: 'Foto 32 op de telefoon (staand). Leeg = de laptopfoto'
+      label: 'Foto 32 alleen op de telefoon. Leeg = dan komt foto 32 er ook op de telefoon. Verander je foto 32? Maak deze dan leeg of kies hier ook de nieuwe foto.'
       type: image
     - name: foto33
-      label: Foto 33
+      label: 'Foto 33 (portfolio, linksboven)'
       type: image
     - name: foto33_alt
       label: 'Foto 33: korte beschrijving (voor Google en blinden)'
