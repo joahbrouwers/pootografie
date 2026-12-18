@@ -56,8 +56,8 @@
 <section class="section section-white" id="formulier" style="padding-top:2.5rem">
 <div class="container contact-layout">
 <div class="form-wrap">
-<!-- data-endpoint: de webadres van de n8n-webhook die de aanvraag ontvangt. Leeg = het formulier opent een vooraf ingevulde e-mail. -->
-<form data-endpoint="" enctype="multipart/form-data" id="aanvraagformulier" method="POST" novalidate
+<!-- data-endpoint: het adres van de n8n-workflow "Pootografie 4 - Website aanvraag". Leeg = het formulier opent een vooraf ingevulde e-mail. -->
+<form data-endpoint="https://pootografie.app.n8n.cloud/webhook/pootografie-aanvraag-2b0785b254482ca1" enctype="multipart/form-data" id="aanvraagformulier" method="POST" novalidate
  data-t-veld="{{ c.blok3.fout_veld|e }}" data-t-email="{{ c.blok3.fout_email|e }}" data-t-keuze="{{ c.blok3.fout_keuze|e }}" data-t-akkoord="{{ c.blok3.fout_akkoord|e }}" data-t-fotos="{{ c.blok3.fout_fotos|e }}" data-t-samen="{{ c.blok3.fout_samen|e }}"
  data-t-bezig="{{ c.blok3.bezig|e }}" data-t-mislukt="{{ c.blok3.mislukt|e }}" data-t-geen="{{ c.blok3.foto_geen|e }}" data-t-een="{{ c.blok3.foto_een|e }}" data-t-meer="{{ c.blok3.foto_meer|e }}">
 <div aria-hidden="true" class="hp-field">
