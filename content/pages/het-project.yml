@@ -1,10 +1,15 @@
 seo:
   titel: Het project | Pootografie
-  beschrijving: Waarom ik ieder weekend honden op straat fotografeer en iedereen één foto geef. Heb ik jouw hond gefotografeerd? Lees wat je met je foto kunt doen.
+  beschrijving: >-
+    Waarom ik ieder weekend honden op straat fotografeer en iedereen één foto
+    geef. Heb ik jouw hond gefotografeerd? Lees wat je met je foto kunt doen.
 blok1:
   kopje1: Het project
   titel1: Iedere hond verdient een herinnering
-  intro1: Heb ik deze week jouw hond gefotografeerd? Dan ben je een van de mensen die ik voor dit project heb ontmoet. Hier lees je waarom ik ieder weekend met mijn camera de straat op ga.
+  intro1: >-
+    Heb ik deze week jouw hond gefotografeerd? Dan ben je een van de mensen die
+    ik voor dit project heb ontmoet. Hier lees je waarom ik ieder weekend met
+    mijn camera de straat op ga.
   knop1: Lees het verhaal
   knop2: Wat kun je met je foto?
   foto1: /img/projectfoto-franse-bulldog.jpg
@@ -15,18 +20,32 @@ blok1:
   foto3_alt: Bruine labrador staat aan de lijn op straat tussen de herfstbladeren
 blok2:
   titel1: Hoe het begon
-  tekst1: 'Het begon op een willekeurige dag in Amsterdam. Ik koos een park uit en had één plan: mensen met een hond aanspreken en vragen of ik hun hond mocht fotograferen.'
-  tekst2: Daar ontmoette ik een mevrouw met haar boxer. Hij was ernstig ziek en had niet veel tijd meer. Toen ik haar de foto liet zien, begon ze te huilen. Ze had nu een foto van hem die ze altijd kon bewaren.
+  tekst1: >-
+    Het begon op een willekeurige dag in Amsterdam. Ik koos een park uit en had
+    één plan: mensen met een hond aanspreken en vragen of ik hun hond mocht
+    fotograferen.
+  tekst2: >-
+    Daar ontmoette ik een mevrouw met haar boxer. Hij was ernstig ziek en had
+    niet veel tijd meer. Toen ik haar de foto liet zien, begon ze te huilen. Ze
+    had nu een foto van hem die ze altijd kon bewaren.
   citaat1: Toen besefte ik hoeveel één foto voor iemand kan betekenen.
 blok3:
   foto1: /img/projectfoto-teckel-schouder.jpg
   foto1_alt: Teckel leunt over de schouder van zijn baasje
   titel1: Waarom ik dit doe
   intro1: Iedereen verdient een mooie herinnering aan zijn hond.
-  tekst1: Op je telefoon staan misschien honderden foto's van je hond, maar vaak geen enkele waarin hij echt goed tot zijn recht komt. Elke hond heeft zijn eigen karakter en zijn eigen manier van kijken. Dat wil ik vastleggen.
-  tekst2: 'Ik wil dat je over vijf, tien of vijftien jaar naar je foto kijkt en meteen zegt:'
-  citaat1: '"Dit is hem."'
-  tekst3: Daarom wacht ik niet tot mensen zelf een fotograaf zoeken. Ik ga naar ze toe, zodat zoveel mogelijk mensen een foto van hun hond hebben die ze altijd kunnen bewaren.
+  tekst1: >-
+    Op je telefoon staan misschien honderden foto's van je hond, maar vaak geen
+    enkele waarin hij echt goed tot zijn recht komt. Elke hond heeft zijn eigen
+    karakter en zijn eigen manier van kijken. Dat wil ik vastleggen.
+  tekst2: >-
+    Ik wil dat je over vijf, tien of vijftien jaar naar je foto kijkt en meteen
+    zegt:
+  citaat1: "\"Dit is hem.\""
+  tekst3: >-
+    Daarom wacht ik niet tot mensen zelf een fotograaf zoeken. Ik ga naar ze
+    toe, zodat zoveel mogelijk mensen een foto van hun hond hebben die ze altijd
+    kunnen bewaren.
   tekst4: Heb ik jouw hond gefotografeerd?
   knop1: Wat kun je met je foto?
   knop2: Verder lezen
@@ -48,11 +67,17 @@ blok4:
   foto1: /img/projectfoto-joah-met-herder.jpg
   foto1_alt: Joah zit gehurkt naast een herdershond met een rood tuigje in het park
   tekst8: <span class="fact-num">1</span><span class="fact-label">foto per hond</span>
-  tekst9: <span class="fact-num">± 20</span><span class="fact-label">honden op één dag</span>
-  tekst10: Iedereen krijgt één foto van mij. Zo kan ik zoveel mogelijk mensen helpen. Op één dag geef ik ongeveer twintig mensen een foto van hun hond.
+  tekst9: >-
+    <span class="fact-num">± 20</span><span class="fact-label">honden op één
+    dag</span>
+  tekst10: >-
+    Iedereen krijgt één foto van mij. Zo kan ik zoveel mogelijk mensen helpen.
+    Op één dag geef ik ongeveer twintig mensen een foto van hun hond.
 blok5:
   titel1: Wat ik probeer vast te leggen
-  tekst1: Het belangrijkste is dat je je eigen hond herkent in de foto. Daarom kijk ik bij elke hond naar wat hem anders maakt dan andere honden.
+  tekst1: >-
+    Het belangrijkste is dat je je eigen hond herkent in de foto. Daarom kijk ik
+    bij elke hond naar wat hem anders maakt dan andere honden.
   foto1: /img/projectfoto-bulldog-gras.jpg
   foto1_alt: Engelse bulldog zit in het gras tussen de herfstbladeren
   kop1: Karakter
@@ -78,29 +103,42 @@ blok5:
   kop6: Zichzelf
   tekst7: Ik laat de hond zichzelf zijn en dwing geen pose af.
 blok6:
-  foto1: /img/projectfoto-twee-labradors.jpg
+  foto1: /img/DSC01879 (1).jpg
   foto1_alt: Zwarte en blonde labrador zitten naast elkaar in het gras
   foto1_telefoon: /img/projectfoto-newfoundlander.jpg
   kopje1: De kern van Pootografie
-  titel1: Iedere hond verdient een herinnering. En iedere eigenaar verdient de kans om die herinnering voor altijd te bewaren.
+  titel1: >-
+    Iedere hond verdient een herinnering. En iedere eigenaar verdient de kans om
+    die herinnering voor altijd te bewaren.
 blok7:
   kopje1: Heb ik jouw hond gefotografeerd?
   titel1: Wat je met je foto kunt doen
-  tekst1: Leuk dat je de tijd neemt om dit te lezen. Met je foto kun je meer doen dan hem op je telefoon bewaren.
+  tekst1: >-
+    Leuk dat je de tijd neemt om dit te lezen. Met je foto kun je meer doen dan
+    hem op je telefoon bewaren.
   kop1: Geef hem een mooie plek
-  tekst2: Op je telefoon raakt een foto snel tussen de rest. Als print aan de muur zie je je hond iedere dag, en voelt de herinnering echter.
+  tekst2: >-
+    Op je telefoon raakt een foto snel tussen de rest. Als print aan de muur zie
+    je je hond iedere dag, en voelt de herinnering echter.
   knop1: Bekijk de prints
   kop2: Deel je foto en tag mij
-  tekst3: Zet je foto op social media en tag @pootografie_. Dan zien anderen hem ook, en ik zie graag waar mijn foto's terechtkomen.
+  tekst3: >-
+    Zet je foto op social media en tag @pootografie_. Dan zien anderen hem ook,
+    en ik zie graag waar mijn foto's terechtkomen.
   knop2: Naar @pootografie_
   kop3: Vertel het verhaal door
-  tekst4: Mijn doel is dat heel Nederland en België dit project kent. Vertel erover aan vrienden en familie. Hoe meer mensen het kennen, hoe meer honden ik kan fotograferen.
+  tekst4: >-
+    Mijn doel is dat heel Nederland en België dit project kent. Vertel erover
+    aan vrienden en familie. Hoe meer mensen het kennen, hoe meer honden ik kan
+    fotograferen.
   knop3: Deel op Instagram
   knop4: Deel op Facebook
 blok8:
   kopje1: Op Instagram
   titel1: Volg het project
-  tekst1: Misschien staat jouw hond er straks ook tussen. Klik op een foto om mee te kijken.
+  tekst1: >-
+    Misschien staat jouw hond er straks ook tussen. Klik op een foto om mee te
+    kijken.
   foto1: /img/projectfoto-beagle-vlonder.jpg
   foto1_alt: Beagle zit op een houten vlonder in het park
   foto2: /img/projectfoto-grote-hond-bos.jpg
@@ -161,6 +199,8 @@ blok8:
 blok9:
   kopje1: Meer dan één foto?
   titel1: Heb jij een hond, of ken je iemand met een hond?
-  tekst1: Bij een fotoshoot neem ik ruim de tijd voor jou en je hond, en krijg je meerdere foto's. Je kunt een fotoshoot ook cadeau geven.
+  tekst1: >-
+    Bij een fotoshoot neem ik ruim de tijd voor jou en je hond, en krijg je
+    meerdere foto's. Je kunt een fotoshoot ook cadeau geven.
   knop1: Bekijk de fotoshoots
   knop2: Geef een cadeaubon
