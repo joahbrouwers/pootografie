@@ -5,58 +5,55 @@ blok1:
   titel1: Privacyverklaring
   intro1: Ik ga zorgvuldig om met je gegevens. Hier lees je welke gegevens je met Pootografie deelt, waarom ik ze nodig heb en wat ik ermee doe.
 blok2:
-  inhoud1: '<h2>Wie ben ik?</h2>
-
-    <p>Pootografie is het hondenfotografiebedrijf van Joah, gevestigd in Limburg. Je bereikt mij via <a href="mailto:contact@pootografie.nl">contact@pootografie.nl</a>.</p>
-
-    <h2>Welke gegevens verzamel ik?</h2>
-
-    <p>Via het aanvraagformulier ontvang ik de gegevens die je zelf invult:</p>
-
+  inhoud1: |-
+    <h2>Wie ik ben</h2>
+    <p>Pootografie is een eenmanszaak van Joah Timon Brouwers, ingeschreven bij de Kamer van Koophandel onder nummer 87408996. Ik ben gevestigd aan Disselhof 3, 6418 JM Heerlen. Je bereikt mij via <a href="mailto:contact@pootografie.nl">contact@pootografie.nl</a>. Ik ben verantwoordelijk voor de gegevens die ik verwerk.</p>
+    <h2>Welke gegevens ik verwerk</h2>
+    <p>Via het aanvraagformulier op deze website verwerk ik:</p>
     <ul>
-
-    <li>je naam, e-mailadres en telefoonnummer;</li>
-
-    <li>je factuurgegevens (adres, postcode, plaats, land en eventueel je bedrijfsnaam);</li>
-
-    <li>informatie over je hond (naam, ras, leeftijd, karakter en bijzonderheden);</li>
-
-    <li>je wensen voor de fotoshoot of je bestelling;</li>
-
-    <li>foto''s van je hond, als je die uploadt.</li>
-
+    <li>je voornaam en achternaam, e-mailadres en telefoonnummer;</li>
+    <li>je factuuradres: straat, huisnummer, postcode, plaats, land en eventueel je bedrijfsnaam;</li>
+    <li>gegevens over je hond: ras, leeftijd, aantal honden, karakter en eventuele bijzonderheden;</li>
+    <li>de inhoud van je vraag of aanvraag;</li>
+    <li>eventuele foto's van je hond die je uploadt.</li>
     </ul>
-
-    <h2>Waarvoor gebruik ik je gegevens?</h2>
-
-    <ul>
-
-    <li><strong>Contact:</strong> om je aanvraag te beantwoorden en de fotoshoot met je te bespreken, onder andere via WhatsApp.</li>
-
-    <li><strong>Voorbereiding:</strong> de informatie en foto''s van je hond helpen mij de fotoshoot voor te bereiden.</li>
-
-    <li><strong>Facturatie en administratie:</strong> je factuurgegevens gebruik ik om facturen op te stellen.</li>
-
-    <li><strong>Publicatie:</strong> foto''s van je hond gebruik ik alleen op de website of sociale media als je daar apart toestemming voor geeft. Die toestemming kun je altijd intrekken.</li>
-
-    </ul>
-
-    <p>Ik verkoop je gegevens niet aan anderen.</p>
-
-    <h2>Diensten die ik gebruik</h2>
-
-    <p>Het aanvraagformulier wordt verstuurd via n8n, een dienst die je gegevens automatisch naar mijn e-mail stuurt en jou een bevestiging mailt. Die e-mails gaan via Gmail (Google). n8n bewaart je gegevens en foto''s daarna niet. Voor contact gebruik ik WhatsApp en e-mail.</p>
-
-    <h2>Cookies en tracking</h2>
-
+    <p>Bij een straatmoment, als ik je hond op straat heb gefotografeerd, verwerk ik je voornaam, e-mailadres en/of telefoonnummer, die je zelf invult in een formulier, en de foto van je hond.</p>
+    <p>Ik verwerk geen betaalgegevens. Betalingen gaan buiten deze website om.</p>
     <p>Deze website gebruikt geen cookies, geen statistieken en geen trackers.</p>
-
-    <h2>Hoe lang bewaar ik je gegevens?</h2>
-
-    <p>Ik bewaar je gegevens niet langer dan nodig is voor het doel waarvoor je ze hebt gedeeld, of zolang de wet dat verplicht (bijvoorbeeld voor de administratie).</p>
-
+    <h2>Waarvoor ik je gegevens gebruik</h2>
+    <ul>
+    <li><strong>Je aanvraag beantwoorden</strong> en een fotoshoot met je afspreken. Dit doe ik omdat je erom vraagt en om een overeenkomst met je te kunnen sluiten.</li>
+    <li><strong>De fotoshoot voorbereiden</strong>, bijvoorbeeld door je hond te leren kennen.</li>
+    <li><strong>Facturatie en administratie.</strong> Dit verplicht de wet mij te doen.</li>
+    <li><strong>Contact opnemen na een straatmoment</strong>, over de foto van je hond of een fotoshoot. Dit doe ik met jouw toestemming, die je geeft door je gegevens te delen.</li>
+    <li><strong>Foto's van je hond laten zien</strong> op mijn website of social media. Dit doe ik alleen met jouw uitdrukkelijke toestemming.</li>
+    </ul>
+    <p>Ik gebruik je gegevens alleen om mijn dienstverlening en mijn bedrijf te verbeteren en te laten zien. Ik gebruik ze niet voor andere doelen. Ik verkoop je gegevens niet aan anderen en gebruik ze niet voor advertenties.</p>
+    <h2>Wie er meekijkt</h2>
+    <p>Ik werk met de volgende diensten, die je gegevens namens mij verwerken:</p>
+    <ul>
+    <li><strong>n8n</strong> (cloudversie): verwerkt het ingevulde formulier en stuurt het door naar mij. De servers staan in Europa. n8n bewaart aanvragen niet na verzending.</li>
+    <li><strong>Strato</strong>: verstuurt de bevestigingsmail naar jou en stuurt je aanvraag door naar mijn e-mail.</li>
+    <li><strong>Tally</strong>: het formulier voor straatmomenten.</li>
+    <li><strong>Cloudinary</strong>: opslag van foto's van honden, van klanten en van straatmomenten, zodat je de foto kunt downloaden.</li>
+    <li><strong>WhatsApp (Meta)</strong>: als ik na je aanvraag of over een fotoshoot contact met je opneem.</li>
+    <li><strong>GitHub</strong>: hosting van deze website.</li>
+    </ul>
+    <h2>Hoe lang ik je gegevens bewaar</h2>
+    <ul>
+    <li><strong>Factuur- en administratiegegevens:</strong> 7 jaar, vanwege de wettelijke bewaarplicht.</li>
+    <li><strong>Aanvragen die niet tot een fotoshoot leiden:</strong> 1 jaar na je aanvraag. Daarna verwijder ik ze.</li>
+    <li><strong>Foto's van je hond uit een fotoshoot:</strong> tot 6 maanden na de fotoshoot. Daarna verwijder ik ze, tenzij je opnieuw toestemming geeft.</li>
+    <li><strong>Gegevens van een straatmoment</strong> (naam, e-mail, telefoonnummer en foto): 24 maanden na het moment, tenzij je binnen die tijd een fotoshoot boekt. Daarna verwijder ik ze.</li>
+    <li><strong>Foto's die ik publiceer met jouw toestemming:</strong> tot je die toestemming intrekt.</li>
+    </ul>
+    <h2>Foto's van je hond op website en social media</h2>
+    <p>Ik gebruik foto's van je hond alleen op mijn website en op social media als je daar apart toestemming voor geeft. Dat doe je met het vakje in het formulier, of bij het straatmoment. Je kunt die toestemming altijd intrekken, via <a href="mailto:contact@pootografie.nl">contact@pootografie.nl</a> of via WhatsApp. Ik verwijder de foto dan zo snel mogelijk van mijn website en social media, voor zover ik dat kan.</p>
+    <h2>Beveiliging</h2>
+    <p>Het formulier wordt via een beveiligde verbinding verstuurd. Ik beveilig je gegevens zo goed als ik kan.</p>
     <h2>Jouw rechten</h2>
-
-    <p>Je hebt het recht om je gegevens in te zien, te laten corrigeren of te laten verwijderen, en om je toestemming in te trekken. Stuur daarvoor een e-mail naar <a href="mailto:contact@pootografie.nl">contact@pootografie.nl</a>. Ben je niet tevreden over hoe ik met je gegevens omga? Dan kun je een klacht indienen bij de Autoriteit Persoonsgegevens.</p>
-
-    <p class="small" style="margin-top:2.5rem"><a href="contact.html">Vraag een fotoshoot aan</a></p>'
+    <p>Je hebt het recht om je gegevens in te zien, te laten corrigeren of te laten verwijderen, de verwerking te laten beperken, bezwaar te maken, je gegevens over te laten dragen en je toestemming in te trekken. Stuur daarvoor een e-mail naar <a href="mailto:contact@pootografie.nl">contact@pootografie.nl</a>. Ik reageer binnen één maand.</p>
+    <p>Ben je niet tevreden over hoe ik met je gegevens omga? Dan kun je een klacht indienen bij de <a href="https://www.autoriteitpersoonsgegevens.nl" rel="noopener" target="_blank">Autoriteit Persoonsgegevens</a>.</p>
+    <h2>Wijzigingen</h2>
+    <p>Ik kan deze privacyverklaring aanpassen. De datum hieronder geldt voor de laatste versie.</p>
+    <p class="small">Laatst bijgewerkt: 18 december 2026. <a href="contact.html">Vraag een fotoshoot aan</a></p>
