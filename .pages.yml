@@ -3357,7 +3357,7 @@ content:
     label: 'Print-blok tonen (aanvinken = het print-blok staat weer op de pagina)'
     type: boolean
   - name: toon_project
-      label: 'Project-blok tonen (aanvinken = het project-blok staat weer op de pagina)'
+    label: 'Project-blok tonen (aanvinken = het project-blok staat weer op de pagina)'
     type: boolean
   - name: toon_honden
     label: 'Strook "Deze honden heb ik ook gefotografeerd" tonen (aanvinken = de strook staat weer op de pagina)'
