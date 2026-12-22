@@ -108,6 +108,8 @@
 <h2>{{ c.blok4.titel1|inline }}</h2>
 <div class="plan-price"><span class="plan-price-label">{{ c.blok4.prijs1|inline }}</span><span class="price-blank">{{ c.blok4.prijs2|inline }}</span></div>
 {{ c.blok4.prijs3|para('<p class="plan-price-note">') }}
+{% if c.blok4.plekken_over %}<p class="plekken-note"><span aria-hidden="true">●</span> Er zijn nog {{ c.blok4.plekken_over }} plekken over{% if c.blok4.plekken_maand %} voor {{ c.blok4.plekken_maand }}{% endif %}.</p>
+{% endif %}
 <ul class="plan-list">
 <li><span class="plan-icon"><svg aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" viewBox="0 0 24 24"><rect height="14" rx="2" width="18" x="3" y="4"></rect><path d="M3 14l5-4 4 3 3-2 6 5"></path><path d="M12 21v-3M8.5 21h7"></path></svg></span><div><h3>{{ c.blok4.kop1|inline }}</h3>{{ c.blok4.tekst1|para('<p>') }}</div></li>
 <li><span class="plan-icon"><svg aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"></circle><path d="M12 7.5V12l3 2"></path></svg></span><div><h3>{{ c.blok4.kop2|inline }}</h3>{{ c.blok4.tekst2|para('<p>') }}</div></li>

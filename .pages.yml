@@ -1871,6 +1871,12 @@ content:
     - name: prijs3
       label: Prijs 3
       type: string
+    - name: plekken_over
+      label: 'Plekken over (alleen invullen als het klopt; leeg = niet tonen)'
+      type: string
+    - name: plekken_maand
+      label: 'Welke maand (bij plekken over, bijv. januari)'
+      type: string
     - name: kop1
       label: Kop 1
       type: string
