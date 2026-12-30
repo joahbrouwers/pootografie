@@ -174,6 +174,13 @@ def big(path):
     return v[-1][0] if v else quote(str(path or "").lstrip("/"))
 
 
+def share(path):
+    """Foto die WhatsApp en Facebook tonen als iemand de pagina deelt (max 1280 px, anders te zwaar)."""
+    v = _variants(path) if path else None
+    fit = [x for x in v or [] if x[1] <= 1280] or v
+    return SITE_URL + (fit[-1][0] if fit else "img/hond-heide-zonsondergang.jpg")
+
+
 # Media queries per apparaat (zelfde grenzen als in de CSS; iPad ook herkend aan het touchscreen)
 MQ_PHONE = "(max-width: 760px)"
 MQ_IPAD = "(min-width: 761px) and (max-width: 1100px), (min-width: 761px) and (any-pointer: coarse)"
@@ -238,6 +245,15 @@ def add_webp(html):
         last = m.end()
     out.append(html[last:])
     return "".join(out)
+
+
+SLIDE = re.compile(r'<figure\b[^>]*\bclass="slide"[^>]*>.*?</figure>', re.S)
+
+
+def defer_slides(html):
+    """Foto 2 en verder van een slideshow wachten tot de pagina geladen is (main.js zet ze aan).
+    Anders laden ze tegelijk met het lettertype en verschijnt de tekst op een telefoon later."""
+    return SLIDE.sub(lambda m: re.sub(r"\s(srcset|src)=", r" data-\1=", m.group(0)), html)
 
 
 def photos_in(html):
@@ -375,7 +391,7 @@ def main():
                          "de site toont daarom het begin van de review.")
     hidden = {name for name, key in SWITCHABLE.items() if site.get(key) is not True}
     stories = load_stories() if "verhalen" not in hidden else []
-    env.globals.update(img=img, big=big, pic=pic, business_ld=business_ld, service_ld=service_ld, site=site, reviews=reviews, verhalen=stories, v=version)
+    env.globals.update(img=img, big=big, share=share, pic=pic, business_ld=business_ld, service_ld=service_ld, site=site, reviews=reviews, verhalen=stories, v=version)
 
     pages = []
     page_imgs = {}
@@ -387,7 +403,7 @@ def main():
         html = add_webp(strip_links(env.get_template("pages/" + name + ".html").render(c=c), hidden))
         loc = SITE_URL if name == "index" else f"{SITE_URL}{name}.html"
         page_imgs[loc] = photos_in(html)
-        open(os.path.join(OUT, name + ".html"), "w", encoding="utf-8", newline="\n").write(html)
+        open(os.path.join(OUT, name + ".html"), "w", encoding="utf-8", newline="\n").write(defer_slides(html))
         pages.append(name)
 
     story_tpl = env.get_template("verhaal.html")

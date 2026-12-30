@@ -137,12 +137,24 @@
   });
 
   /* ---------- Slideshows (home en fotoshootpagina's; automatisch, loopt door bij aanwijzen) ---------- */
+  /* Foto 2 en verder laden pas na de rest van de pagina (zie defer_slides in build.py). */
+  var loadSlides = function () {
+    document.querySelectorAll(".slide [data-srcset], .slide [data-src]").forEach(function (el) {
+      ["srcset", "src"].forEach(function (a) {
+        if (el.hasAttribute("data-" + a)) { el.setAttribute(a, el.getAttribute("data-" + a)); el.removeAttribute("data-" + a); }
+      });
+    });
+  };
+  if (document.readyState === "complete") loadSlides(); else window.addEventListener("load", loadSlides);
   document.querySelectorAll(".slideshow, .shoot-slides").forEach(function (show) {
     var slides = show.querySelectorAll(".slide");
     var current = 0;
     var timer = null;
     var reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
     var go = function (n) {
+      /* nog niet binnen: de huidige foto blijft staan tot de volgende er is */
+      var next = slides[(n + slides.length) % slides.length].querySelector("img");
+      if (next && (!next.hasAttribute("src") || !next.complete)) return;
       slides[current].classList.remove("is-active");
       slides[current].setAttribute("aria-hidden", "true");
       current = (n + slides.length) % slides.length;

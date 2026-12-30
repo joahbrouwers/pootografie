@@ -11,9 +11,10 @@
 <meta content="{{ c.seo.beschrijving|e }}" property="og:description">
 <meta content="website" property="og:type">
 <meta content="nl_NL" property="og:locale">
-<meta content="https://pootografie.nl/img/mini-spaniel-mos-1920.jpg" property="og:image">
+<meta content="{{ share(c.blok1.foto1) }}" property="og:image">
 <link href="img/logo-pootografie-embleem.png" rel="icon" type="image/png">
 <link as="font" crossorigin href="fonts/gfs-didot.woff2" rel="preload" type="font/woff2">
+<link as="font" crossorigin href="fonts/libre-baskerville.woff2" rel="preload" type="font/woff2">
 <link href="css/style.css?v={{ v }}" rel="stylesheet">
 {{ service_ld("Minishoot winter", "minishoot", ("Minishoot", c.blok4.prijs2)) }}
 </head>
