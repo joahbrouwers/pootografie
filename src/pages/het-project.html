@@ -57,9 +57,9 @@
 </div>
 </div>
 <div class="project-collage">
-<img alt="{{ c.blok1.foto1_alt|e }}" fetchpriority="high" {{ img(c.blok1.foto1) }}>
-<img alt="{{ c.blok1.foto2_alt|e }}" {{ img(c.blok1.foto2) }}>
-<img alt="{{ c.blok1.foto3_alt|e }}" {{ img(c.blok1.foto3) }}>
+<img alt="{{ c.blok1.foto1_alt|e }}" fetchpriority="high" sizes="(max-width: 760px) 33vw, 360px" {{ img(c.blok1.foto1) }}>
+<img alt="{{ c.blok1.foto2_alt|e }}" sizes="(max-width: 760px) 33vw, 360px" {{ img(c.blok1.foto2) }}>
+<img alt="{{ c.blok1.foto3_alt|e }}" sizes="(max-width: 760px) 33vw, 360px" {{ img(c.blok1.foto3) }}>
 </div>
 </div>
 </section>
@@ -74,7 +74,7 @@
 </section>
 <section class="section story">
 <div class="container split story-split">
-<div class="split-photo split-photo--4x5"><img alt="{{ c.blok3.foto1_alt|e }}" loading="lazy" {{ img(c.blok3.foto1) }}></div>
+<div class="split-photo split-photo--4x5"><img alt="{{ c.blok3.foto1_alt|e }}" loading="lazy" sizes="(max-width: 860px) 100vw, 50vw" {{ img(c.blok3.foto1) }}></div>
 <div class="story-text">
 <p class="chapter-num">02</p>
 <h2>{{ c.blok3.titel1|inline }}</h2>
@@ -111,7 +111,7 @@
 <li style="--s:5"><span class="step-icon"><svg aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" viewBox="0 0 24 24"><rect height="18" rx="1.5" width="16" x="4" y="3"></rect><rect height="9" width="10" x="7" y="6"></rect><path d="M7 15l3-3 2 2 2-2 3 3"></path></svg><span class="step-num">6</span></span><h3>{{ c.blok4.kop6|inline }}</h3>{{ c.blok4.tekst7|para('<p>') }}</li>
 </ol>
 <div class="split story-split work-split">
-<div class="split-photo"><img alt="{{ c.blok4.foto1_alt|e }}" loading="lazy" {{ img(c.blok4.foto1) }}></div>
+<div class="split-photo"><img alt="{{ c.blok4.foto1_alt|e }}" loading="lazy" sizes="(max-width: 860px) 100vw, 50vw" {{ img(c.blok4.foto1) }}></div>
 <div class="story-text">
 <div class="project-facts">
 {{ c.blok4.tekst8|para('<p>') }}
@@ -192,34 +192,34 @@
 <!-- TODO-JOAH: koppel je Instagram via behold.so (gratis) en zet de feed-URL in data-feed hieronder. Dan verschijnen hier automatisch je echte posts; zonder koppeling zie je deze foto's uit je map. -->
 <div class="marquee" data-feed>
 <div class="marquee-track">
-<a href="https://www.instagram.com/pootografie_/" rel="noopener"><img alt="{{ c.blok8.foto1_alt|e }}" loading="lazy" {{ img(c.blok8.foto1) }}></a>
-<a href="https://www.instagram.com/pootografie_/" rel="noopener"><img alt="{{ c.blok8.foto2_alt|e }}" loading="lazy" {{ img(c.blok8.foto2) }}></a>
-<a href="https://www.instagram.com/pootografie_/" rel="noopener"><img alt="{{ c.blok8.foto3_alt|e }}" loading="lazy" {{ img(c.blok8.foto3) }}></a>
-<a href="https://www.instagram.com/pootografie_/" rel="noopener"><img alt="{{ c.blok8.foto4_alt|e }}" loading="lazy" {{ img(c.blok8.foto4) }}></a>
-<a href="https://www.instagram.com/pootografie_/" rel="noopener"><img alt="{{ c.blok8.foto5_alt|e }}" loading="lazy" {{ img(c.blok8.foto5) }}></a>
-<a href="https://www.instagram.com/pootografie_/" rel="noopener"><img alt="{{ c.blok8.foto6_alt|e }}" loading="lazy" {{ img(c.blok8.foto6) }}></a>
-<a href="https://www.instagram.com/pootografie_/" rel="noopener"><img alt="{{ c.blok8.foto7_alt|e }}" loading="lazy" {{ img(c.blok8.foto7) }}></a>
-<a href="https://www.instagram.com/pootografie_/" rel="noopener"><img alt="{{ c.blok8.foto8_alt|e }}" loading="lazy" {{ img(c.blok8.foto8) }}></a>
-<a href="https://www.instagram.com/pootografie_/" rel="noopener"><img alt="{{ c.blok8.foto9_alt|e }}" loading="lazy" {{ img(c.blok8.foto9) }}></a>
-<a href="https://www.instagram.com/pootografie_/" rel="noopener"><img alt="{{ c.blok8.foto10_alt|e }}" loading="lazy" {{ img(c.blok8.foto10) }}></a>
-<a href="https://www.instagram.com/pootografie_/" rel="noopener"><img alt="{{ c.blok8.foto11_alt|e }}" loading="lazy" {{ img(c.blok8.foto11) }}></a>
-<a href="https://www.instagram.com/pootografie_/" rel="noopener"><img alt="{{ c.blok8.foto12_alt|e }}" loading="lazy" {{ img(c.blok8.foto12) }}></a>
-<a href="https://www.instagram.com/pootografie_/" rel="noopener"><img alt="{{ c.blok8.foto13_alt|e }}" loading="lazy" {{ img(c.blok8.foto13) }}></a>
-<a href="https://www.instagram.com/pootografie_/" rel="noopener"><img alt="{{ c.blok8.foto14_alt|e }}" loading="lazy" {{ img(c.blok8.foto14) }}></a>
-<a aria-hidden="true" href="https://www.instagram.com/pootografie_/" rel="noopener" tabindex="-1"><img alt="{{ c.blok8.foto15_alt|e }}" loading="lazy" {{ img(c.blok8.foto15) }}></a>
-<a aria-hidden="true" href="https://www.instagram.com/pootografie_/" rel="noopener" tabindex="-1"><img alt="{{ c.blok8.foto16_alt|e }}" loading="lazy" {{ img(c.blok8.foto16) }}></a>
-<a aria-hidden="true" href="https://www.instagram.com/pootografie_/" rel="noopener" tabindex="-1"><img alt="{{ c.blok8.foto17_alt|e }}" loading="lazy" {{ img(c.blok8.foto17) }}></a>
-<a aria-hidden="true" href="https://www.instagram.com/pootografie_/" rel="noopener" tabindex="-1"><img alt="{{ c.blok8.foto18_alt|e }}" loading="lazy" {{ img(c.blok8.foto18) }}></a>
-<a aria-hidden="true" href="https://www.instagram.com/pootografie_/" rel="noopener" tabindex="-1"><img alt="{{ c.blok8.foto19_alt|e }}" loading="lazy" {{ img(c.blok8.foto19) }}></a>
-<a aria-hidden="true" href="https://www.instagram.com/pootografie_/" rel="noopener" tabindex="-1"><img alt="{{ c.blok8.foto20_alt|e }}" loading="lazy" {{ img(c.blok8.foto20) }}></a>
-<a aria-hidden="true" href="https://www.instagram.com/pootografie_/" rel="noopener" tabindex="-1"><img alt="{{ c.blok8.foto21_alt|e }}" loading="lazy" {{ img(c.blok8.foto21) }}></a>
-<a aria-hidden="true" href="https://www.instagram.com/pootografie_/" rel="noopener" tabindex="-1"><img alt="{{ c.blok8.foto22_alt|e }}" loading="lazy" {{ img(c.blok8.foto22) }}></a>
-<a aria-hidden="true" href="https://www.instagram.com/pootografie_/" rel="noopener" tabindex="-1"><img alt="{{ c.blok8.foto23_alt|e }}" loading="lazy" {{ img(c.blok8.foto23) }}></a>
-<a aria-hidden="true" href="https://www.instagram.com/pootografie_/" rel="noopener" tabindex="-1"><img alt="{{ c.blok8.foto24_alt|e }}" loading="lazy" {{ img(c.blok8.foto24) }}></a>
-<a aria-hidden="true" href="https://www.instagram.com/pootografie_/" rel="noopener" tabindex="-1"><img alt="{{ c.blok8.foto25_alt|e }}" loading="lazy" {{ img(c.blok8.foto25) }}></a>
-<a aria-hidden="true" href="https://www.instagram.com/pootografie_/" rel="noopener" tabindex="-1"><img alt="{{ c.blok8.foto26_alt|e }}" loading="lazy" {{ img(c.blok8.foto26) }}></a>
-<a aria-hidden="true" href="https://www.instagram.com/pootografie_/" rel="noopener" tabindex="-1"><img alt="{{ c.blok8.foto27_alt|e }}" loading="lazy" {{ img(c.blok8.foto27) }}></a>
-<a aria-hidden="true" href="https://www.instagram.com/pootografie_/" rel="noopener" tabindex="-1"><img alt="{{ c.blok8.foto28_alt|e }}" loading="lazy" {{ img(c.blok8.foto28) }}></a>
+<a href="https://www.instagram.com/pootografie_/" rel="noopener"><img alt="{{ c.blok8.foto1_alt|e }}" loading="lazy" sizes="(max-width: 760px) 300px, 450px" {{ img(c.blok8.foto1) }}></a>
+<a href="https://www.instagram.com/pootografie_/" rel="noopener"><img alt="{{ c.blok8.foto2_alt|e }}" loading="lazy" sizes="(max-width: 760px) 300px, 450px" {{ img(c.blok8.foto2) }}></a>
+<a href="https://www.instagram.com/pootografie_/" rel="noopener"><img alt="{{ c.blok8.foto3_alt|e }}" loading="lazy" sizes="(max-width: 760px) 300px, 450px" {{ img(c.blok8.foto3) }}></a>
+<a href="https://www.instagram.com/pootografie_/" rel="noopener"><img alt="{{ c.blok8.foto4_alt|e }}" loading="lazy" sizes="(max-width: 760px) 300px, 450px" {{ img(c.blok8.foto4) }}></a>
+<a href="https://www.instagram.com/pootografie_/" rel="noopener"><img alt="{{ c.blok8.foto5_alt|e }}" loading="lazy" sizes="(max-width: 760px) 300px, 450px" {{ img(c.blok8.foto5) }}></a>
+<a href="https://www.instagram.com/pootografie_/" rel="noopener"><img alt="{{ c.blok8.foto6_alt|e }}" loading="lazy" sizes="(max-width: 760px) 300px, 450px" {{ img(c.blok8.foto6) }}></a>
+<a href="https://www.instagram.com/pootografie_/" rel="noopener"><img alt="{{ c.blok8.foto7_alt|e }}" loading="lazy" sizes="(max-width: 760px) 300px, 450px" {{ img(c.blok8.foto7) }}></a>
+<a href="https://www.instagram.com/pootografie_/" rel="noopener"><img alt="{{ c.blok8.foto8_alt|e }}" loading="lazy" sizes="(max-width: 760px) 300px, 450px" {{ img(c.blok8.foto8) }}></a>
+<a href="https://www.instagram.com/pootografie_/" rel="noopener"><img alt="{{ c.blok8.foto9_alt|e }}" loading="lazy" sizes="(max-width: 760px) 300px, 450px" {{ img(c.blok8.foto9) }}></a>
+<a href="https://www.instagram.com/pootografie_/" rel="noopener"><img alt="{{ c.blok8.foto10_alt|e }}" loading="lazy" sizes="(max-width: 760px) 300px, 450px" {{ img(c.blok8.foto10) }}></a>
+<a href="https://www.instagram.com/pootografie_/" rel="noopener"><img alt="{{ c.blok8.foto11_alt|e }}" loading="lazy" sizes="(max-width: 760px) 300px, 450px" {{ img(c.blok8.foto11) }}></a>
+<a href="https://www.instagram.com/pootografie_/" rel="noopener"><img alt="{{ c.blok8.foto12_alt|e }}" loading="lazy" sizes="(max-width: 760px) 300px, 450px" {{ img(c.blok8.foto12) }}></a>
+<a href="https://www.instagram.com/pootografie_/" rel="noopener"><img alt="{{ c.blok8.foto13_alt|e }}" loading="lazy" sizes="(max-width: 760px) 300px, 450px" {{ img(c.blok8.foto13) }}></a>
+<a href="https://www.instagram.com/pootografie_/" rel="noopener"><img alt="{{ c.blok8.foto14_alt|e }}" loading="lazy" sizes="(max-width: 760px) 300px, 450px" {{ img(c.blok8.foto14) }}></a>
+<a aria-hidden="true" href="https://www.instagram.com/pootografie_/" rel="noopener" tabindex="-1"><img alt="{{ c.blok8.foto15_alt|e }}" loading="lazy" sizes="(max-width: 760px) 300px, 450px" {{ img(c.blok8.foto15) }}></a>
+<a aria-hidden="true" href="https://www.instagram.com/pootografie_/" rel="noopener" tabindex="-1"><img alt="{{ c.blok8.foto16_alt|e }}" loading="lazy" sizes="(max-width: 760px) 300px, 450px" {{ img(c.blok8.foto16) }}></a>
+<a aria-hidden="true" href="https://www.instagram.com/pootografie_/" rel="noopener" tabindex="-1"><img alt="{{ c.blok8.foto17_alt|e }}" loading="lazy" sizes="(max-width: 760px) 300px, 450px" {{ img(c.blok8.foto17) }}></a>
+<a aria-hidden="true" href="https://www.instagram.com/pootografie_/" rel="noopener" tabindex="-1"><img alt="{{ c.blok8.foto18_alt|e }}" loading="lazy" sizes="(max-width: 760px) 300px, 450px" {{ img(c.blok8.foto18) }}></a>
+<a aria-hidden="true" href="https://www.instagram.com/pootografie_/" rel="noopener" tabindex="-1"><img alt="{{ c.blok8.foto19_alt|e }}" loading="lazy" sizes="(max-width: 760px) 300px, 450px" {{ img(c.blok8.foto19) }}></a>
+<a aria-hidden="true" href="https://www.instagram.com/pootografie_/" rel="noopener" tabindex="-1"><img alt="{{ c.blok8.foto20_alt|e }}" loading="lazy" sizes="(max-width: 760px) 300px, 450px" {{ img(c.blok8.foto20) }}></a>
+<a aria-hidden="true" href="https://www.instagram.com/pootografie_/" rel="noopener" tabindex="-1"><img alt="{{ c.blok8.foto21_alt|e }}" loading="lazy" sizes="(max-width: 760px) 300px, 450px" {{ img(c.blok8.foto21) }}></a>
+<a aria-hidden="true" href="https://www.instagram.com/pootografie_/" rel="noopener" tabindex="-1"><img alt="{{ c.blok8.foto22_alt|e }}" loading="lazy" sizes="(max-width: 760px) 300px, 450px" {{ img(c.blok8.foto22) }}></a>
+<a aria-hidden="true" href="https://www.instagram.com/pootografie_/" rel="noopener" tabindex="-1"><img alt="{{ c.blok8.foto23_alt|e }}" loading="lazy" sizes="(max-width: 760px) 300px, 450px" {{ img(c.blok8.foto23) }}></a>
+<a aria-hidden="true" href="https://www.instagram.com/pootografie_/" rel="noopener" tabindex="-1"><img alt="{{ c.blok8.foto24_alt|e }}" loading="lazy" sizes="(max-width: 760px) 300px, 450px" {{ img(c.blok8.foto24) }}></a>
+<a aria-hidden="true" href="https://www.instagram.com/pootografie_/" rel="noopener" tabindex="-1"><img alt="{{ c.blok8.foto25_alt|e }}" loading="lazy" sizes="(max-width: 760px) 300px, 450px" {{ img(c.blok8.foto25) }}></a>
+<a aria-hidden="true" href="https://www.instagram.com/pootografie_/" rel="noopener" tabindex="-1"><img alt="{{ c.blok8.foto26_alt|e }}" loading="lazy" sizes="(max-width: 760px) 300px, 450px" {{ img(c.blok8.foto26) }}></a>
+<a aria-hidden="true" href="https://www.instagram.com/pootografie_/" rel="noopener" tabindex="-1"><img alt="{{ c.blok8.foto27_alt|e }}" loading="lazy" sizes="(max-width: 760px) 300px, 450px" {{ img(c.blok8.foto27) }}></a>
+<a aria-hidden="true" href="https://www.instagram.com/pootografie_/" rel="noopener" tabindex="-1"><img alt="{{ c.blok8.foto28_alt|e }}" loading="lazy" sizes="(max-width: 760px) 300px, 450px" {{ img(c.blok8.foto28) }}></a>
 </div>
 </div>
 <div class="container actions" style="justify-content:center;margin-top:2.2rem">

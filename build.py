@@ -8,6 +8,7 @@ Lokaal:  python build.py
 """
 import glob
 import hashlib
+import json
 import os
 import re
 import shutil
@@ -34,7 +35,8 @@ OUT = os.path.join(ROOT, "_site")
 CACHE = os.path.join(ROOT, ".cache", "img")
 SITE_URL = "https://pootografie.nl/"
 WIDTHS = (800, 1280, 1920)
-SITEMAP_SKIP = {"404", "bedankt", "privacy", "algemene-voorwaarden"}
+WEBP_QUALITY = 80  # WebP is ca. 25-35% kleiner dan JPEG bij gelijke kwaliteit
+SITEMAP_SKIP = {"404", "bedankt", "privacy", "algemene-voorwaarden", "jouw-foto"}  # jouw-foto: noindex
 SITEMAP_ORDER = ["index", "emotionele-hondenfotografie", "artistieke-hondenfotografie", "minishoot",
                  "het-project", "verhalen", "shop", "prints", "cadeaubon", "over-mij", "contact"]
 
@@ -139,15 +141,19 @@ def _variants(path):
         for w in targets:
             h = round(H * w / W)
             cached = os.path.join(CACHE, f"{digest}-w{w}.jpg")
-            if not os.path.exists(cached):
+            cached_webp = os.path.join(CACHE, f"{digest}-w{w}.webp")
+            if not os.path.exists(cached) or not os.path.exists(cached_webp):
                 os.makedirs(CACHE, exist_ok=True)
                 small = im.convert("RGB").resize((w, h), Image.LANCZOS) if w != W else im.convert("RGB")
                 small.save(cached, "JPEG", quality=82, optimize=True, progressive=True)
+                small.save(cached_webp, "WEBP", quality=WEBP_QUALITY, method=4)
             name = f"{stem}-w{w}.jpg"
-            dest = os.path.join(OUT, "img", "r", name)
-            os.makedirs(os.path.dirname(dest), exist_ok=True)
-            shutil.copyfile(cached, dest)
-            out.append(("img/r/" + quote(name), w, h))
+            wname = f"{stem}-w{w}.webp"
+            dest_dir = os.path.join(OUT, "img", "r")
+            os.makedirs(dest_dir, exist_ok=True)
+            shutil.copyfile(cached, os.path.join(dest_dir, name))
+            shutil.copyfile(cached_webp, os.path.join(dest_dir, wname))
+            out.append(("img/r/" + quote(name), w, h, "img/r/" + quote(wname)))
     _img_cache[path] = out
     return out
 
@@ -158,8 +164,8 @@ def img(path):
     v = _variants(path)
     if not v:
         return f'src="{quote(str(path).lstrip("/"))}"'
-    url, w, h = v[-1]
-    srcset = ", ".join(f"{u} {vw}w" for u, vw, _ in v)
+    url, w, h, _ = v[-1]
+    srcset = ", ".join(f"{u} {vw}w" for u, vw, _, _ in v)
     return f'src="{url}" srcset="{srcset}" width="{w}" height="{h}"'
 
 
@@ -173,27 +179,96 @@ MQ_PHONE = "(max-width: 760px)"
 MQ_IPAD = "(min-width: 761px) and (max-width: 1100px), (min-width: 761px) and (any-pointer: coarse)"
 
 
-def _srcset(path):
+def _srcsets(path):
+    """(JPEG-srcset, WebP-srcset) van een foto; ("", "") als er geen foto is."""
     v = _variants(path) if path else None
-    return ", ".join(f"{u} {vw}w" for u, vw, _ in v) if v else ""
+    if not v:
+        return "", ""
+    jpg = ", ".join(f"{u} {vw}w" for u, vw, _, _ in v)
+    webp = ", ".join(f"{wu} {vw}w" for _, vw, _, wu in v)
+    return jpg, webp
 
 
 def pic(laptop, telefoon=None, ipad=None, alt="", sizes="100vw", lazy=True):
-    """<picture> met een eigen foto per apparaat. Lege telefoon/iPad-foto: de laptopfoto wordt gebruikt."""
+    """<picture> met een eigen foto per apparaat. Lege telefoon/iPad-foto: de laptopfoto wordt gebruikt.
+    Per bron eerst WebP, daarna JPEG als reserve."""
     from markupsafe import Markup, escape
     parts = ["<picture>"]
     if telefoon:
-        ss = _srcset(telefoon)
-        if ss:
-            parts.append(f'<source media="{MQ_PHONE}" srcset="{ss}" sizes="100vw">')
+        jpg, webp = _srcsets(telefoon)
+        if jpg:
+            parts.append(f'<source media="{MQ_PHONE}" type="image/webp" srcset="{webp}" sizes="100vw">')
+            parts.append(f'<source media="{MQ_PHONE}" srcset="{jpg}" sizes="100vw">')
     if ipad:
-        ss = _srcset(ipad)
-        if ss:
-            parts.append(f'<source media="{MQ_IPAD}" srcset="{ss}" sizes="50vw">')
+        jpg, webp = _srcsets(ipad)
+        if jpg:
+            parts.append(f'<source media="{MQ_IPAD}" type="image/webp" srcset="{webp}" sizes="50vw">')
+            parts.append(f'<source media="{MQ_IPAD}" srcset="{jpg}" sizes="50vw">')
+    jpg, webp = _srcsets(laptop)
+    if webp:
+        parts.append(f'<source type="image/webp" srcset="{webp}" sizes="{sizes}">')
     load = ' loading="lazy"' if lazy else ""
     parts.append(f'<img alt="{escape(alt or "")}"{load} sizes="{sizes}" {img(laptop)}>')
     parts.append("</picture>")
     return Markup("".join(parts))
+
+
+IMG_TAG = re.compile(r"<img\b[^>]*>")
+ATTR_SRCSET = re.compile(r'\ssrcset="([^"]*img/r/[^"]*)"')
+ATTR_SIZES = re.compile(r'\ssizes="([^"]*)"')
+
+
+def add_webp(html):
+    """Gewone <img>-foto's van de site (niet al in een <picture>) krijgen een WebP-bron ervoor.
+    De browser kiest WebP als die kan, anders de JPEG die al in de <img> staat."""
+    out, last = [], 0
+    for m in IMG_TAG.finditer(html):
+        before = html[:m.start()]
+        if before.rfind("<picture") > before.rfind("</picture>"):
+            continue  # zit al in een <picture>
+        tag = m.group(0)
+        ss = ATTR_SRCSET.search(tag)
+        if not ss:
+            continue
+        webp = re.sub(r"\.jpg(?=\s)", ".webp", ss.group(1))
+        sz = ATTR_SIZES.search(tag)
+        attrs = f' srcset="{webp}"' + (f' sizes="{sz.group(1)}"' if sz else "")
+        out.append(html[last:m.start()])
+        out.append(f'<picture class="pw"><source type="image/webp"{attrs}>{tag}</picture>')
+        last = m.end()
+    out.append(html[last:])
+    return "".join(out)
+
+
+def photos_in(html):
+    """Foto's (grootste formaat) van een pagina, voor de afbeeldingen in de sitemap."""
+    found = re.findall(r'<img\b[^>]*?\ssrc="(img/r/[^"]+\.jpg)"', html)
+    return list(dict.fromkeys(found))[:1000]
+
+
+def prune_unused_originals():
+    """Zet alleen foto's online die de site gebruikt. De originelen in static/img/ (tot 14 MB per foto)
+    heeft alleen de build nodig; de site gebruikt de formaten in img/r/."""
+    blob = []
+    for root, dirs, files in os.walk(OUT):
+        if os.path.relpath(root, OUT) == "img":
+            continue
+        for f in files:
+            if f.lower().endswith((".html", ".css", ".js", ".xml", ".txt", ".json", ".webmanifest")):
+                blob.append(open(os.path.join(root, f), encoding="utf-8", errors="ignore").read())
+    text = "\n".join(blob)
+    img_dir = os.path.join(OUT, "img")
+    removed = 0
+    for name in os.listdir(img_dir):
+        path = os.path.join(img_dir, name)
+        if not os.path.isfile(path) or not name.lower().endswith((".jpg", ".jpeg", ".png", ".tif", ".webp")):
+            continue
+        pat = r"(?<![\w-])(?:" + re.escape(name) + "|" + re.escape(quote(name)) + r")(?![\w-])"
+        if re.search(pat, text):
+            continue
+        os.remove(path)
+        removed += 1
+    return removed
 
 
 # ---------- stories ----------
@@ -228,6 +303,50 @@ def load_stories():
     return stories
 
 
+# ---------- bedrijfsgegevens voor Google (JSON-LD) ----------
+def _ld(data):
+    text = json.dumps(data, ensure_ascii=False, indent=2).replace("</", "<\\/")
+    return f'<script type="application/ld+json">\n{text}\n</script>'
+
+
+def business_ld(email):
+    return _ld({
+        "@context": "https://schema.org",
+        "@type": "ProfessionalService",
+        "@id": SITE_URL + "#business",
+        "name": "Pootografie",
+        "description": "Hondenfotograaf in Limburg voor karakter en fine art fotografie van honden.",
+        "url": SITE_URL,
+        "logo": SITE_URL + "img/logo-pootografie-embleem.png",
+        "image": SITE_URL + "img/hond-heide-zonsondergang.jpg",
+        "email": str(email),
+        "telephone": "+31643293809",
+        "founder": {"@type": "Person", "name": "Joah", "jobTitle": "Hondenfotograaf", "url": SITE_URL + "over-mij.html"},
+        "address": {"@type": "PostalAddress", "addressRegion": "Limburg", "addressCountry": "NL"},
+        "areaServed": [{"@type": "AdministrativeArea", "name": "Limburg"},
+                       {"@type": "Country", "name": "Nederland"}, {"@type": "Country", "name": "België"}],
+        "sameAs": ["https://www.instagram.com/pootografie_/", "https://www.facebook.com/Joah.hondenarchief"],
+    })
+
+
+def service_ld(name, page, *packages):
+    """packages: (naam, prijs) uit Pages CMS. Een prijs die geen gewoon bedrag is, wordt weggelaten."""
+    url = f"{SITE_URL}{page}.html"
+    offers = []
+    for label, price in packages:
+        m = re.fullmatch(r"€\s*(\d+)(?:[.,](\d{2})|,-)?", str(price or "").strip())
+        if m:
+            offers.append({"@type": "Offer", "name": str(label), "price": m[1] + (f".{m[2]}" if m[2] else ""),
+                           "priceCurrency": "EUR", "url": url})
+    data = {"@context": "https://schema.org", "@type": "Service", "name": name, "serviceType": "Hondenfotografie",
+            "url": url, "provider": {"@type": "ProfessionalService", "@id": SITE_URL + "#business", "name": "Pootografie",
+                                     "url": SITE_URL},
+            "areaServed": {"@type": "AdministrativeArea", "name": "Limburg"}}
+    if offers:
+        data["offers"] = offers
+    return _ld(data)
+
+
 # ---------- build ----------
 def main():
     os.makedirs(OUT, exist_ok=True)
@@ -256,31 +375,41 @@ def main():
                          "de site toont daarom het begin van de review.")
     hidden = {name for name, key in SWITCHABLE.items() if site.get(key) is not True}
     stories = load_stories() if "verhalen" not in hidden else []
-    env.globals.update(img=img, big=big, pic=pic, site=site, reviews=reviews, verhalen=stories, v=version)
+    env.globals.update(img=img, big=big, pic=pic, business_ld=business_ld, service_ld=service_ld, site=site, reviews=reviews, verhalen=stories, v=version)
 
     pages = []
+    page_imgs = {}
     for tpl in sorted(glob.glob(os.path.join(SRC, "pages", "*.html"))):
         name = os.path.splitext(os.path.basename(tpl))[0]
         if name in hidden:
             continue
         c = load_yaml(os.path.join(CONTENT, "pages", name + ".yml"))
-        html = strip_links(env.get_template("pages/" + name + ".html").render(c=c), hidden)
+        html = add_webp(strip_links(env.get_template("pages/" + name + ".html").render(c=c), hidden))
+        loc = SITE_URL if name == "index" else f"{SITE_URL}{name}.html"
+        page_imgs[loc] = photos_in(html)
         open(os.path.join(OUT, name + ".html"), "w", encoding="utf-8", newline="\n").write(html)
         pages.append(name)
 
     story_tpl = env.get_template("verhaal.html")
     for s in stories:
-        html = strip_links(story_tpl.render(s=s), hidden)
+        html = add_webp(strip_links(story_tpl.render(s=s), hidden))
+        page_imgs[f"{SITE_URL}verhaal-{s['slug']}.html"] = photos_in(html)
         open(os.path.join(OUT, f"verhaal-{s['slug']}.html"), "w", encoding="utf-8", newline="\n").write(html)
 
     urls = [n for n in SITEMAP_ORDER if n in pages] + [n for n in pages if n not in SITEMAP_ORDER and n not in SITEMAP_SKIP]
     locs = [SITE_URL if n == "index" else f"{SITE_URL}{n}.html" for n in urls]
     locs += [f"{SITE_URL}verhaal-{s['slug']}.html" for s in stories]
-    xml = ['<?xml version="1.0" encoding="UTF-8"?>', '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">']
-    xml += [f"  <url><loc>{u}</loc></url>" for u in locs]
+    xml = ['<?xml version="1.0" encoding="UTF-8"?>',
+           '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" '
+           'xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">']
+    for u in locs:
+        xml.append(f"  <url>\n    <loc>{u}</loc>")
+        xml += [f"    <image:image><image:loc>{SITE_URL}{src}</image:loc></image:image>" for src in page_imgs.get(u, [])]
+        xml.append("  </url>")
     xml.append("</urlset>")
     open(os.path.join(OUT, "sitemap.xml"), "w", encoding="utf-8", newline="\n").write("\n".join(xml) + "\n")
 
+    print(f"Niet gebruikte originelen uit _site/ gehaald: {prune_unused_originals()}")
     print(f"Klaar: {len(pages)} pagina's, {len(stories)} verhalen, {len(_img_cache)} foto's -> _site/")
     for n in notes:
         print("Opmerking:", n)

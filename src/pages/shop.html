@@ -57,13 +57,13 @@
 <div class="container">
 <div class="product-grid">
 <article class="product" id="prints">
-<img alt="{{ c.blok2.foto1_alt|e }}" class="product-photo" loading="lazy" {{ img(c.blok2.foto1) }}>
+<img alt="{{ c.blok2.foto1_alt|e }}" class="product-photo" loading="lazy" sizes="(max-width: 760px) 100vw, 50vw" {{ img(c.blok2.foto1) }}>
 <h2 style="font-size:1.7rem">{{ c.blok2.titel1|inline }}</h2>
 {{ c.blok2.tekst1|para('<p>') }}
 <div class="actions"><a class="btn" href="prints.html">{{ c.blok2.knop1|inline }}</a></div>
 </article>
 <article class="product" id="cadeaubon">
-<img alt="{{ c.blok2.foto2_alt|e }}" class="product-photo" loading="lazy" {{ img(c.blok2.foto2) }}>
+<img alt="{{ c.blok2.foto2_alt|e }}" class="product-photo" loading="lazy" sizes="(max-width: 760px) 100vw, 50vw" {{ img(c.blok2.foto2) }}>
 <h2 style="font-size:1.7rem">{{ c.blok2.titel2|inline }}</h2>
 {{ c.blok2.tekst2|para('<p>') }}
 <div class="actions"><a class="btn" href="cadeaubon.html">{{ c.blok2.knop2|inline }}</a></div>

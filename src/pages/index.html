@@ -15,22 +15,7 @@
 <link href="img/logo-pootografie-embleem.png" rel="icon" type="image/png">
 <link as="font" crossorigin href="fonts/gfs-didot.woff2" rel="preload" type="font/woff2">
 <link href="css/style.css?v={{ v }}" rel="stylesheet">
-<script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "ProfessionalService",
-    "name": "Pootografie",
-    "description": "Karakter fotografie en fine art fotografie van honden in Limburg.",
-    "url": "https://pootografie.nl/",
-    "logo": "https://pootografie.nl/img/logo-pootografie-embleem.png",
-    "image": "https://pootografie.nl/img/hond-heide-zonsondergang.jpg",
-    "email": "{{ site.email }}",
-    "founder": { "@type": "Person", "name": "Joah" },
-    "address": { "@type": "PostalAddress", "addressRegion": "Limburg", "addressCountry": "NL" },
-    "areaServed": [ { "@type": "AdministrativeArea", "name": "Limburg" }, { "@type": "Country", "name": "Nederland" }, { "@type": "Country", "name": "België" } ],
-    "sameAs": [ "https://www.instagram.com/pootografie_/", "https://www.facebook.com/Joah.hondenarchief" ]
-  }
-  </script>
+{{ business_ld(site.email) }}
 </head>
 <body class="has-mobile-cta hero-page">
 <a class="skip-link" href="#inhoud">Naar de inhoud</a>

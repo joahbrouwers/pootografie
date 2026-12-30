@@ -60,7 +60,7 @@
 </div>
 <div class="product-grid voucher-grid">
 <article class="product" id="minishoot-bon">
-<img alt="{{ c.blok2.foto1_alt|e }}" class="product-photo" loading="lazy" {{ img(c.blok2.foto1) }}>
+<img alt="{{ c.blok2.foto1_alt|e }}" class="product-photo" loading="lazy" sizes="(max-width: 760px) 100vw, 50vw" {{ img(c.blok2.foto1) }}>
 {{ c.blok2.kopje2|para('<p class="eyebrow">') }}
 <h3>{{ c.blok2.kop1|inline }}</h3>
 {{ c.blok2.prijs1|para('<p class="voucher-price">') }}
@@ -76,7 +76,7 @@
 </div>
 </article>
 <article class="product" id="fotoshoot-bon">
-<img alt="{{ c.blok2.foto2_alt|e }}" class="product-photo" loading="lazy" {{ img(c.blok2.foto2) }}>
+<img alt="{{ c.blok2.foto2_alt|e }}" class="product-photo" loading="lazy" sizes="(max-width: 760px) 100vw, 50vw" {{ img(c.blok2.foto2) }}>
 {{ c.blok2.kopje3|para('<p class="eyebrow">') }}
 <h3>{{ c.blok2.kop2|inline }}</h3>
 {{ c.blok2.prijs2|para('<p class="voucher-price">') }}

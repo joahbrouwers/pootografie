@@ -15,6 +15,7 @@
 <link href="img/logo-pootografie-embleem.png" rel="icon" type="image/png">
 <link as="font" crossorigin href="fonts/gfs-didot.woff2" rel="preload" type="font/woff2">
 <link href="css/style.css?v={{ v }}" rel="stylesheet">
+{{ service_ld("Karakter fotografie", "emotionele-hondenfotografie", (c.blok4.pakket1_titel, c.blok4.pakket1_prijs), (c.blok4.pakket2_titel, c.blok4.pakket2_prijs)) }}
 </head>
 <body class="has-mobile-cta hero-page">
 <a class="skip-link" href="#inhoud">Naar de inhoud</a>
@@ -183,7 +184,7 @@
 <section class="section other-shoot-section">
 <div class="container">
 <a class="other-shoot" href="artistieke-hondenfotografie.html">
-<img alt="{{ c.blok8.foto1_alt|e }}" loading="lazy" {{ img(c.blok8.foto1) }}>
+<img alt="{{ c.blok8.foto1_alt|e }}" loading="lazy" sizes="(max-width: 760px) 100vw, 440px" {{ img(c.blok8.foto1) }}>
 <div class="other-shoot-body">
 {{ c.blok8.kopje1|para('<p class="eyebrow">') }}
 <h2>{{ c.blok8.titel1|inline }}</h2>
