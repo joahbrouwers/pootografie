@@ -879,6 +879,12 @@ content:
     - name: antwoord11
       label: Antwoord 11
       type: text
+    - name: vraag12
+      label: Vraag 12
+      type: string
+    - name: antwoord12
+      label: Antwoord 12
+      type: text
     - name: knop1
       label: Knoptekst 1
       type: string
@@ -1464,6 +1470,12 @@ content:
       type: string
     - name: antwoord12
       label: Antwoord 12
+      type: text
+    - name: vraag13
+      label: Vraag 13
+      type: string
+    - name: antwoord13
+      label: Antwoord 13
       type: text
     - name: knop1
       label: Knoptekst 1

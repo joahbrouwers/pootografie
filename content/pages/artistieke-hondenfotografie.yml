@@ -45,7 +45,7 @@ blok2:
   tekst1: Beelden om in weg te dromen.
   foto2: /img/fineart-staand-02.jpg
   foto2_alt: Bruine hond zit op een boomstronk in het bos, met de zon tussen de bomen
-  foto2_telefoon: /img/6-1.jpg
+  foto2_telefoon: /img/hond-fineart-compositie-telefoon.jpg
   kop2: Compositie
   tekst2: Elk detail op zijn plek.
   foto3: /img/fineart-staand-07.jpg
@@ -114,7 +114,7 @@ blok3:
   foto26_alt: Lichte golden retriever pup staat op een pad vol herfstbladeren
   foto27: /img/fineart-liggend-11.jpg
   foto27_alt: Rood-witte hond ligt op een boomstam in een licht bos
-  foto28: /img/1.jpg
+  foto28: /img/berner-sennenhond-gras-bomen.jpg
   foto28_alt: Berner Sennenhond staat in het gras met bomen op de achtergrond
   foto29: /img/fineart-staand-08.jpg
   foto29_alt: Grijze keeshond staat lachend in het gras
@@ -233,6 +233,10 @@ blok7:
     Je kiest uit 5 digitale foto's voor € 225 of 10 digitale foto's voor € 350.
     Elke extra foto kost € 25, en een afdruk komt daar los bij. Er is geen
     tijdslimiet. De meeste fotoshoots duren ongeveer een uur.
+  vraag13: Kan ik ook komen als ik in België woon?
+  antwoord13: >-
+    Ja. Ik fotografeer altijd in Nederlands Limburg. Je komt met je hond deze
+    kant op, en we kiezen van tevoren samen een plek die bij het portret past.
   knop1: Staat je vraag er niet bij? Stel hem hier
 blok8:
   foto1: /img/karakter-liggend-01.jpg

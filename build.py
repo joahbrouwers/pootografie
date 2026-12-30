@@ -12,6 +12,7 @@ import json
 import os
 import re
 import shutil
+import subprocess
 import sys
 import unicodedata
 from urllib.parse import quote
@@ -363,6 +364,51 @@ def service_ld(name, page, *packages):
     return _ld(data)
 
 
+def website_ld():
+    return _ld({"@context": "https://schema.org", "@type": "WebSite", "name": "Pootografie", "url": SITE_URL,
+                "inLanguage": "nl-NL", "publisher": {"@id": SITE_URL + "#business"}})
+
+
+def person_ld():
+    return _ld({"@context": "https://schema.org", "@type": "ProfilePage", "url": SITE_URL + "over-mij.html",
+                "mainEntity": {"@type": "Person", "name": "Joah", "jobTitle": "Hondenfotograaf",
+                               "image": SITE_URL + "img/joah-hurkt-met-hond.jpg",
+                               "worksFor": {"@type": "ProfessionalService", "@id": SITE_URL + "#business",
+                                            "name": "Pootografie", "url": SITE_URL}}})
+
+
+def crumbs_ld(title, page):
+    name = str(title or page).split("|")[0].strip()
+    return _ld({"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [
+        {"@type": "ListItem", "position": 1, "name": "Pootografie", "item": SITE_URL},
+        {"@type": "ListItem", "position": 2, "name": name, "item": f"{SITE_URL}{page}.html"}]})
+
+
+# De volgende pagina alvast ophalen als iemand een link aanwijst of aantikt (voelt sneller).
+SPECULATION = ('<script type="speculationrules">{"prefetch":[{"where":{"href_matches":"/*"},'
+               '"eagerness":"moderate"}]}</script>\n</body>')
+
+
+def last_changed(*paths):
+    """Datum van de laatste wijziging volgens Git, voor de sitemap. Leeg als Git het niet weet."""
+    try:
+        out = subprocess.run(["git", "-c", f"safe.directory={ROOT.replace(os.sep, '/')}", "log", "-1", "--format=%cs", "--", *paths],
+                             cwd=ROOT, capture_output=True, text=True, timeout=20).stdout.strip()
+        return out if re.fullmatch(r"\d{4}-\d\d-\d\d", out) else ""
+    except (OSError, subprocess.SubprocessError):
+        return ""
+
+
+def write_llms(pages, seo):
+    """Korte wegwijzer voor AI-assistenten, uit dezelfde titels en omschrijvingen als Google."""
+    rows = ["# Pootografie", "", "> " + _norm(seo.get("index", {}).get("beschrijving")), "", "## Pagina's", ""]
+    for n in SITEMAP_ORDER:
+        if n in pages and n != "index":
+            s = seo.get(n, {})
+            rows.append(f"- [{str(s.get('titel') or n).split('|')[0].strip()}]({SITE_URL}{n}.html): {_norm(s.get('beschrijving'))}")
+    open(os.path.join(OUT, "llms.txt"), "w", encoding="utf-8", newline="\n").write("\n".join(rows) + "\n")
+
+
 # ---------- build ----------
 def main():
     os.makedirs(OUT, exist_ok=True)
@@ -391,10 +437,11 @@ def main():
                          "de site toont daarom het begin van de review.")
     hidden = {name for name, key in SWITCHABLE.items() if site.get(key) is not True}
     stories = load_stories() if "verhalen" not in hidden else []
-    env.globals.update(img=img, big=big, share=share, pic=pic, business_ld=business_ld, service_ld=service_ld, site=site, reviews=reviews, verhalen=stories, v=version)
+    env.globals.update(img=img, big=big, share=share, pic=pic, business_ld=business_ld, service_ld=service_ld, website_ld=website_ld, person_ld=person_ld, crumbs_ld=crumbs_ld, site=site, reviews=reviews, verhalen=stories, v=version)
 
     pages = []
     page_imgs = {}
+    seo, changed = {}, {}
     for tpl in sorted(glob.glob(os.path.join(SRC, "pages", "*.html"))):
         name = os.path.splitext(os.path.basename(tpl))[0]
         if name in hidden:
@@ -403,6 +450,9 @@ def main():
         html = add_webp(strip_links(env.get_template("pages/" + name + ".html").render(c=c), hidden))
         loc = SITE_URL if name == "index" else f"{SITE_URL}{name}.html"
         page_imgs[loc] = photos_in(html)
+        seo[name] = c.get("seo") or {}
+        changed[loc] = last_changed(f"content/pages/{name}.yml", f"src/pages/{name}.html")
+        html = html.replace("</body>", SPECULATION)
         open(os.path.join(OUT, name + ".html"), "w", encoding="utf-8", newline="\n").write(defer_slides(html))
         pages.append(name)
 
@@ -419,12 +469,13 @@ def main():
            '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" '
            'xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">']
     for u in locs:
-        xml.append(f"  <url>\n    <loc>{u}</loc>")
+        xml.append(f"  <url>\n    <loc>{u}</loc>" + (f"\n    <lastmod>{changed[u]}</lastmod>" if changed.get(u) else ""))
         xml += [f"    <image:image><image:loc>{SITE_URL}{src}</image:loc></image:image>" for src in page_imgs.get(u, [])]
         xml.append("  </url>")
     xml.append("</urlset>")
     open(os.path.join(OUT, "sitemap.xml"), "w", encoding="utf-8", newline="\n").write("\n".join(xml) + "\n")
 
+    write_llms(pages, seo)
     print(f"Niet gebruikte originelen uit _site/ gehaald: {prune_unused_originals()}")
     print(f"Klaar: {len(pages)} pagina's, {len(stories)} verhalen, {len(_img_cache)} foto's -> _site/")
     for n in notes:

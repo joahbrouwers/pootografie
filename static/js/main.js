@@ -99,6 +99,8 @@
       "main .compare > div, main .faq, main .cta-block, main .hero-inner > *, main .page-hero .container > *, " +
       "main .slot-grid > *"
     );
+    /* wat al in beeld staat meteen tonen: een fade-in daar maakt de pagina trager */
+    targets = Array.prototype.filter.call(targets, function (el) { return el.getBoundingClientRect().top >= window.innerHeight; });
     if (targets.length) {
       document.documentElement.classList.add("js-reveal");
       var io = new IntersectionObserver(function (entries) {

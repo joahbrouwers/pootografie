@@ -36,12 +36,12 @@ blok1:
 blok2:
   kopje1: De ervaring
   titel1: Meer dan hoe je hond eruitziet
-  foto1: /img/3.jpg
+  foto1: /img/hond-lacht-donkere-achtergrond.jpg
   foto1_alt: Zwart-grijze hond lacht met open bek tegen een donkere achtergrond
   foto1_telefoon: /img/berner-bos-tegenlicht-800.jpg
   kop1: Persoonlijkheid
   tekst1: Die blik die jij uit duizenden herkent.
-  foto2: /img/3-1.jpg
+  foto2: /img/grijze-keeshond-hoog-gras.jpg
   foto2_alt: Pluizige grijze keeshond lacht tussen het hoge gras
   foto2_telefoon: /img/karakter-liggend-06.jpg
   kop2: Details
@@ -225,6 +225,10 @@ blok7:
     Er is geen tijdslimiet. We gaan door tot de foto's goed zijn, en ik let
     daarbij op de energie van je hond. De meeste fotoshoots duren ongeveer een
     uur.
+  vraag12: Ik woon in België. Kan ik ook een fotoshoot boeken?
+  antwoord12: >-
+    Ja, dat kan. De fotoshoot is altijd in Nederlands Limburg, dus je komt met
+    je hond deze kant op. De plek spreken we van tevoren samen af.
   knop1: Staat je vraag er niet bij? Stel hem hier
 blok8:
   foto1: /img/fineart-staand-02.jpg

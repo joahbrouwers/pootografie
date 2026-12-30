@@ -1,6 +1,8 @@
 # Pootografie website
 
-De website van pootografie.nl. Teksten en foto's pas je zelf aan in **Pages CMS**. Opmaak en indeling regelt Claude.
+Dit is de broncode van de website. De website zelf staat op **[pootografie.nl](https://pootografie.nl/)**.
+
+Teksten en foto's pas je zelf aan in **Pages CMS**. Opmaak en indeling regelt Claude.
 
 ## Zelf iets aanpassen
 
