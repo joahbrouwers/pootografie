@@ -3643,6 +3643,9 @@ content:
   - name: email
     label: E-mailadres op de website
     type: string
+  - name: telefoon
+    label: 'Telefoonnummer op de website (hetzelfde als in je Google-profiel)'
+    type: string
   - name: toon_shop
     label: 'Shop-pagina online (aanvinken = de shop staat weer op de site en in het menu)'
     type: boolean

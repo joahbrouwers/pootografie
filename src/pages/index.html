@@ -15,7 +15,7 @@
 <link href="img/logo-pootografie-embleem.png" rel="icon" type="image/png">
 <link as="font" crossorigin href="fonts/gfs-didot.woff2" rel="preload" type="font/woff2">
 <link href="css/style.css?v={{ v }}" rel="stylesheet">
-{{ business_ld(site.email) }}
+{{ business_ld(site.email, site.telefoon) }}
 {{ website_ld() }}
 </head>
 <body class="has-mobile-cta hero-page">
@@ -64,8 +64,8 @@
 {% endfor %}</div>{% endif %}
 <div class="slideshow-text">
 <div class="container">
-{{ c.blok1.kopje1|para('<p class="eyebrow">') }}
-<h1>{{ c.blok1.titel1|inline }}</h1>
+<h1 class="eyebrow">{{ c.blok1.kopje1|inline }}</h1>
+<p class="hero-title">{{ c.blok1.titel1|inline }}</p>
 {{ c.blok1.intro1|para('<p class="lead">') }}
 <div class="actions">
 <a class="btn" data-hero-cta href="contact.html">{{ c.blok1.knop1|inline }}</a>
@@ -109,7 +109,7 @@
 </div>
 <ul class="quick-facts">
 <li><svg aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" viewBox="0 0 24 24"><path d="M12 21s-6.5-6-6.5-11a6.5 6.5 0 0 1 13 0c0 5-6.5 11-6.5 11z"></path><circle cx="12" cy="10" r="2.3"></circle></svg><span>{{ c.blok2.tekst3|inline }}</span></li>
-{% if c.blok2.tekst4 %}<li><svg aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" viewBox="0 0 24 24"><rect height="14" rx="2" width="18" x="3" y="4"></rect><path d="M3 14l5-4 4 3 3-2 6 5"></path><path d="M12 21v-3M8.5 21h7"></path></svg><span>{{ c.blok2.tekst4|inline }}</span></li>{% endif %}
+{% if c.blok2.tekst4 %}<li><a href="emotionele-hondenfotografie.html#pakketten"><svg aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" viewBox="0 0 24 24"><rect height="14" rx="2" width="18" x="3" y="4"></rect><path d="M3 14l5-4 4 3 3-2 6 5"></path><path d="M12 21v-3M8.5 21h7"></path></svg><span>{{ c.blok2.tekst4|inline }}</span></a></li>{% endif %}
 <li><a href="emotionele-hondenfotografie.html#faq-welkom"><svg aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" viewBox="0 0 24 24"><path d="M12 20s-7.5-4.6-7.5-10.1A4.2 4.2 0 0 1 12 7.6a4.2 4.2 0 0 1 7.5 2.3C19.5 15.4 12 20 12 20z"></path></svg><span>{{ c.blok2.tekst5|inline }}</span></a></li>
 <li><a href="emotionele-hondenfotografie.html#faq"><svg aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"></circle><path d="M9.6 9.5a2.5 2.5 0 1 1 3.4 2.3c-.6.3-1 .8-1 1.5v.4"></path><circle cx="12" cy="16.6" fill="currentColor" r=".5"></circle></svg><span>{{ c.blok2.tekst6|inline }}</span></a></li>
 </ul>
@@ -190,7 +190,8 @@
 <div class="container footer-simple">
 <a class="footer-brand" href="./"><img alt="Pootografie logo" height="42" loading="lazy" src="img/logo-pootografie-embleem.webp" width="40"><span>Pootografie</span></a>
 <ul class="footer-contact">
-<li><a href="mailto:{{ site.email }}">{{ site.email }}</a></li>
+{% if site.telefoon %}<li><a href="{{ site.telefoon|tel }}">{{ site.telefoon }}</a></li>
+{% endif %}<li><a href="mailto:{{ site.email }}">{{ site.email }}</a></li>
 <li><a href="https://www.instagram.com/pootografie_/" rel="noopener"><svg aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" viewBox="0 0 24 24"><rect height="17" rx="5" width="17" x="3.5" y="3.5"></rect><circle cx="12" cy="12" r="4"></circle><circle cx="17.2" cy="6.8" fill="currentColor" r=".6"></circle></svg><span>@pootografie_</span></a></li>
 <li><a href="https://www.facebook.com/Joah.hondenarchief" rel="noopener"><svg aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" viewBox="0 0 24 24"><rect height="17" rx="5" width="17" x="3.5" y="3.5"></rect><path d="M15.5 8h-1.6c-1.2 0-1.9.7-1.9 1.9V20.5M10 12.5h5"></path></svg><span>Facebook</span></a></li>
 </ul>

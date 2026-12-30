@@ -186,7 +186,8 @@
 <div class="container footer-simple">
 <a class="footer-brand" href="./"><img alt="Pootografie logo" height="42" loading="lazy" src="img/logo-pootografie-embleem.webp" width="40"><span>Pootografie</span></a>
 <ul class="footer-contact">
-<li><a href="mailto:{{ site.email }}">{{ site.email }}</a></li>
+{% if site.telefoon %}<li><a href="{{ site.telefoon|tel }}">{{ site.telefoon }}</a></li>
+{% endif %}<li><a href="mailto:{{ site.email }}">{{ site.email }}</a></li>
 <li><a href="https://www.instagram.com/pootografie_/" rel="noopener"><svg aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" viewBox="0 0 24 24"><rect height="17" rx="5" width="17" x="3.5" y="3.5"></rect><circle cx="12" cy="12" r="4"></circle><circle cx="17.2" cy="6.8" fill="currentColor" r=".6"></circle></svg><span>@pootografie_</span></a></li>
 <li><a href="https://www.facebook.com/Joah.hondenarchief" rel="noopener"><svg aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" viewBox="0 0 24 24"><rect height="17" rx="5" width="17" x="3.5" y="3.5"></rect><path d="M15.5 8h-1.6c-1.2 0-1.9.7-1.9 1.9V20.5M10 12.5h5"></path></svg><span>Facebook</span></a></li>
 </ul>

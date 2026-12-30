@@ -63,14 +63,14 @@ img { max-width: 100%; height: auto; display: block; }
 a { color: var(--sage-dark); text-underline-offset: 3px; }
 a:hover { color: var(--text); }
 
-h1, h2, h3, h4 {
+h1, h2, h3, h4, .hero-title {
   font-family: var(--font-display);
   font-weight: 400;
   line-height: 1.15;
   margin: 0 0 0.6em;
   letter-spacing: 0.005em;
 }
-h1 { font-size: clamp(2.3rem, 5.4vw, 4rem); }
+h1, .hero-title { font-size: clamp(2.3rem, 5.4vw, 4rem); }
 h2 { font-size: clamp(1.8rem, 3.6vw, 2.7rem); }
 h3 { font-size: clamp(1.35rem, 2.2vw, 1.7rem); }
 p { margin: 0 0 1.1em; }
@@ -462,7 +462,7 @@ fieldset { border: 0; padding: 0; margin: 0; }
   position: absolute; left: 0; right: 0; bottom: clamp(4.5rem, 10vh, 7rem); z-index: 2;
   color: var(--white);
 }
-.slideshow-text h1 { color: var(--white); max-width: 760px; text-shadow: 0 2px 18px rgba(0,0,0,.35); }
+.slideshow-text .hero-title { color: var(--white); max-width: 760px; text-shadow: 0 2px 18px rgba(0,0,0,.35); }
 .slideshow-text .lead { max-width: 560px; color: var(--warm-white); }
 .slideshow-text .eyebrow { color: var(--warm-white); }
 .slideshow-controls {
@@ -562,7 +562,7 @@ main > section + section {
   .slideshow { aspect-ratio: 16 / 9; }
   .slideshow::after { display: none; }
   .slideshow-text { position: static; color: var(--text); padding: 2rem 0 0.5rem; background: var(--cream); }
-  .slideshow-text h1 { color: var(--text); text-shadow: none; }
+  .slideshow-text .hero-title { color: var(--text); text-shadow: none; }
   .slideshow-text .lead { color: var(--text); }
   .slideshow-text .eyebrow { color: var(--taupe); }
   .slideshow-text .btn-light { background: transparent; color: var(--text); border-color: var(--taupe); }
@@ -652,7 +652,7 @@ main > section + section {
 }
 
 /* Typografie: nette regelafbreking */
-h1, h2, h3 { text-wrap: balance; }
+h1, h2, h3, .hero-title { text-wrap: balance; }
 p, li, blockquote { text-wrap: pretty; }
 .lead { font-size: 1.15rem; line-height: 1.7; }
 
@@ -864,7 +864,7 @@ main > section.section-green { background: var(--taupe); color: var(--warm-white
     linear-gradient(to top, rgba(0, 0, 0, .55) 0%, rgba(0, 0, 0, .15) 45%, rgba(0, 0, 0, 0) 70%);
 }
 @media (min-width: 761px) {
-  .slideshow-text h1, .slideshow-text .lead, .slideshow-text .eyebrow, .slideshow-text .text-link {
+  .slideshow-text .hero-title, .slideshow-text .lead, .slideshow-text .eyebrow, .slideshow-text .text-link {
     text-shadow: 0 1px 3px rgba(0, 0, 0, .55), 0 2px 26px rgba(0, 0, 0, .45);
   }
   .slideshow-text .lead { color: var(--white); }
@@ -1604,9 +1604,9 @@ html.lb-open .wa-float { display: none; }
   }
   .hero-slides .slideshow-text .eyebrow,
   .shoot-hero .eyebrow { color: #F3EDE0; font-size: .95rem; letter-spacing: .08em; margin-bottom: .4rem; }
-  .hero-slides .slideshow-text h1 { color: var(--white); font-size: clamp(1.75rem, 8vw, 2.25rem); line-height: 1.12; margin-bottom: .7rem; }
+  .hero-slides .slideshow-text .hero-title { color: var(--white); font-size: clamp(1.75rem, 8vw, 2.25rem); line-height: 1.12; margin-bottom: .7rem; }
   .hero-slides .slideshow-text .lead { color: var(--white); opacity: .94; font-size: .98rem; line-height: 1.5; margin-bottom: 1rem; max-width: 32ch; }
-  .hero-slides .slideshow-text :is(h1, .eyebrow, .lead, .text-link) { text-shadow: 0 1px 14px rgba(0, 0, 0, .35); }
+  .hero-slides .slideshow-text :is(.hero-title, .eyebrow, .lead, .text-link) { text-shadow: 0 1px 14px rgba(0, 0, 0, .35); }
   .hero-slides .slideshow-text .actions { flex-direction: column; align-items: stretch; gap: .35rem; }
   .hero-slides .slideshow-text .btn { text-align: center; padding-block: .85rem; font-size: 1.05rem; }
   .hero-slides .slideshow-text .text-link { align-self: center; color: var(--white); text-decoration-color: rgba(255, 255, 255, .6); min-height: 44px; display: inline-flex; align-items: center; }
@@ -1815,7 +1815,7 @@ main > section.section-green { padding-block: clamp(2.2rem, 4.5vw, 3.4rem); }
 @media (max-height: 500px) and (min-width: 600px) {
   body.hero-page .hero-slides .slideshow,
   body.hero-page .shoot-hero { min-height: 0; height: 100vh; }
-  .slideshow-text h1, .shoot-hero h1 { font-size: clamp(1.6rem, 6vh + 1rem, 2.4rem); margin-bottom: .4rem; }
+  .slideshow-text .hero-title, .shoot-hero h1 { font-size: clamp(1.6rem, 6vh + 1rem, 2.4rem); margin-bottom: .4rem; }
   .slideshow-text .eyebrow, .shoot-hero .eyebrow { font-size: .9rem; margin-bottom: .2rem; }
   .slideshow-text .lead, .shoot-hero .lead { display: none; }
   .shoot-hero-text { bottom: 1rem; }
@@ -2378,3 +2378,6 @@ input.is-filled { background-color: rgba(80, 122, 74, 0.07); transition: backgro
 
 /* Automatische WebP-wrapper (build.py): laat de img gewoon meedoen in de opmaak */
 .pw { display: contents; }
+
+/* Homepage: de kleine regel is de hoofdkop (h1) voor Google, de grote zin houdt zijn uiterlijk */
+h1.eyebrow { font-weight: 400; line-height: inherit; text-wrap: wrap; }

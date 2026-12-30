@@ -326,20 +326,27 @@ def _ld(data):
     return f'<script type="application/ld+json">\n{text}\n</script>'
 
 
-def business_ld(email):
+def tel(number):
+    """06 43 29 38 09 -> tel:+31643293809"""
+    d = re.sub(r"[^\d+]", "", str(number or ""))
+    d = "+31" + d[1:] if d.startswith("0") and not d.startswith("00") else d
+    return "tel:" + d
+
+
+def business_ld(email, phone):
     return _ld({
         "@context": "https://schema.org",
         "@type": "ProfessionalService",
         "@id": SITE_URL + "#business",
         "name": "Pootografie",
-        "description": "Hondenfotograaf in Limburg voor karakter en fine art fotografie van honden.",
+        "description": "Hondenfotograaf uit Heerlen voor karakter en fine art fotografie van honden in Limburg.",
         "url": SITE_URL,
         "logo": SITE_URL + "img/logo-pootografie-embleem.png",
         "image": SITE_URL + "img/hond-heide-zonsondergang.jpg",
         "email": str(email),
-        "telephone": "+31643293809",
+        "telephone": tel(phone)[4:],
         "founder": {"@type": "Person", "name": "Joah", "jobTitle": "Hondenfotograaf", "url": SITE_URL + "over-mij.html"},
-        "address": {"@type": "PostalAddress", "addressRegion": "Limburg", "addressCountry": "NL"},
+        "address": {"@type": "PostalAddress", "addressLocality": "Heerlen", "addressRegion": "Limburg", "addressCountry": "NL"},
         "areaServed": [{"@type": "AdministrativeArea", "name": "Limburg"},
                        {"@type": "Country", "name": "Nederland"}, {"@type": "Country", "name": "België"}],
         "sameAs": ["https://www.instagram.com/pootografie_/", "https://www.facebook.com/Joah.hondenarchief"],
@@ -424,7 +431,7 @@ def main():
 
     env = Environment(loader=FileSystemLoader(SRC), autoescape=False, undefined=ChainableUndefined,
                       keep_trailing_newline=True)
-    env.filters.update(rich=rich, para=para, inline=inline, lines=lines, story_body=story_body)
+    env.filters.update(tel=tel, rich=rich, para=para, inline=inline, lines=lines, story_body=story_body)
     site = load_yaml(os.path.join(CONTENT, "site.yml"))
     reviews = load_yaml(os.path.join(CONTENT, "reviews.yml")).get("reviews") or []
     for r in reviews:  # uitgelichte zin: alleen tonen als hij letterlijk in de review staat
