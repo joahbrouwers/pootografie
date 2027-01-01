@@ -100,6 +100,21 @@ content:
     - name: beschrijving
       label: Korte beschrijving (voor Google en blinden)
       type: string
+  - name: slideshow_laptop_extra
+    label: Extra foto's in de slideshow op de computer (en een iPad op zijn kant)
+    description: Deze foto's komen na de foto's van Blok 1. Gebruik brede foto's van 13 bij 6.
+    type: object
+    list: true
+    fields:
+    - name: foto
+      label: Foto
+      type: image
+    - name: beschrijving
+      label: Korte beschrijving (voor Google en blinden)
+      type: string
+    - name: positie
+      label: Welk deel zichtbaar blijft op een smal scherm (bijvoorbeeld 50% 50%; het eerste getal is links naar rechts)
+      type: string
   - name: blok1
     label: 'Blok 1: Foto''s waarbij je denkt: dat is míjn hond.'
     type: object
@@ -359,6 +374,33 @@ content:
       label: Beschrijving in Google
       type: text
   - *id001
+  - name: slideshow_mobiel
+    label: Slideshow bovenaan op telefoon en iPad (staande foto's)
+    description: Deze foto's zie je bovenaan op een telefoon of een rechtop gehouden iPad. Gebruik staande foto's.
+    type: object
+    list: true
+    fields:
+    - name: foto
+      label: Foto
+      type: image
+    - name: beschrijving
+      label: Korte beschrijving (voor Google en blinden)
+      type: string
+  - name: slideshow_laptop_extra
+    label: Extra foto's in de slideshow op de computer (en een iPad op zijn kant)
+    description: Deze foto's komen na de foto's van Blok 1. Gebruik brede foto's van 13 bij 6.
+    type: object
+    list: true
+    fields:
+    - name: foto
+      label: Foto
+      type: image
+    - name: beschrijving
+      label: Korte beschrijving (voor Google en blinden)
+      type: string
+    - name: positie
+      label: Welk deel zichtbaar blijft op een smal scherm (bijvoorbeeld 50% 50%; het eerste getal is links naar rechts)
+      type: string
   - name: blok1
     label: 'Blok 1: Karakter fotografie'
     type: object
@@ -945,6 +987,33 @@ content:
       label: Beschrijving in Google
       type: text
   - *id001
+  - name: slideshow_mobiel
+    label: Slideshow bovenaan op telefoon en iPad (staande foto's)
+    description: Deze foto's zie je bovenaan op een telefoon of een rechtop gehouden iPad. Gebruik staande foto's.
+    type: object
+    list: true
+    fields:
+    - name: foto
+      label: Foto
+      type: image
+    - name: beschrijving
+      label: Korte beschrijving (voor Google en blinden)
+      type: string
+  - name: slideshow_laptop_extra
+    label: Extra foto's in de slideshow op de computer (en een iPad op zijn kant)
+    description: Deze foto's komen na de foto's van Blok 1. Gebruik brede foto's van 13 bij 6.
+    type: object
+    list: true
+    fields:
+    - name: foto
+      label: Foto
+      type: image
+    - name: beschrijving
+      label: Korte beschrijving (voor Google en blinden)
+      type: string
+    - name: positie
+      label: Welk deel zichtbaar blijft op een smal scherm (bijvoorbeeld 50% 50%; het eerste getal is links naar rechts)
+      type: string
   - name: blok1
     label: 'Blok 1: Fine art fotografie'
     type: object
@@ -1537,6 +1606,18 @@ content:
       label: Beschrijving in Google
       type: text
   - *id001
+  - name: slideshow_mobiel
+    label: Slideshow bovenaan op telefoon en iPad (staande foto's)
+    description: Deze foto's zie je bovenaan op een telefoon of een rechtop gehouden iPad. Gebruik staande foto's.
+    type: object
+    list: true
+    fields:
+    - name: foto
+      label: Foto
+      type: image
+    - name: beschrijving
+      label: Korte beschrijving (voor Google en blinden)
+      type: string
   - name: blok1
     label: 'Blok 1: Minishoot'
     type: object

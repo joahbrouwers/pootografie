@@ -179,7 +179,7 @@ def share(path):
     """Foto die WhatsApp en Facebook tonen als iemand de pagina deelt (max 1280 px, anders te zwaar)."""
     v = _variants(path) if path else None
     fit = [x for x in v or [] if x[1] <= 1280] or v
-    return SITE_URL + (fit[-1][0] if fit else "img/hond-heide-zonsondergang.jpg")
+    return SITE_URL + (fit[-1][0] if fit else "img/australian-shepherd-in-heide-bij-zonsondergang-op-de-brunssummerheide.jpg")
 
 
 # Media queries per apparaat (zelfde grenzen als in de CSS; iPad ook herkend aan het touchscreen)
@@ -342,7 +342,7 @@ def business_ld(email, phone):
         "description": "Hondenfotograaf uit Heerlen voor karakter en fine art fotografie van honden in Limburg.",
         "url": SITE_URL,
         "logo": SITE_URL + "img/logo-pootografie-embleem.png",
-        "image": SITE_URL + "img/hond-heide-zonsondergang.jpg",
+        "image": SITE_URL + "img/australian-shepherd-in-heide-bij-zonsondergang-op-de-brunssummerheide.jpg",
         "email": str(email),
         "telephone": tel(phone)[4:],
         "founder": {"@type": "Person", "name": "Joah", "jobTitle": "Hondenfotograaf", "url": SITE_URL + "over-mij.html"},
@@ -379,7 +379,7 @@ def website_ld():
 def person_ld():
     return _ld({"@context": "https://schema.org", "@type": "ProfilePage", "url": SITE_URL + "over-mij.html",
                 "mainEntity": {"@type": "Person", "name": "Joah", "jobTitle": "Hondenfotograaf",
-                               "image": SITE_URL + "img/joah-hurkt-met-hond.jpg",
+                               "image": SITE_URL + "img/hondenfotograaf-joah-met-hond-in-bos-in-limburg-5x4.jpg",
                                "worksFor": {"@type": "ProfessionalService", "@id": SITE_URL + "#business",
                                             "name": "Pootografie", "url": SITE_URL}}})
 

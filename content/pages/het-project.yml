@@ -10,11 +10,11 @@ blok1:
     mijn camera de straat op ga.
   knop1: Lees het verhaal
   knop2: Wat kun je met je foto?
-  foto1: /img/projectfoto-franse-bulldog.jpg
+  foto1: '/img/franse-bulldog-op-straat-hondenfotografie-2x3.jpg'
   foto1_alt: Franse bulldog zit op straat tussen de benen van zijn baasje en kijkt omhoog
-  foto2: /img/projectfoto-teckel-straat.jpg
+  foto2: '/img/teckel-op-straat-hondenfotografie-2x3.jpg'
   foto2_alt: Teckel staat aan de lijn op een stoep met herfstbladeren
-  foto3: /img/projectfoto-bruine-labrador.jpg
+  foto3: '/img/bruine-labrador-op-straat-hondenfotografie-2x3.jpg'
   foto3_alt: Bruine labrador staat aan de lijn op straat tussen de herfstbladeren
 blok2:
   titel1: Hoe het begon
@@ -28,7 +28,7 @@ blok2:
     had nu een foto van hem die ze altijd kon bewaren.
   citaat1: Toen besefte ik hoeveel één foto voor iemand kan betekenen.
 blok3:
-  foto1: /img/projectfoto-teckel-schouder.jpg
+  foto1: '/img/teckel-over-schouder-baasje-hondenfotografie-2x3.jpg'
   foto1_alt: Teckel leunt over de schouder van zijn baasje
   titel1: Waarom ik dit doe
   intro1: Iedereen verdient een mooie herinnering aan zijn hond.
@@ -62,7 +62,7 @@ blok4:
   tekst6: Ik deel de foto's en verhalen op social media.
   kop6: Daarna
   tekst7: Sommige mensen laten hun foto printen of komen terug voor een fotoshoot.
-  foto1: /img/projectfoto-joah-met-herder.jpg
+  foto1: '/img/fotograaf-joah-met-herdershond-in-park-hondenfotografie-3x2.jpg'
   foto1_alt: Joah zit gehurkt naast een herdershond met een rood tuigje in het park
   tekst8: <span class="fact-num">1</span><span class="fact-label">foto per hond</span>
   tekst9: >-
@@ -76,34 +76,34 @@ blok5:
   tekst1: >-
     Het belangrijkste is dat je je eigen hond herkent in de foto. Daarom kijk ik
     bij elke hond naar wat hem anders maakt dan andere honden.
-  foto1: /img/projectfoto-bulldog-gras.jpg
+  foto1: '/img/bulldog-zit-in-gras-hondenfotografie-4x5.jpg'
   foto1_alt: Engelse bulldog zit in het gras tussen de herfstbladeren
   kop1: Karakter
   tekst2: Hoe je hond is, moet je terugzien in de foto.
-  foto2: /img/projectfoto-cocker-liggend.jpg
+  foto2: '/img/blonde-cocker-spaniel-ligt-op-straat-hondenfotografie-4x5.jpg'
   foto2_alt: Blonde cocker spaniël ligt op straat en kijkt in de camera
   kop2: Ogen
   tekst3: In de ogen zie je veel van wat een hond voelt.
-  foto3: /img/projectfoto-donkere-hond-gras.jpg
+  foto3: '/img/donkere-hond-zit-in-gras-hondenfotografie-2x3.jpg'
   foto3_alt: Donkerbruine hond zit rechtop in het gras
   kop3: Uitstraling
   tekst4: Hoe hij staat en hoe hij kijkt.
-  foto4: /img/projectfoto-langharige-teckel.jpg
+  foto4: '/img/langharige-teckel-op-straat-hondenfotografie-2x3.jpg'
   foto4_alt: Langharige teckel zit op straat voor een witte muur
   kop4: Details
   tekst5: Een oor dat altijd omklapt of een vlekje op de neus.
-  foto5: /img/projectfoto-zwarte-labrador.jpg
+  foto5: '/img/zwarte-labrador-bij-baasje-op-straat-hondenfotografie-2x3.jpg'
   foto5_alt: Zwarte labrador zit tussen de benen van zijn baasje op straat
   kop5: Emotie
   tekst6: De foto moet iets met je doen als je hem ziet.
-  foto6: /img/projectfoto-spaniel-straat.jpg
+  foto6: '/img/bruin-witte-spaniel-op-straat-hondenfotografie-2x3.jpg'
   foto6_alt: Spaniël zit op straat en kijkt opzij
   kop6: Zichzelf
   tekst7: Ik laat de hond zichzelf zijn en dwing geen pose af.
 blok6:
-  foto1: /img/zwarte-en-blonde-labrador-gras.jpg
-  foto1_alt: Zwarte en blonde labrador zitten naast elkaar in het gras
-  foto1_telefoon: /img/projectfoto-newfoundlander.jpg
+  foto1: '/img/bruine-spaniel-ligt-op-bospad-schutterspark-brunssum-13x6.jpg'
+  foto1_alt: 'Bruine spaniel ligt met zijn kop op een pad en kijkt in de camera'
+  foto1_telefoon: '/img/newfoundlander-op-straat-hondenfotografie-2x3.jpg'
   kopje1: De kern van Pootografie
   titel1: >-
     Iedere hond verdient een herinnering. En iedere eigenaar verdient de kans om
@@ -137,61 +137,61 @@ blok8:
   tekst1: >-
     Misschien staat jouw hond er straks ook tussen. Klik op een foto om mee te
     kijken.
-  foto1: /img/projectfoto-beagle-vlonder.jpg
+  foto1: '/img/beagle-zit-op-vlonder-hondenfotografie-2x3.jpg'
   foto1_alt: Beagle zit op een houten vlonder in het park
-  foto2: /img/projectfoto-grote-hond-bos.jpg
+  foto2: '/img/grote-bruine-hond-in-park-hondenfotografie-2x3.jpg'
   foto2_alt: Grote hond met een donkere snuit zit tussen de herfstbladeren in het bos
-  foto3: /img/projectfoto-beagle-gras.jpg
+  foto3: '/img/beagle-in-hoog-gras-hondenfotografie-2x3.jpg'
   foto3_alt: Beagle staat in het hoge gras
-  foto4: /img/projectfoto-donkere-hond-gras.jpg
+  foto4: '/img/donkere-hond-zit-in-gras-hondenfotografie-2x3.jpg'
   foto4_alt: Donkerbruine hond zit rechtop in het gras
-  foto5: /img/projectfoto-bulldog-gras.jpg
+  foto5: '/img/bulldog-zit-in-gras-hondenfotografie-4x5.jpg'
   foto5_alt: Engelse bulldog zit in het gras tussen de herfstbladeren
-  foto6: /img/projectfoto-twee-labradors.jpg
+  foto6: '/img/zwarte-en-blonde-labrador-in-gras-hondenfotografie-3x2.jpg'
   foto6_alt: Zwarte en blonde labrador zitten naast elkaar in het gras
-  foto7: /img/projectfoto-langharige-teckel.jpg
+  foto7: '/img/langharige-teckel-op-straat-hondenfotografie-2x3.jpg'
   foto7_alt: Langharige teckel zit op straat voor een witte muur
-  foto8: /img/projectfoto-franse-bulldog.jpg
+  foto8: '/img/franse-bulldog-op-straat-hondenfotografie-2x3.jpg'
   foto8_alt: Franse bulldog zit op straat tussen de benen van zijn baasje en kijkt omhoog
-  foto9: /img/projectfoto-bruine-labrador.jpg
+  foto9: '/img/bruine-labrador-op-straat-hondenfotografie-2x3.jpg'
   foto9_alt: Bruine labrador staat aan de lijn op straat tussen de herfstbladeren
-  foto10: /img/projectfoto-zwarte-labrador.jpg
+  foto10: '/img/zwarte-labrador-bij-baasje-op-straat-hondenfotografie-2x3.jpg'
   foto10_alt: Zwarte labrador zit tussen de benen van zijn baasje op straat
-  foto11: /img/projectfoto-teckel-straat.jpg
+  foto11: '/img/teckel-op-straat-hondenfotografie-2x3.jpg'
   foto11_alt: Teckel staat aan de lijn op een stoep met herfstbladeren
-  foto12: /img/projectfoto-spaniel-straat.jpg
+  foto12: '/img/bruin-witte-spaniel-op-straat-hondenfotografie-2x3.jpg'
   foto12_alt: Spaniël zit op straat en kijkt opzij
-  foto13: /img/projectfoto-newfoundlander.jpg
+  foto13: '/img/newfoundlander-op-straat-hondenfotografie-2x3.jpg'
   foto13_alt: Zwarte newfoundlander zit op een stoep
-  foto14: /img/projectfoto-cocker-liggend.jpg
+  foto14: '/img/blonde-cocker-spaniel-ligt-op-straat-hondenfotografie-4x5.jpg'
   foto14_alt: Blonde cocker spaniël ligt op straat en kijkt in de camera
-  foto15: /img/projectfoto-beagle-vlonder.jpg
+  foto15: '/img/beagle-zit-op-vlonder-hondenfotografie-2x3.jpg'
   foto15_alt: Beagle zit op een houten vlonder in het park
-  foto16: /img/projectfoto-grote-hond-bos.jpg
+  foto16: '/img/grote-bruine-hond-in-park-hondenfotografie-2x3.jpg'
   foto16_alt: Grote hond met een donkere snuit zit tussen de herfstbladeren in het bos
-  foto17: /img/projectfoto-beagle-gras.jpg
+  foto17: '/img/beagle-in-hoog-gras-hondenfotografie-2x3.jpg'
   foto17_alt: Beagle staat in het hoge gras
-  foto18: /img/projectfoto-donkere-hond-gras.jpg
+  foto18: '/img/donkere-hond-zit-in-gras-hondenfotografie-2x3.jpg'
   foto18_alt: Donkerbruine hond zit rechtop in het gras
-  foto19: /img/projectfoto-bulldog-gras.jpg
+  foto19: '/img/bulldog-zit-in-gras-hondenfotografie-4x5.jpg'
   foto19_alt: Engelse bulldog zit in het gras tussen de herfstbladeren
-  foto20: /img/projectfoto-twee-labradors.jpg
+  foto20: '/img/zwarte-en-blonde-labrador-in-gras-hondenfotografie-3x2.jpg'
   foto20_alt: Zwarte en blonde labrador zitten naast elkaar in het gras
-  foto21: /img/projectfoto-langharige-teckel.jpg
+  foto21: '/img/langharige-teckel-op-straat-hondenfotografie-2x3.jpg'
   foto21_alt: Langharige teckel zit op straat voor een witte muur
-  foto22: /img/projectfoto-franse-bulldog.jpg
+  foto22: '/img/franse-bulldog-op-straat-hondenfotografie-2x3.jpg'
   foto22_alt: Franse bulldog zit op straat tussen de benen van zijn baasje en kijkt omhoog
-  foto23: /img/projectfoto-bruine-labrador.jpg
+  foto23: '/img/bruine-labrador-op-straat-hondenfotografie-2x3.jpg'
   foto23_alt: Bruine labrador staat aan de lijn op straat tussen de herfstbladeren
-  foto24: /img/projectfoto-zwarte-labrador.jpg
+  foto24: '/img/zwarte-labrador-bij-baasje-op-straat-hondenfotografie-2x3.jpg'
   foto24_alt: Zwarte labrador zit tussen de benen van zijn baasje op straat
-  foto25: /img/projectfoto-teckel-straat.jpg
+  foto25: '/img/teckel-op-straat-hondenfotografie-2x3.jpg'
   foto25_alt: Teckel staat aan de lijn op een stoep met herfstbladeren
-  foto26: /img/projectfoto-spaniel-straat.jpg
+  foto26: '/img/bruin-witte-spaniel-op-straat-hondenfotografie-2x3.jpg'
   foto26_alt: Spaniël zit op straat en kijkt opzij
-  foto27: /img/projectfoto-newfoundlander.jpg
+  foto27: '/img/newfoundlander-op-straat-hondenfotografie-2x3.jpg'
   foto27_alt: Zwarte newfoundlander zit op een stoep
-  foto28: /img/projectfoto-cocker-liggend.jpg
+  foto28: '/img/blonde-cocker-spaniel-ligt-op-straat-hondenfotografie-4x5.jpg'
   foto28_alt: Blonde cocker spaniël ligt op straat en kijkt in de camera
   knop1: Volg @pootografie_
 blok9:

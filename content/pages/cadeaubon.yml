@@ -8,7 +8,7 @@ blok1:
 blok2:
   kopje1: Twee keuzes
   titel1: Kies je cadeaubon
-  foto1: /img/mini-sheltie-mosstronk-1920.jpg
+  foto1: '/img/sheltie-op-bemoste-boomstronk-in-limburg-3x2.jpg'
   foto1_alt: Driekleurige sheltie zit op een bemoste boomstronk in het bos
   kopje2: Cadeaubon
   kop1: Minishoot
@@ -18,8 +18,8 @@ blok2:
   punt3: De ontvanger kiest zelf het thema
   knop1: Bestel deze cadeaubon
   knop2: Over de minishoot
-  foto2: /img/berner-bos-tegenlicht-1920.jpg
-  foto2_alt: Berner Sennenhond staat in het gras met het bos in tegenlicht achter zich
+  foto2: '/img/berner-sennenhond-staat-in-avondlicht-in-limburg-3x2.jpg'
+  foto2_alt: 'Berner Sennenhond staat in het avondlicht op het gras'
   kopje3: Cadeaubon
   kop2: Fotoshoot
   prijs2: Jij bepaalt de waarde

@@ -9,17 +9,17 @@ blok2:
   kopje1: Voorbeeldprints
   titel1: Zo kan jouw foto eruitzien
   tekst1: Een paar foto's als voorbeeld. Jouw print maak ik van de foto van je eigen hond.
-  foto1: /img/golden-herfstbos.jpg
-  foto1_alt: Lichte golden retriever staat op een pad vol herfstbladeren
+  foto1: '/img/golden-retriever-pup-in-herfstbos-in-limburg-4x5.jpg'
+  foto1_alt: 'Golden retriever pup staat tussen de herfstbladeren in het bos'
   onderschrift1: Golden retriever in het herfstbos
-  foto2: /img/dalmatier-heide-mist-1920.jpg
+  foto2: '/img/dalmatier-in-heide-met-mist-op-de-brunssummerheide-3x2.jpg'
   foto2_alt: Dalmatiër kijkt opzij boven de paarse heide, met zachte mist op de achtergrond
   onderschrift2: Dalmatiër in de heide
-  foto3: /img/bordercollie-donker-1920.jpg
-  foto3_alt: Zwart-witte border collie tegen een donkere achtergrond, met open bek en zachte blik
+  foto3: '/img/border-collie-donkere-achtergrond-in-limburg-3x2.jpg'
+  foto3_alt: 'Zwart-witte border collie met open bek tegen een donkere achtergrond'
   onderschrift3: Border collie, donker portret
-  foto4: /img/hond-boomstronk-tegenlicht.jpg
-  foto4_alt: Bruine hond zit op een boomstronk in een bos met zonlicht van achteren
+  foto4: '/img/bruine-staande-hond-op-boomstronk-in-bos-in-limburg-2x3-2.jpg'
+  foto4_alt: 'Bruine hond zit op een boomstronk in het bos, met de zon tussen de bomen'
   onderschrift4: Op de boomstronk in tegenlicht
 blok3:
   titel1: Bestel je print
