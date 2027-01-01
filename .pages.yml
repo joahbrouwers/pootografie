@@ -1618,6 +1618,21 @@ content:
     - name: beschrijving
       label: Korte beschrijving (voor Google en blinden)
       type: string
+  - name: slideshow_laptop_extra
+    label: Extra foto's in de slideshow op de computer (en een iPad op zijn kant)
+    description: Deze foto's komen na de foto's van Blok 1. Gebruik brede foto's van 13 bij 6.
+    type: object
+    list: true
+    fields:
+    - name: foto
+      label: Foto
+      type: image
+    - name: beschrijving
+      label: Korte beschrijving (voor Google en blinden)
+      type: string
+    - name: positie
+      label: Welk deel zichtbaar blijft op een smal scherm (bijvoorbeeld 50% 50%; het eerste getal is links naar rechts)
+      type: string
   - name: blok1
     label: 'Blok 1: Minishoot'
     type: object
